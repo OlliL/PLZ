@@ -1,2 +1,3 @@
 *.o
 /z8000/plzasm/plzasmz8000
+/ld/plzld

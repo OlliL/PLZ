@@ -19,9 +19,11 @@ each tool lists them). They are written in plain C99 and build with gcc and clan
 | Program | Directory | What it is |
 |---|---|---|
 | `plzasmz8000` | `z8000/plzasm` | the PLZ/ASM assembler for the Z8000 (Z8001, Z8002), `as` of WEGA (plzasm 1.6): a.out objects of WEGA/ZEUS, segmented or not, or zobj with `-z` |
+| `plzld` | `ld` | the loader, `ld` of WEGA: binds the objects of the non-segmented Z8000 and of the 8-bit processors into a load module |
 
-Planned: PLZ/SYS for the Z8000, then the tools for other Zilog processors (Z8, Z80). Each program carries the name of
-its processor, so the tools for several processors can be installed side by side.
+Planned: PLZ/SYS for the Z8000, then the tools for other Zilog processors (Z8, Z80). A program for one processor
+carries its name, so the tools for several processors can be installed side by side; a tool for every processor
+(the loader) has none.
 
 ## Building
 
@@ -36,8 +38,9 @@ You need a C99 compiler, make and a POSIX system.
 
     z8000/plzasm/plzasmz8000 prog.s -l          # prog.s -> a.out, the listing prog.l
     z8000/plzasm/plzasmz8000 prog.s -u -o prog.o
+    ld/plzld -o prog a.o b.o                    # binds a.o and b.o into the load module prog
 
-The command line, the options and the source language are those of the original; `z8000/plzasm/README.md` lists the
+The command line, the options and the source language are those of the original; the README of each tool lists the
 options, the Zilog manuals describe the language (Z8000 PLZ/ASM Assembly Language Programming Manual).
 
 ## Tests
@@ -55,10 +58,11 @@ README of each tool says which bugs of the original it fixes.
 
 ## Layout
 
-One directory per processor family, one per tool below it:
+One directory per processor family, one per tool below it; a tool for every processor at the top:
 
 ```
 z8000/plzasm/   PLZ/ASM for the Z8000
+ld/             the loader
 ```
 
 What the tools share across processors (the PLZ language: scanner, expressions, declarations, structured

@@ -1,0 +1,3 @@
+!cases/**/*.o
+!base/*.o
+!root/**/*.o
