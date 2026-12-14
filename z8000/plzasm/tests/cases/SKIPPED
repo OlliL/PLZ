@@ -1,7 +1,3 @@
-err_longtok: status 139, standard error: Memory fault
-err_longtok_05: status 139, standard error: Memory fault
-err_longtok_05_z: status 139, standard error: Memory fault
-err_longtok_z: status 139, standard error: Memory fault
 opt_nofile: steps: as
 ovl_badcode: steps: /bin/cp t.s /lib/as2 | as -u -o t.o t.s
 ovl_badcode_z: steps: /bin/cp t.s /lib/asz2 | as -u -z -o t.o t.s
@@ -17,15 +13,3 @@ ovl_otherdata: steps: /bin/cp /usr/lib/plzcg2 /lib/as2d | as -u -o t.o t.s
 ovl_otherdata_z: steps: /bin/cp /usr/lib/plzcg2 /lib/asz2d | as -u -z -o t.o t.s
 ovl_shortdata: steps: /bin/cp t.s /lib/as2d | as -u -o t.o t.s
 ovl_shortdata_z: steps: /bin/cp t.s /lib/asz2d | as -u -z -o t.o t.s
-stmt_ns_nestcase_20: status 139, standard error: Memory fault
-stmt_ns_nestcase_20_z: status 139, standard error: Memory fault
-stmt_ns_nestcase_40: status 139, standard error: Memory fault
-stmt_ns_nestcase_40_z: status 139, standard error: Memory fault
-stmt_ns_nestcase_60: status 139, standard error: Memory fault
-stmt_ns_nestcase_60_z: status 139, standard error: Memory fault
-stmt_ss_nestcase_20: status 139, standard error: Memory fault
-stmt_ss_nestcase_20_z: status 139, standard error: Memory fault
-stmt_ss_nestcase_40: status 139, standard error: Memory fault
-stmt_ss_nestcase_40_z: status 139, standard error: Memory fault
-stmt_ss_nestcase_60: status 139, standard error: Memory fault
-stmt_ss_nestcase_60_z: status 139, standard error: Memory fault

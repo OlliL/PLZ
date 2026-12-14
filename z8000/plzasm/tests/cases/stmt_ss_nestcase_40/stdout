@@ -1,0 +1,114 @@
+   7 	CASE 0 THEN
+             **** ERROR      92
+   9 	CASE 1 THEN
+             **** ERROR      92
+  11 	CASE 2 THEN
+             **** ERROR      92
+  13 	CASE 3 THEN
+             **** ERROR      92
+  15 	CASE 4 THEN
+             **** ERROR      92
+  17 	CASE 5 THEN
+             **** ERROR      92
+  19 	CASE 6 THEN
+             **** ERROR      92
+  21 	CASE 7 THEN
+             **** ERROR      92
+  23 	CASE 8 THEN
+             **** ERROR      92
+  23 	CASE 8 THEN
+             **** ERROR     120
+  23 	CASE 8 THEN
+             **** ERROR      94
+  25 	CASE 9 THEN
+             **** ERROR      92
+  25 	CASE 9 THEN
+             **** ERROR     120
+  25 	CASE 9 THEN
+             **** ERROR      94
+  27 	CASE 10 THEN
+             **** ERROR      92
+  27 	CASE 10 THEN
+             **** ERROR     120
+  27 	CASE 10 THEN
+             **** ERROR      94
+  29 	CASE 11 THEN
+             **** ERROR      92
+  29 	CASE 11 THEN
+             **** ERROR     120
+  29 	CASE 11 THEN
+             **** ERROR      94
+  31 	CASE 12 THEN
+             **** ERROR      92
+  31 	CASE 12 THEN
+             **** ERROR     120
+  31 	CASE 12 THEN
+             **** ERROR      94
+  33 	CASE 13 THEN
+             **** ERROR      92
+  33 	CASE 13 THEN
+             **** ERROR     120
+  33 	CASE 13 THEN
+             **** ERROR      94
+  35 	CASE 14 THEN
+             **** ERROR      92
+  35 	CASE 14 THEN
+             **** ERROR     120
+  35 	CASE 14 THEN
+             **** ERROR      94
+  37 	CASE 15 THEN
+             **** ERROR      92
+  37 	CASE 15 THEN
+             **** ERROR     120
+  37 	CASE 15 THEN
+             **** ERROR      94
+  39 	CASE 16 THEN
+             **** ERROR      92
+  41 	CASE 17 THEN
+             **** ERROR      92
+  43 	CASE 18 THEN
+             **** ERROR      92
+  45 	CASE 19 THEN
+             **** ERROR      92
+  47 	CASE 20 THEN
+             **** ERROR      92
+  49 	CASE 21 THEN
+             **** ERROR      92
+  51 	CASE 22 THEN
+             **** ERROR      92
+  53 	CASE 23 THEN
+             **** ERROR      92
+  55 	CASE 24 THEN
+             **** ERROR      92
+  57 	CASE 25 THEN
+             **** ERROR      92
+  59 	CASE 26 THEN
+             **** ERROR      92
+  61 	CASE 27 THEN
+             **** ERROR      92
+  63 	CASE 28 THEN
+             **** ERROR      92
+  65 	CASE 29 THEN
+             **** ERROR      92
+  67 	CASE 30 THEN
+             **** ERROR      92
+  69 	CASE 31 THEN
+             **** ERROR      92
+  71 	CASE 32 THEN
+             **** ERROR      92
+  73 	CASE 33 THEN
+             **** ERROR      92
+  75 	CASE 34 THEN
+             **** ERROR      92
+  77 	CASE 35 THEN
+             **** ERROR      92
+  79 	CASE 36 THEN
+             **** ERROR      92
+  81 	CASE 37 THEN
+             **** ERROR      92
+  83 	CASE 38 THEN
+             **** ERROR      92
+  85 	CASE 39 THEN
+             **** ERROR      92
+
+  56 errors
