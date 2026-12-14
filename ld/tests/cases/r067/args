@@ -1,9 +1,0 @@
--w
--Nl
--o
-t
-/lib/crt0.o
-libs2.a
-e.o
-lc.a
--lc

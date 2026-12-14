@@ -1,2 +1,0 @@
-_main	 ld: /lib/liby.a(main.o): - warning: symbol redefined in archive
-_bc	 ld: d.o: - Multiply defined

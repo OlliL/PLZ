@@ -1,6 +1,0 @@
-_bc	 ld: liby.a(d.o): - warning: symbol redefined in archive
-_d1	 ld: liby.a(d.o): - warning: symbol redefined in archive
-Undefined:
-__callex
-_exit
-_main

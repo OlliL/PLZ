@@ -1,6 +1,0 @@
-_dd	 ld: libx.a(c.o): - warning: symbol redefined in archive
-_names	 ld: libx.a(c.o): - warning: symbol redefined in archive
-_c1	 ld: libx.a(c.o): - warning: symbol redefined in archive
-ld: libx.a(c.o): Warning - only 8 characters of name are significant
-_a_very_ ld: libx.a(c.o): - warning: symbol redefined in archive
-_c2	 ld: libx.a(c.o): - warning: symbol redefined in archive

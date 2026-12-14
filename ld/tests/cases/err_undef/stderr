@@ -1,0 +1,4 @@
+plzld: undefined: _b1 (first used in a.o)
+plzld: undefined: _bc (first used in a.o)
+plzld: undefined: _printf (first used in a.o)
+plzld: 3 errors, no output

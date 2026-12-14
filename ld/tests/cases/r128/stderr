@@ -1,7 +1,0 @@
-_bdat	 ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive
-_b1	 ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive
-_dd	 ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive
-_names	 ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive
-_c1	 ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive
-_c2	 ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive
-_undef_f ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive

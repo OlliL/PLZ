@@ -1,0 +1,11 @@
+-F
+bin
+-Z
+4096
+-o
+t
+crt0.o
+a.o
+b.o
+u.o
+libc.a

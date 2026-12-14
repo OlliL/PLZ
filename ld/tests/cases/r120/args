@@ -1,7 +1,0 @@
--w
--o
-t
-/lib/crt0.o
-librx.a
-u.o
--lc

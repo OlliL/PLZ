@@ -1,7 +1,0 @@
-_ginit	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
-_gstr	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
-_fp	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
-_ptr	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
-_main	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
-_bdat	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_b1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive

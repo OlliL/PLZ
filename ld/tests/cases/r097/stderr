@@ -1,8 +1,0 @@
-_main	 ld: /lib/libl.a(main.o): - warning: symbol redefined in archive
-_main	 ld: /lib/libl.a(main.o): - warning: symbol redefined in archive
-Undefined:
-_b1
-_end
-_etext
-_edata
-_bc	 d.o: - Multiply defined

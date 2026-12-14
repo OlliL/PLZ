@@ -1,0 +1,6 @@
+-o
+t
+crt0.o
+r1.o
+u.o
+libc.a

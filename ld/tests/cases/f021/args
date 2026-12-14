@@ -1,6 +1,0 @@
--o
-t
-/lib/crt0.o
-r3.o
-u.o
--lc

@@ -1,0 +1,13 @@
+-t
+0x200
+-F
+bin
+-W
+0:0x3fff
+-o
+t
+crt0.o
+a.o
+b.o
+u.o
+libc.a

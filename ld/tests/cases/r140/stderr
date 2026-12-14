@@ -1,2 +1,0 @@
-ld: warning, -r option overrides -t, -b
-_bc	 ld: d.o: - Multiply defined

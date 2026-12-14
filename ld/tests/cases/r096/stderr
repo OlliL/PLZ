@@ -1,5 +1,0 @@
-_bc	 ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive
-_d1	 ld: librx.a(__.SYMDEF): - warning: symbol redefined in archive
-Undefined:
-_main
-_bc	 d.o: - Multiply defined

@@ -1,9 +1,0 @@
-_dd	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_names	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_c1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_a_very_long_symbol_name_here_for_testing ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_c2	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_bc	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_e1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_bc	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
-_f1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive

@@ -1,0 +1,9 @@
+-F
+ihex
+-o
+t
+crt0.o
+a2.o
+b.o
+u.o
+libc.a

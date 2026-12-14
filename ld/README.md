@@ -1,58 +1,68 @@
 # ld: plzld, the loader
 
-`plzld` is `ld` of WEGA (`/bin/ld`, the loader for non-segmented programs): it binds objects and archives of the
-PLZ and C tools into a load module (a.out of WEGA/ZEUS) or, with `-r`, into a new object. It takes the objects of the
-non-segmented Z8000 (`plzasmz8000` without `-z`, magic E707/E711) and of the 8-bit processors (E507/E511: the Z8 and
-the Z80 of the cross tools of WEGA), not a mix of both. For the same input it writes the same file and the same
-messages as the original.
+`plzld` binds the objects of `plzasmz8000` (and of other tools writing the same format) into a program: a load module
+(s.out), the plain memory image, Intel-Hex, or the parts of EPROMs. It reads the non-segmented Z8000 objects (s.out,
+magic E707, with separate code and data E711) and archives of them.
+
+    plzld -o prog crt0.o prog.o -L lib -l c              # a load module
+    plzld -F bin -o MON16 p.init.o p.term.o ...          # the image, from the lowest address the program writes
+    plzld -F bin -W 0:0x3fff -Z 4096:2 -o MON16 ...      # 4 EPROMs of 4 KiB: MON16.0.0 MON16.0.1 MON16.1.0 MON16.1.1
 
 ## Command line
 
-The options of the original (`-o`, `-r`, `-d`, `-i`, `-s`, `-x`, `-X`, `-e`, `-u`, `-l`, `-b`/`-bt`/`-bd`/`-bb`,
-`-t`, `-N`, `-S`, `-v`, ...: the manual of WEGA, ld(1)). The messages name the program `ld`, as the original is
-called. An absolute name that does not exist on the host (`/lib/crt0.o`) and the libraries of `-lX` (`/lib/libX.a`,
-`/usr/lib/libX.a`, `/z/bin/lib/libX.a`; `.8` for the 8-bit objects) are looked up below `$PLZLD_ROOT`, the file
-tree of the target system, when it is set.
+    plzld [-o file] [-e sym|addr] [-u sym] [-t addr] [-d addr] [-b addr] [-i] [-s]
+          [-F aout|bin|ihex] [-W lo:hi] [-P byte] [-Z size[:lanes]] [-D] [-M map]
+          [-L dir] [-l name] file ...
 
-    PLZLD_ROOT=/path/to/wega/root plzld -o prog /lib/crt0.o prog.o -lc
-    plzld -o MON16 p.init.o p.term.o ...        # a program without the files of the system
-
-## The image (not in the original)
-
-With `-F` the output is not the load module but the memory image of the program, for EPROMs and other loaders. The
-program is bound as without it; then the load module is written again (ld/image.c):
+Numbers are written as in C (`0x4000`, `16384`). Files and `-l` are loaded in the order of the command line; the
+other options may stand anywhere.
 
 | Option | Meaning |
 |---|---|
-| `-F bin` | the bytes of the image (`strip -h` of WEGA gives the same for a program in one piece) |
-| `-F ihex` | Intel-Hex: data records of 16 bytes, the end record; without `-W` only the bytes the program has |
-| `-W lo:hi` | the window of addresses lo to hi, both included (C numbers: `0x3fff`); a byte outside it is left out (a warning counts them), an address no section writes gets the fill byte |
+| `-o file` | the output (default `a.out`, `a.bin` with `-F bin`, `a.hex` with `-F ihex`) |
+| `-e sym\|addr` | the entry point (default: the start of the code) |
+| `-u sym` | enter sym as undefined, to take it from an archive |
+| `-t addr` | the address of the code (default 0) |
+| `-d addr` | the address of the data (default: behind the code; 0 with `-i`) |
+| `-b addr` | the address of the bss (default: behind the data) |
+| `-i` | separate code and data spaces (magic E711) |
+| `-s` | no symbols in the load module |
+| `-F aout\|bin\|ihex` | the format of the output (default `aout`) |
+| `-W lo:hi` | the window lo to hi (both included) of the image; bytes outside are left out with a warning, addresses inside that nothing writes get the fill byte |
 | `-P byte` | the fill byte (default `0xff`, the erased EPROM) |
-| `-Z size[:n]` | split into parts of size bytes: with n lanes (the address mod n; 2: the even and the odd bytes of a 16-bit bus) the files `NAME.PART.LANE`, else `NAME.PART`; the addresses of Intel-Hex start at 0 in each part |
-| `-D` | the data space of a program with separate I and D (`-i`) instead of its code |
+| `-Z size[:lanes]` | split the image into files of size bytes; with n lanes the address mod n chooses the file (2: the even and the odd bytes of a 16-bit bus): `NAME.PART.LANE`, else `NAME.PART`; the Intel-Hex addresses start at 0 in each file |
+| `-D` | the image of the data space (with `-i`) instead of the code space |
+| `-M map` | write a map: the areas, the objects with their addresses, the symbols by address and by name |
+| `-L dir` | a directory for `-l` (searched in the order given) |
+| `-l name` | the archive `libname.a` from the `-L` directories |
 
-The address of each byte comes from the segment table: the code at the address of `-b`/`-bt` (else 0), the data at
-the one of `-bd` (else behind the code; with `-i` at 0 of the data space). `-F` cannot be combined with `-r`.
+## The link
 
-    plzld -F bin -W 0:0x3fff -Z 4096:2 -o MON16 p.init.o ...   # 4 EPROMs of 4 KiB: MON16.0.0 MON16.0.1 MON16.1.0 MON16.1.1
+- The code of all objects in the order of the command line, then their data, then their bss, then the commons (an
+  undefined symbol with a size: the largest size of all objects); every part starts on an even address.
+- `_etext`, `_edata` and `_end` are defined when a program uses them: the end of the code, of the data, of the bss.
+- An archive gives the members that define a symbol undefined at that point; it is read again until no member is
+  taken, so the order of its members does not matter. A common does not take a member. Members that are no objects
+  (`__.SYMDEF`) are skipped.
+- Errors: a symbol defined twice, an undefined symbol (with the object that uses it first), overlapping areas, a
+  relocation of another object format. plzld then writes no output and exits with status 1. A program beyond
+  64 KiB is an error too.
 
-## Source
+## The formats
 
-Ported from the loader of the P8000 project (github.com/OlliL/P8000: `WEGA/src/cmd/ld`, reconstructed from the
-binary of WEGA, and its build for the host, `WEGA/host/ld`): ld.c, symbols.c, copyname.c, printname.c with the
-names and the order of the original. The variables of numbers that the original keeps in a `char` are `signed char`
-(the `char` of the Z8000 compiler is signed): the result does not depend on the `char` of the host (tested with
-`-fsigned-char` and `-funsigned-char`).
+- `aout`: the load module (s.out): header, segment table, image, the defined global symbols. An address set by
+  `-t`, `-d` or `-b` goes into the segment table and must be a multiple of 0x100.
+- `bin`: the bytes from the lowest to the highest address the program writes (or the window), gaps filled with
+  the fill byte.
+- `ihex`: Intel-Hex, data records of 16 bytes and the end record; without `-W` and `-Z` only the bytes the program
+  writes.
+
+## Not supported yet
+
+- segmented objects (Z8001) and 8-bit objects (Z8, Z80);
+- objects of the Zilog format (`plzasmz8000 -z`, the assemblers of UDOS);
+- a relocatable output (an object made from objects).
 
 ## Tests
 
-`make check` runs plzld on every case of tests/cases and compares the result; the format: tests/README.md. The cases
-img_* of the image have their expected files from a model of the options (not from plzld) applied to the load module
-of the original ld.
-
-## Open
-
-- the segmented loaders of WEGA (`sld`, `gld`);
-- the objects of the Zilog format (`plzasmz8000 -z`, the assemblers of UDOS) as input;
-- the image of the 8-bit objects: the order of the bytes of their words in the load module is not yet checked
-  against a program of the 8-bit cross tools.
+`make check` runs plzld on every case of tests/ and compares the result; the format: tests/README.md.

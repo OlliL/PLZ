@@ -1,2 +1,0 @@
-_bc	 ld: liby.a(d.o): - warning: symbol redefined in archive
-_undef_f ld: liby.a(u.o): - warning: symbol redefined in archive

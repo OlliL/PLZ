@@ -1,6 +1,0 @@
-_bc	 ld: libx.a(d.o): - warning: symbol redefined in archive
-_bc	 ld: libx.a(d.o): - warning: symbol redefined in archive
-_undef_f ld: libx.a(u.o): - warning: symbol redefined in archive
-Undefined:
-_e1
-_main

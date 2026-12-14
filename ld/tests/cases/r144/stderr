@@ -1,2 +1,0 @@
-_exit	 ld: /lib/libc.a(cuexit.o): - warning: symbol redefined in archive
-ld: warning, -r option overrides -t, -b

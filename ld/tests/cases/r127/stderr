@@ -1,9 +1,0 @@
-_main	 ld: /lib/liby.a(main.o): - warning: symbol redefined in archive
-Undefined:
-__callex
-_exit
-_undef_f
-_end
-_etext
-_edata
-_printf

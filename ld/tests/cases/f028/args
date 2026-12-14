@@ -1,9 +1,0 @@
--bb
-0x8000
--o
-t
-/lib/crt0.o
-a.o
-b.o
-u.o
--lc

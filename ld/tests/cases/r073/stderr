@@ -1,9 +1,0 @@
-Undefined:
-__callex
-_exit
-_yylex
-_end
-_etext
-_edata
-_printf
-_main	 a.o: - Multiply defined
