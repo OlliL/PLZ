@@ -1,6 +1,7 @@
 /*
  * longmath.c: longmath.p of /bin/as (PLZ/SYS): the LONG arithmetic of the expressions, operands and result by
- * pointer: - NOT + - * / MOD AND OR XOR, the relations (TRUE %FF, FALSE 0), the shifts.
+ * pointer: - NOT + - * / MOD AND OR XOR, the relations (TRUE %FF, FALSE 0), the shifts. A long is two words,
+ * the high one first (LW of the sources: the operands are often two WORD variables side by side).
  *
  * The divisions (ldiv, lmod, lshr) are compiled by plzcg as DIVL of 0:a by b for b >= 0, and for b >= 2^31 as a
  * compare: plzcg jumps there into the middle of `addl rr8,#1` (its last word %0001 is taken as `addb rh1,#..`,
@@ -11,6 +12,9 @@
  * %80000000/1 = %80000000, %FFFFFFFF/3 = %55555555.
  */
 #include "plzasm.h"
+
+static LONG lw(const WORD *p) { return (LONG)p[0] << 16 | p[1]; }
+static void slw(WORD *p, LONG v) { p[0] = (WORD)(v >> 16); p[1] = (WORD)v; }
 
 /* a / b and a MOD b as the code of plzcg computes them (above) */
 static LONG divq(LONG a, LONG b)
@@ -35,35 +39,32 @@ static LONG_INTEGER ret_byte; /* RET_BYTE of the module (INTERNAL) */
 static LONG pow2;
 static LONG_INTEGER tmp;
 
-void lneg(LONG *a, LONG *r) { *r = (LONG)0 - *a; }
-void lnot(LONG *a, LONG *r) { *r = ~*a; }
-void ladd(LONG *a, LONG *b, LONG *r) { *r = *a + *b; }
-void lsub(LONG *a, LONG *b, LONG *r) { *r = *a - *b; }
-void lmul(LONG *a, LONG *b, LONG *r) { *r = *a * *b; }
-
-void as_ldiv(LONG *a, LONG *b, LONG *r) { *r = divq(*a, *b); }
-void lmod(LONG *a, LONG *b, LONG *r) { *r = divr(*a, *b); }
-
-void land(LONG *a, LONG *b, LONG *r) { *r = *a & *b; }
-void lor(LONG *a, LONG *b, LONG *r) { *r = *a | *b; }
-void lxor(LONG *a, LONG *b, LONG *r) { *r = *a ^ *b; }
-BYTE leq(LONG *a, LONG *b) { return *a == *b ? TRUE : FALSE; }
-BYTE lne(LONG *a, LONG *b) { return *a != *b ? TRUE : FALSE; }
-BYTE llt(LONG *a, LONG *b) { return *a < *b ? TRUE : FALSE; }
-BYTE lle(LONG *a, LONG *b) { return *a <= *b ? TRUE : FALSE; }
-BYTE lgt(LONG *a, LONG *b) { return *a > *b ? TRUE : FALSE; }
-BYTE lge(LONG *a, LONG *b) { return *a >= *b ? TRUE : FALSE; }
+void lneg(WORD *a, WORD *r) { slw(r, (LONG)0 - lw(a)); }
+void lnot(WORD *a, WORD *r) { slw(r, ~lw(a)); }
+void ladd(WORD *a, WORD *b, WORD *r) { slw(r, lw(a) + lw(b)); }
+void lsub(WORD *a, WORD *b, WORD *r) { slw(r, lw(a) - lw(b)); }
+void lmul(WORD *a, WORD *b, WORD *r) { slw(r, lw(a) * lw(b)); }
+void as_ldiv(WORD *a, WORD *b, WORD *r) { slw(r, divq(lw(a), lw(b))); }
+void lmod(WORD *a, WORD *b, WORD *r) { slw(r, divr(lw(a), lw(b))); }
+void land(WORD *a, WORD *b, WORD *r) { slw(r, lw(a) & lw(b)); }
+void lor(WORD *a, WORD *b, WORD *r) { slw(r, lw(a) | lw(b)); }
+void lxor(WORD *a, WORD *b, WORD *r) { slw(r, lw(a) ^ lw(b)); }
+BYTE leq(WORD *a, WORD *b) { return lw(a) == lw(b) ? TRUE : FALSE; }
+BYTE lne(WORD *a, WORD *b) { return lw(a) != lw(b) ? TRUE : FALSE; }
+BYTE llt(WORD *a, WORD *b) { return lw(a) < lw(b) ? TRUE : FALSE; }
+BYTE lle(WORD *a, WORD *b) { return lw(a) <= lw(b) ? TRUE : FALSE; }
+BYTE lgt(WORD *a, WORD *b) { return lw(a) > lw(b) ? TRUE : FALSE; }
+BYTE lge(WORD *a, WORD *b) { return lw(a) >= lw(b) ? TRUE : FALSE; }
 
 /* r := a shifted right by n (left for n < 0) through a power of 2. For n = 0 r is not written (the caller then
    has 0: a quirk of the original). The power 2^|n| is counted up: for |n| >= 32 it is 0 (a / 0 is a, a * 0 is 0),
    for |n| = 31 it is 2^31 (a / 2^31 is a for a < 2^31, else 1: divq). */
-void lshr(LONG *a, LONG *n, LONG *r)
+void lshr(WORD *a, WORD *n, WORD *r)
 {
-	LONG_INTEGER sn = (LONG_INTEGER)*n;
+	LONG_INTEGER sn = (LONG_INTEGER)lw(n);
 	LONG absn = sn < 0 ? (LONG)0 - (LONG)sn : (LONG)sn;
 
 	if (sn != 0) {
-		/* the loop of the original: pow doubles ret_byte times, ret_byte up to ABS n */
 		ret_byte = 0;
 		pow2 = 1;
 		for (;;) {
@@ -77,15 +78,18 @@ void lshr(LONG *a, LONG *n, LONG *r)
 			}
 		}
 		if (sn > 0)
-			*r = divq(*a, pow2);
+			slw(r, divq(lw(a), pow2));
 		else
-			*r = *a * pow2;
+			slw(r, lw(a) * pow2);
 	}
 }
 
 /* r := a shifted left by n (lshr by -n). */
-void lshl(LONG *a, LONG *n, LONG *r)
+void lshl(WORD *a, WORD *n, WORD *r)
 {
-	tmp = (LONG_INTEGER)((LONG)0 - *n);
-	lshr(a, (LONG *)&tmp, r);
+	WORD t[2];
+
+	slw(t, (LONG)0 - lw(n));
+	tmp = (LONG_INTEGER)lw(t);
+	lshr(a, t, r);
 }

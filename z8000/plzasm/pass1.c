@@ -1,0 +1,82 @@
+/*
+ * pass1.c: pass1.p of /bin/as (PLZ/SYS, data only): the global data of pass 1 (0x5a06.. in the original).
+ * Meanings: pass1.h and DATA.md of the reconstructed sources.
+ */
+#include "pass1.h"
+
+BYTE x5a06;
+BYTE typ = TRUE;
+BYTE tok = TRUE;
+BYTE sflags = TRUE;
+BYTE lflags = 2;
+WORD tval[2] = {TRUE, TRUE};
+BYTE nexttyp = TRUE;
+BYTE nexttok = TRUE;
+BYTE nextsflags = TRUE;
+WORD nval[2] = {TRUE, TRUE};
+BYTE condcode;
+WORD cndlevel;
+WORD cpbid;
+WORD cplid;
+WORD cpwid;
+WORD curid;
+WORD curprocid;
+WORD cursym;
+WORD datasectid;
+BYTE deflabfound;
+WORD dolabelid;
+BYTE emptybrks;
+WORD x5a30;
+WORD eols;
+BYTE *endopbufptr;
+BYTE x5a36 = 'R';
+WORD x5a38, x5a3a, x5a3c, x5a3e, x5a40;
+WORD lastlabelid;
+WORD lastlocal;
+BYTE *lastopbufptr;
+BYTE lastopr;
+WORD lastpsym;
+WORD lc;
+BYTE listoff;
+BYTE localdecl;
+BYTE x5a50;
+BYTE locflag;
+BYTE locmode;
+WORD longval[2]; /* longval and x5a56 behind it: read as a long by orgstmt */
+BYTE initmode;
+WORD modid;
+WORD nexteols;
+WORD nextid = 2;
+WORD nextloc = 999;
+WORD *pnval;
+BYTE noerror = TRUE;
+BYTE nostars;
+BYTE nxt_ch = TRUE;
+WORD x5a68;
+BYTE oprexprflag;
+WORD progsectid;
+WORD x5a6e;
+WORD regsectid;
+BYTE sameflag = TRUE;
+BYTE savesc = 1;
+BYTE sc = TRUE;
+BYTE x5a75;
+WORD *ptval;
+BYTE sectdefault = TRUE;
+BYTE seencode;
+BYTE sflag;
+BYTE stararray;
+WORD x5a7c = 1;
+WORD symtab_top = 0x7FFF;
+WORD x5a80 = TRUE;
+WORD x5a82 = 2;
+WORD pwtab;
+BYTE errmsg[] = "ERROR ";
+BYTE opbuffer[128];
+BYTE oprbuf[6];
+BYTE tokbuf[128];
+BYTE *endopbuf = &opbuffer[127];
+BYTE *endopr = &oprbuf[5];
+BYTE *opbufptr = &opbuffer[0];
+BYTE *oprptr = &oprbuf[0];
+BYTE *tokstr = &tokbuf[0];

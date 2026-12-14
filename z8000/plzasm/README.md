@@ -53,10 +53,21 @@ Measured on the way (the original under the Z8000 emulator):
 - the LONG division of plzcg (ldiv, lmod, lshr) for a divisor of 2^31 or more jumps into the middle of an
   instruction: a / b is a for a < b; a / 0 is a, a MOD 0 is 0 (longmath.c).
 
+## Open
+
+- **The stack of the original.** getmem takes the data space up to %F000, so the stack of /bin/as has the 4 KiB
+  above it: a deep recursion (IF .. CASE nested 20 deep, an expression in 60 parentheses) ends in "Memory fault"
+  (status 139) there. This program does not count its stack yet (the corpus: stmt_*_nestcase_*, err_longtok*).
+- **UNSET results.** A few procedures of the original return a value they never set after an error: a word of
+  their stack frame left by an earlier call (field after error %66 gives %FE7A in err_paren). Marked UNSET in the
+  sources; here 0 or the value the caller had.
+- **Endless loops of the original** are endless here too: `'%` at the end of a line (escape: the CR is taken
+  again and again, error %E6 written forever; the corpus case err_strings).
+
 ## State
 
 | Part | State |
 |---|---|
 | the resident part: zdriver, plzio, unixio, sstpage, soverlay, fio, cmdline, cmdio, longmath, cpu, main, the data of version, pst, tables | ported; the command line and its errors as the original (missing source, bad option, long names, -d, -o, -v) |
-| pass 1 (p1main .. end.one) | not yet |
+| pass 1 (p1main .. end.one) | ported; the intermediate file (-i) of 1694 of the 1707 cases of the corpus (without the -z variants) byte-identical (2026-12-14); open: below |
 | pass 2 (p2main .. end.two, a.out and zobj) | not yet |

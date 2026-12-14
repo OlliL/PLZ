@@ -25,6 +25,9 @@ typedef int32_t LONG_INTEGER;
 #define CR 0x0D
 #define NAMELEN 68
 
+/* a WORD as the INTEGER of the Z8000 (two's complement, without the implementation-defined conversion of C) */
+#define S16(x) ((INTEGER)(((WORD)(x) & 0x8000) ? (long)(WORD)(x) - 0x10000 : (long)(WORD)(x)))
+
 /* dspace.c (host): the data space of the original */
 #define END_ADDR 0x7106 /* _end of /bin/as: data 0x6d00 + bss 0x406 (its header); getmem starts there */
 #define SYMSTORE 0x1ce0 /* symstore.s: 6432 bytes */
@@ -93,25 +96,25 @@ void as_puts(BYTE lu, BYTE *s, WORD len);
 BYTE as_getc(void);
 void as_fopen(BYTE lu, BYTE *name, BYTE mode);
 
-/* longmath.c (ldiv of the original: as_ldiv) */
-void lneg(LONG *a, LONG *r);
-void lnot(LONG *a, LONG *r);
-void ladd(LONG *a, LONG *b, LONG *r);
-void lsub(LONG *a, LONG *b, LONG *r);
-void lmul(LONG *a, LONG *b, LONG *r);
-void as_ldiv(LONG *a, LONG *b, LONG *r);
-void lmod(LONG *a, LONG *b, LONG *r);
-void land(LONG *a, LONG *b, LONG *r);
-void lor(LONG *a, LONG *b, LONG *r);
-void lxor(LONG *a, LONG *b, LONG *r);
-BYTE leq(LONG *a, LONG *b);
-BYTE lne(LONG *a, LONG *b);
-BYTE llt(LONG *a, LONG *b);
-BYTE lle(LONG *a, LONG *b);
-BYTE lgt(LONG *a, LONG *b);
-BYTE lge(LONG *a, LONG *b);
-void lshr(LONG *a, LONG *n, LONG *r);
-void lshl(LONG *a, LONG *n, LONG *r);
+/* longmath.c (ldiv of the original: as_ldiv); a long is WORD[2], the high word first */
+void lneg(WORD *a, WORD *r);
+void lnot(WORD *a, WORD *r);
+void ladd(WORD *a, WORD *b, WORD *r);
+void lsub(WORD *a, WORD *b, WORD *r);
+void lmul(WORD *a, WORD *b, WORD *r);
+void as_ldiv(WORD *a, WORD *b, WORD *r);
+void lmod(WORD *a, WORD *b, WORD *r);
+void land(WORD *a, WORD *b, WORD *r);
+void lor(WORD *a, WORD *b, WORD *r);
+void lxor(WORD *a, WORD *b, WORD *r);
+BYTE leq(WORD *a, WORD *b);
+BYTE lne(WORD *a, WORD *b);
+BYTE llt(WORD *a, WORD *b);
+BYTE lle(WORD *a, WORD *b);
+BYTE lgt(WORD *a, WORD *b);
+BYTE lge(WORD *a, WORD *b);
+void lshr(WORD *a, WORD *n, WORD *r);
+void lshl(WORD *a, WORD *n, WORD *r);
 
 /* cpu.c: the global data of as (shared by pass 1 and pass 2) and its small procedures (abort: as_abort) */
 typedef struct {
