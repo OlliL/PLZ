@@ -1,0 +1,31 @@
+_exit	 ld: /lib/libc.a(cuexit.o): - warning: symbol redefined in archive
+_printf	 ld: /lib/libc.a(printf.o): - warning: symbol redefined in archive
+_fprintf ld: /lib/libc.a(printf.o): - warning: symbol redefined in archive
+_sprintf ld: /lib/libc.a(printf.o): - warning: symbol redefined in archive
+_fflush	 ld: /lib/libc.a(flsbuf.o): - warning: symbol redefined in archive
+_fclose	 ld: /lib/libc.a(flsbuf.o): - warning: symbol redefined in archive
+_exit	 ld: /lib/libc.a(cuexit.o): - warning: symbol redefined in archive
+_malloc	 ld: /lib/libc.a(malloc.o): - warning: symbol redefined in archive
+_free	 ld: /lib/libc.a(malloc.o): - warning: symbol redefined in archive
+_realloc ld: /lib/libc.a(malloc.o): - warning: symbol redefined in archive
+_calloc	 ld: /lib/libc.a(malloc.o): - warning: symbol redefined in archive
+_cfree	 ld: /lib/libc.a(malloc.o): - warning: symbol redefined in archive
+_isatty	 ld: /lib/libc.a(isatty.o): - warning: symbol redefined in archive
+_stty	 ld: /lib/libc.a(stty.o): - warning: symbol redefined in archive
+_gtty	 ld: /lib/libc.a(stty.o): - warning: symbol redefined in archive
+_strcpy	 ld: /lib/libc.a(strcpy.o): - warning: symbol redefined in archive
+nd	 ld: /lib/libc.a(brk.o): - warning: symbol redefined in archive
+_brk	 ld: /lib/libc.a(brk.o): - warning: symbol redefined in archive
+_sbrk	 ld: /lib/libc.a(brk.o): - warning: symbol redefined in archive
+_close	 ld: /lib/libc.a(close.o): - warning: symbol redefined in archive
+_ioctl	 ld: /lib/libc.a(ioctl.o): - warning: symbol redefined in archive
+_write	 ld: /lib/libc.a(write.o): - warning: symbol redefined in archive
+_deverr	 ld: /lib/libc.a(cerror.o): - warning: symbol redefined in archive
+_errno	 ld: /lib/libc.a(cerror.o): - warning: symbol redefined in archive
+cerror	 ld: /lib/libc.a(cerror.o): - warning: symbol redefined in archive
+Undefined:
+_b1
+_end
+_etext
+_edata
+__cleanup /lib/libc.a(flsbuf.o): - Multiply defined

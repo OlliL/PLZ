@@ -1,0 +1,7 @@
+-i
+-o
+t
+/lib/crt0.o
+a.o
+libx.a
+-lc

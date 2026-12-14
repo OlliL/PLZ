@@ -1,0 +1,2 @@
+ld: lc.a(flsbuf.o): Warning - only 8 characters of name are significant
+__cleanu ld: lc.a(flsbuf.o): - Multiply defined

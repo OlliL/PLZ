@@ -1,0 +1,11 @@
+_bdat	 ld: libx.a(b.o): - warning: symbol redefined in archive
+_b1	 ld: libx.a(b.o): - warning: symbol redefined in archive
+_bc	 ld: libx.a(d.o): - warning: symbol redefined in archive
+_d1	 ld: libx.a(d.o): - warning: symbol redefined in archive
+_main	 ld: /lib/libl.a(main.o): - warning: symbol redefined in archive
+Undefined:
+_end
+_etext
+_edata
+_printf
+_undef_f u.o: - Multiply defined

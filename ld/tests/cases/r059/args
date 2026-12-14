@@ -1,0 +1,15 @@
+-X
+-x
+-w
+-r
+-u
+_e1
+-o
+t
+liby.a
+/lib/crt0.o
+u.o
+lcr.a
+f.o
+c.o
+-lm

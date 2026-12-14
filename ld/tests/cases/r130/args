@@ -1,0 +1,6 @@
+-w
+-o
+t
+a.o
+/lib/libc.a
+librx.a

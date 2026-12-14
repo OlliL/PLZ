@@ -1,0 +1,11 @@
+-S
+-e
+_main
+-o
+t
+d.o
+c.o
+f.o
+lc.a
+libs2.a
+libs2.a

@@ -1,0 +1,13 @@
+-u
+_e1
+-o
+t
+/lib/crt0.o
+b.o
+a.o
+c.o
+-ly
+e.o
+u.o
+lcr.a
+-ll

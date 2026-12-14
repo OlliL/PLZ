@@ -1,0 +1,17 @@
+-X
+-S
+-x
+-u
+_d1
+-t
+0xf000
+-t
+0xa000
+-o
+t
+libs1.a
+librx.a
+/lib/crt0.o
+a.o
+lc.a
+libs2.a

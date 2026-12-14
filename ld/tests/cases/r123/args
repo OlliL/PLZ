@@ -1,0 +1,14 @@
+-r
+-u
+_printf
+-o
+t
+a.o
+e.o
+lc.a
+liby.a
+c.o
+u.o
+f.o
+-lm
+/lib/libc.a

@@ -1,0 +1,15 @@
+ld: text area wrap around
+_free	 /lib/libc.a(malloc.o): - Multiply defined
+_realloc /lib/libc.a(malloc.o): - Multiply defined
+_calloc	 /lib/libc.a(malloc.o): - Multiply defined
+_cfree	 /lib/libc.a(malloc.o): - Multiply defined
+_isatty	 /lib/libc.a(isatty.o): - Multiply defined
+_stty	 /lib/libc.a(stty.o): - Multiply defined
+_gtty	 /lib/libc.a(stty.o): - Multiply defined
+_strcpy	 /lib/libc.a(strcpy.o): - Multiply defined
+_brk	 /lib/libc.a(brk.o): - Multiply defined
+_sbrk	 /lib/libc.a(brk.o): - Multiply defined
+_close	 /lib/libc.a(close.o): - Multiply defined
+_ioctl	 /lib/libc.a(ioctl.o): - Multiply defined
+_write	 /lib/libc.a(write.o): - Multiply defined
+cerror	 /lib/libc.a(cerror.o): - Multiply defined

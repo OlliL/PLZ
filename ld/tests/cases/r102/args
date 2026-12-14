@@ -1,0 +1,12 @@
+-w
+-u
+_bc
+-bt
+0x4000
+-o
+t
+libs2.a
+/lib/crt0.o
+d.o
+-lm
+libs1.a

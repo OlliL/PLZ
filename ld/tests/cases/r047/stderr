@@ -1,0 +1,15 @@
+_bdat	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_b1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_undef_f ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_e1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_bdat	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_b1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_bc	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_d1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_undef_f ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_e1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_bc	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+Undefined:
+__callex
+_exit
+_main

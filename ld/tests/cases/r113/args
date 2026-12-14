@@ -1,0 +1,12 @@
+-bt
+0xa000
+-b
+0x9000
+-o
+t
+b.o
+liby.a
+-ly
+libs2.a
+d.o
+-lc

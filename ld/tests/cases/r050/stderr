@@ -1,0 +1,8 @@
+Undefined:
+__callex
+_exit
+_end
+_etext
+_edata
+_printf
+_e1	 e.o: - Multiply defined

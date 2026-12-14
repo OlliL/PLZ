@@ -1,0 +1,9 @@
+-Nl
+-d
+-tt
+0x9000
+-o
+t
+/lib/crt0.o
+a.o
+lc.a

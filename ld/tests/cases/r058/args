@@ -1,0 +1,14 @@
+-w
+-S
+-s
+-u
+_e1
+-e
+_b1
+-o
+t
+/lib/crt0.o
+c.o
+e.o
+-lc
+lcr.a

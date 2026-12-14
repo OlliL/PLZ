@@ -1,0 +1,13 @@
+-td
+0x2000
+-o
+t
+e.o
+u.o
+c.o
+lc.a
+libs2.a
+-lc
+f.o
+b.o
+-lm

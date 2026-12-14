@@ -1,0 +1,11 @@
+-d
+-Ns
+-r
+-e
+_main
+-o
+t
+f.o
+u.o
+b.o
+liby.a

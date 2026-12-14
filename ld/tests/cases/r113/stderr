@@ -1,0 +1,7 @@
+_bdat	 ld: liby.a(b.o): - warning: symbol redefined in archive
+_b1	 ld: liby.a(b.o): - warning: symbol redefined in archive
+_bdat	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_b1	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+ld: warning, -b overrides -bt
+_bc	 ld: d.o: - Multiply defined
+_d1	 d.o: - Multiply defined

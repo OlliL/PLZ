@@ -1,0 +1,2 @@
+_bdat	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_b1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive

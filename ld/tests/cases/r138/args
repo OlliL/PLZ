@@ -1,0 +1,7 @@
+-S
+-o
+t
+libs2.a
+libs1.a
+b.o
+libs1.a

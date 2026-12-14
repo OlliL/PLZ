@@ -1,0 +1,15 @@
+-w
+-d
+-u
+_d1
+-e
+_b1
+-o
+t
+libs2.a
+liby.a
+f.o
+d.o
+u.o
+libs2.a
+libx.a

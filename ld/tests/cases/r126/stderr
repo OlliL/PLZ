@@ -1,0 +1,19 @@
+_dd	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_names	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_c1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_a_very_long_symbol_name_here_for_testing ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_c2	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_bc	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_d1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_bc	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_bc	 ld: liby.a(d.o): - warning: symbol redefined in archive
+_d1	 ld: liby.a(d.o): - warning: symbol redefined in archive
+_dd	 ld: liby.a(c.o): - warning: symbol redefined in archive
+_names	 ld: liby.a(c.o): - warning: symbol redefined in archive
+_c1	 ld: liby.a(c.o): - warning: symbol redefined in archive
+_a_very_long_symbol_name_here_for_testing ld: liby.a(c.o): - warning: symbol redefined in archive
+_c2	 ld: liby.a(c.o): - warning: symbol redefined in archive
+Undefined:
+__callex
+_exit
+_main

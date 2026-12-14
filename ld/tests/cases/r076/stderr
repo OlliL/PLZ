@@ -1,0 +1,1 @@
+_main	 ld: /lib/libl.a(main.o): - warning: symbol redefined in archive

@@ -1,0 +1,10 @@
+-e
+start
+-o
+t
+a.o
+f.o
+u.o
+c.o
+d.o
+liby.a

@@ -1,0 +1,10 @@
+-S
+-x
+-w
+-r
+-o
+t
+/lib/crt0.o
+c.o
+/lib/libc.a
+/lib/libc.a

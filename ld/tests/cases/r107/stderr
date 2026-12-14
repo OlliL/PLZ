@@ -1,0 +1,7 @@
+_ginit	 ld: a.o: - Multiply defined
+_gstr	 a.o: - Multiply defined
+_fp	 a.o: - Multiply defined
+_ptr	 a.o: - Multiply defined
+_main	 a.o: - Multiply defined
+_bdat	 b.o: - Multiply defined
+_b1	 b.o: - Multiply defined

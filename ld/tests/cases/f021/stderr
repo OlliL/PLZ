@@ -1,0 +1,3 @@
+_etext	 ld: -- Multiply defined
+_edata	 -- Multiply defined
+_end	 -- Multiply defined

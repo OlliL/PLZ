@@ -1,0 +1,10 @@
+-bd
+0x123
+-o
+t
+/lib/crt0.o
+c.o
+libx.a
+-lm
+libx.a
+libs1.a

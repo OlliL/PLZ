@@ -1,0 +1,14 @@
+-X
+-Nl
+-td
+0x1000
+-bd
+0x4000
+-o
+t
+-lc
+liby.a
+a.o
+f.o
+-ll
+liby.a

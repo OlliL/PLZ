@@ -1,0 +1,10 @@
+-d
+-o
+t
+c.o
+e.o
+/lib/libc.a
+f.o
+-lc
+lcr.a
+libs1.a

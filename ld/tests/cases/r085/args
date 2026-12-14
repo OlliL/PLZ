@@ -1,0 +1,12 @@
+-d
+-s
+-Nl
+-e
+_main
+-o
+t
+-ly
+a.o
+libs1.a
+liby.a
+libs2.a

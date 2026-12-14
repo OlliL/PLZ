@@ -1,0 +1,17 @@
+-e
+start
+-b
+0x100
+-o
+t
+/lib/crt0.o
+-ll
+b.o
+c.o
+d.o
+librx.a
+a.o
+-ly
+f.o
+-ll
+-lm

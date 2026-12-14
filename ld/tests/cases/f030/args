@@ -1,0 +1,10 @@
+-i
+-b
+0x1000
+-o
+t
+/lib/crt0.o
+a.o
+b.o
+u.o
+-lc

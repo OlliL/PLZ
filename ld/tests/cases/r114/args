@@ -1,0 +1,16 @@
+-w
+-tt
+0xa000
+-bb
+0x123
+-o
+t
+libs1.a
+libs2.a
+/lib/crt0.o
+c.o
+libs1.a
+f.o
+d.o
+u.o
+-lm

@@ -1,0 +1,13 @@
+-x
+-u
+_printf
+-o
+t
+/lib/crt0.o
+libs2.a
+c.o
+a.o
+b.o
+-lc
+u.o
+-lm

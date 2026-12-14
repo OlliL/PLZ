@@ -1,0 +1,17 @@
+_ginit	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_gstr	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_fp	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_ptr	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_main	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_dd	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_names	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_c1	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_a_very_long_symbol_name_here_for_testing ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_c2	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_bdat	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+_b1	 ld: libs2.a(__.SYMDEF): - warning: symbol redefined in archive
+Undefined:
+_end
+_etext
+_edata
+_undef_f

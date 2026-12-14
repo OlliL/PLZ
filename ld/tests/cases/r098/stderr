@@ -1,0 +1,2 @@
+ld: warning, -b overrides -td
+_bc	 ld: d.o: - Multiply defined

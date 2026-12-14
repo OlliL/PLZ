@@ -1,0 +1,14 @@
+-i
+-d
+-Ns
+-u
+_e1
+-o
+t
+/lib/crt0.o
+-lm
+/lib/libc.a
+f.o
+libx.a
+u.o
+libx.a

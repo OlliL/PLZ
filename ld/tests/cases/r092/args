@@ -1,0 +1,17 @@
+-i
+-Ns
+-Nl
+-u
+_bc
+-e
+_b1
+-t
+0x2000
+-o
+t
+/lib/crt0.o
+f.o
+c.o
+u.o
+liby.a
+/lib/libc.a

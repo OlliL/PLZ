@@ -1,0 +1,13 @@
+-Nl
+-S
+-e
+_main
+-o
+t
+/lib/crt0.o
+-ly
+a.o
+-ly
+b.o
+-ll
+/lib/libc.a

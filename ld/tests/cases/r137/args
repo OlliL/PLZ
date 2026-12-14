@@ -1,0 +1,16 @@
+-Nl
+-S
+-tt
+0x2000
+-b
+0x100
+-o
+t
+e.o
+libs2.a
+librx.a
+b.o
+libx.a
+u.o
+a.o
+-ll

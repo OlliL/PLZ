@@ -1,0 +1,11 @@
+-i
+-u
+_printf
+-o
+t
+libx.a
+b.o
+liby.a
+-ll
+/lib/libc.a
+-ly

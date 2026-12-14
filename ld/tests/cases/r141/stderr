@@ -1,0 +1,7 @@
+_e1	 ld: libs1.a(__.SYMDEF): - warning: symbol redefined in archive
+_exit	 ld: lcr.a(__.SYMDEF): - warning: symbol redefined in archive
+Undefined:
+_main
+Entry point not in text
+_bc	 d.o: - Multiply defined
+_d1	 d.o: - Multiply defined

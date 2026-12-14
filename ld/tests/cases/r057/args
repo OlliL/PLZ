@@ -1,0 +1,15 @@
+-d
+-s
+-x
+-o
+t
+/lib/crt0.o
+b.o
+c.o
+libs2.a
+a.o
+librx.a
+liby.a
+f.o
+libs1.a
+lcr.a

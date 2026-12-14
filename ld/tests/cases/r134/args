@@ -1,0 +1,10 @@
+-i
+-w
+-Ns
+-o
+t
+/lib/crt0.o
+u.o
+b.o
+lcr.a
+-lc

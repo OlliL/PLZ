@@ -1,0 +1,15 @@
+-s
+-bb
+0x4000
+-o
+t
+/lib/crt0.o
+/lib/libc.a
+c.o
+f.o
+-lm
+-ll
+u.o
+b.o
+d.o
+liby.a

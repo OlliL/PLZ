@@ -1,0 +1,11 @@
+-b
+0x1000
+-o
+t
+c.o
+b.o
+d.o
+-lc
+f.o
+e.o
+liby.a

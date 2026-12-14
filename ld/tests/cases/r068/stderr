@@ -1,0 +1,10 @@
+_bc	 ld: libx.a(d.o): - warning: symbol redefined in archive
+_d1	 ld: libx.a(d.o): - warning: symbol redefined in archive
+Undefined:
+__callex
+_exit
+_end
+_etext
+_edata
+_printf
+_bc	 f.o: - Multiply defined

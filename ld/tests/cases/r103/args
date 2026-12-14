@@ -1,0 +1,12 @@
+-u
+_d1
+-tb
+0x9000
+-bt
+0x123
+-o
+t
+/lib/crt0.o
+d.o
+e.o
+-ly
