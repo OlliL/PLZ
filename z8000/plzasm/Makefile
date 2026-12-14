@@ -15,7 +15,10 @@ $(PROG): $(OBJS)
 %.o: %.c $(HDRS)
 	$(CC) $(CFLAGS) -c -o $@ $<
 
+check: $(PROG)
+	sh tests/check.sh ./$(PROG)
+
 clean:
 	rm -f $(PROG) *.o
 
-.PHONY: all clean
+.PHONY: all check clean

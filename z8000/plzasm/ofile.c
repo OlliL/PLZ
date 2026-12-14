@@ -659,6 +659,12 @@ static void assembleinstr(void)
 	}
 }
 
+/* x / 2 as plzcg compiles an INTEGER divided by 2: `sra r,#1`, rounded down (-19 / 2 is -10; C rounds to 0) */
+static INTEGER half(INTEGER x)
+{
+	return x >= 0 ? (INTEGER)(x / 2) : (INTEGER)(-((1 - x) / 2));
+}
+
 /* The code of the instruction ix (0: a dummy %FFFF %FFFF after an error of pass 1): its operands by the forms of
    opcls (distances of the jumps relative to the next instruction), then assembleinstr. */
 void translateinstr(WORD ix)
@@ -720,8 +726,8 @@ void translateinstr(WORD ix)
 			v = S16(R_F4(OFFP(x617e)));
 			base_ = S16(SIZETABLE(OPT_CL(opcodtabptr)) + locntr);
 			switch (OPCLS(fm, j)) {
-			case 9: v = (INTEGER)(S16(v - base_) / 2); break;
-			case 0x0B: v = (INTEGER)(S16(base_ - v) / 2); break;
+			case 9: v = half(S16(v - base_)); break;
+			case 0x0B: v = half(S16(base_ - v)); break;
 			case 0x0A: v = S16(v - base_); break;
 			}
 			R_SETF4(OFFP(x617e), (WORD)v);

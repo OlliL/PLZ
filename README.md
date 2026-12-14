@@ -31,9 +31,14 @@ processors can be installed side by side.
 
     make                 # every tool, with cc
     make CC=gcc          # or CC=clang
+    make check           # every tool against the expected results of its tests
     make clean
 
 ## Testing
+
+`make check` runs each tool on the cases of its `tests/cases` (input files, arguments, the expected standard output,
+exit status and output files) and needs nothing but a shell: no emulator, no WEGA. The cases are made from the corpus
+of the P8000 project by `tests/mkcases.py`, which runs the original WEGA tool under the Z8000 emulator.
 
 The acceptance test is the corpus of the P8000 project (`WEGA/compare/as`): the original WEGA tools under the Z8000
 emulator against the programs of this repository on every case, comparing object, listing, intermediate file, stdout,

@@ -49,11 +49,25 @@ Rules of the port:
 
 Measured on the way (the original under the Z8000 emulator):
 
+- the symbol NIL (index 0) is address 0 of the data space: pass 1 reads and writes a record there after some errors
+  ($SECTION with a number), over the table ovfiles of the overlay loader; its names then fail ("Overlay file: ...
+  I-space overlay error", status 99), and -z reads other values: dmem holds these bytes (dspace.c, soverlay.c);
+- plzcg compiles an INTEGER divided by 2 as `sra`, rounded down (the distance of a jump, ofile.c: half);
 - the command line of zdriver.p is cut at 100 characters, the name of the program counted: this program counts it
   as `as`, the name the original is called by;
 - getmem gives the whole rest up to %F000 at the first call (%7EFA bytes from _end; its test is the wrong way round);
 - the LONG division of plzcg (ldiv, lmod, lshr) for a divisor of 2^31 or more jumps into the middle of an
   instruction: a / b is a for a < b; a / 0 is a, a MOD 0 is 0 (longmath.c).
+
+## Tests
+
+`make check` (tests/check.sh) runs plzasmz8000 on every case of tests/cases: the files of in/ in an empty directory,
+the arguments of args; stdout, status and the files afterwards (out/: new or changed) must be as there. The cases are
+the results of the original /bin/as on the cases of the corpus compare/as of the P8000 project, made by
+
+    tests/mkcases.py --wega .../P8000/WEGA
+
+(the original under the Z8000 emulator; tests/cases/SKIPPED lists the cases it cannot take and why).
 
 ## Open
 
@@ -61,8 +75,8 @@ Measured on the way (the original under the Z8000 emulator):
   above it: a deep recursion (IF .. CASE nested 20 deep, an expression in 60 parentheses) ends in "Memory fault"
   (status 139) there. This program does not count its stack yet (the corpus: stmt_*_nestcase_*, err_longtok*).
 - **UNSET results.** A few procedures of the original return a value they never set after an error: a word of
-  their stack frame left by an earlier call (field after error %66 gives %FE7A in err_paren). Marked UNSET in the
-  sources; here 0 or the value the caller had.
+  their stack frame left by an earlier call (field after error %66 gives %FE7A: the cases err_paren*, the only ones
+  of the corpus that differ). Marked UNSET in the sources; here 0 or the value the caller had.
 - **Endless loops of the original** are endless here too: `'%` at the end of a line (escape: the CR is taken
   again and again, error %E6 written forever; the corpus case err_strings).
 
