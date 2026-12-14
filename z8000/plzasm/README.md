@@ -61,13 +61,8 @@ Measured on the way (the original under the Z8000 emulator):
 
 ## Tests
 
-`make check` (tests/check.sh) runs plzasmz8000 on every case of tests/cases: the files of in/ in an empty directory,
-the arguments of args; stdout, status and the files afterwards (out/: new or changed) must be as there. The cases are
-the results of the original /bin/as on the cases of the corpus compare/as of the P8000 project, made by
-
-    tests/mkcases.py --wega .../P8000/WEGA
-
-(the original under the Z8000 emulator; tests/cases/SKIPPED lists the cases it cannot take and why).
+`make check` runs plzasmz8000 on every case of tests/cases and compares stdout, the exit status and the files
+afterwards; the format of a case: tests/README.md.
 
 ## Open
 

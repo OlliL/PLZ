@@ -1,8 +1,8 @@
 #!/bin/sh
-# check.sh PROGRAM [CASEDIR]: runs PROGRAM on every case of CASEDIR (default: cases beside this script; made by
-# mkcases.py from the corpus of the P8000 project) in an empty directory with the files of in/ and the arguments of
-# args, and compares stdout, the exit status and every file afterwards with the case: out/ the new or changed
-# files, in/ the others unchanged, nothing else. Prints the cases that differ; status 1 when one does.
+# check.sh PROGRAM [CASEDIR]: runs PROGRAM on every case of CASEDIR (default: cases beside this script; the format:
+# README.md beside it) in an empty directory with the files of in/ and the arguments of args, and compares stdout,
+# the exit status and every file afterwards with the case: out/ the new or changed files, in/ the others unchanged,
+# nothing else. Prints the cases that differ; status 1 when one does.
 prog=$1
 dir=${2:-$(dirname "$0")/cases}
 case $prog in /*) ;; *) prog=$(pwd)/$prog ;; esac
