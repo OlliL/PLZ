@@ -1,45 +1,65 @@
 # PLZ
 
-PLZ (Programming Language Zilog) for the host, written in C99: it builds with gcc and clang and behaves the same with
-both. PLZ is the family of Zilog languages of the late 1970s and early 1980s:
+Cross tools for PLZ, the Programming Language Zilog, to build programs for Zilog processors on a present-day POSIX
+system (tested on Linux with gcc and clang).
 
-- PLZ/ASM, the structured assembly language of the Zilog processors (assembler instructions plus declarations, data
-  types, IF, CASE, DO/OD, procedures, modules);
-- PLZ/SYS, the systems programming language (a compiler front end, a code generator per processor).
+PLZ is the language family Zilog used for its microprocessors around 1980:
 
-The programs reproduce the tools of WEGA, the UNIX of the P8000 (a copy of Zilog's ZEUS): given the same input they
-write the same object file, listing, messages and exit status as the originals. Their sources are the reconstructed
-sources of those tools (the P8000 project, `WEGA/src/cmd/plz`), ported module by module, procedure by procedure; the
-names of modules and procedures are kept so that each piece of C can be traced back to its original.
+- **PLZ/ASM**, a structured assembly language: the machine instructions plus declarations, data types, records and
+  arrays, IF/CASE, DO/OD loops, procedures and modules;
+- **PLZ/SYS**, a systems programming language (a compiler front end and a code generator per processor).
+
+The tools here are faithful reimplementations of the PLZ tools of ZEUS, Zilog's UNIX for the Z8000, in the version
+of WEGA, the operating system of the P8000 computer. For the same input they write the same object file, listing,
+messages and exit status as the original programs, bugs included. They are written in plain C99 and build with gcc
+and clang alike.
+
+## The tools
+
+| Program | Directory | What it is |
+|---|---|---|
+| `plzasmz8000` | `z8000/plzasm` | the PLZ/ASM assembler for the Z8000 (Z8001, Z8002), `as` of WEGA (plzasm 1.6): a.out objects of WEGA/ZEUS, segmented or not, or zobj with `-z` |
+
+Planned: PLZ/SYS for the Z8000, then the tools for other Zilog processors (Z8, Z80). Each program carries the name of
+its processor, so the tools for several processors can be installed side by side.
+
+## Building
+
+You need a C99 compiler, make and a POSIX system.
+
+    make                 # every tool (with cc)
+    make CC=clang        # or another compiler
+    make check           # every tool against its test cases
+    make clean
+
+## Using
+
+    z8000/plzasm/plzasmz8000 prog.s -l          # prog.s -> a.out, the listing prog.l
+    z8000/plzasm/plzasmz8000 prog.s -u -o prog.o
+
+The command line, the options and the source language are those of the original; `z8000/plzasm/README.md` lists the
+options, the Zilog manuals describe the language (Z8000 PLZ/ASM Assembly Language Programming Manual).
+
+## Tests
+
+`make check` runs every tool on the cases in its `tests/cases`: input files and arguments, and the standard output,
+exit status and output files the original program gave for them. It needs nothing but a shell; the format of a case is
+described in the `tests/README.md` of the tool.
+
+## Origin
+
+The tools are ported from the sources of the WEGA programs as the P8000 project reconstructed them
+(github.com/OlliL/P8000), byte-identical to the original binaries, module by module and procedure by procedure.
+The names of the modules and procedures are kept, so every part of the C code can be traced to its original. The
+README of each tool says what of the original it keeps on purpose and where it differs.
 
 ## Layout
 
 One directory per processor family, one per tool below it:
 
 ```
-z8000/plzasm/   PLZ/ASM for the Z8000 (Z8001, Z8002): plzasmz8000, the WEGA /bin/as (plzasm 1.6)
+z8000/plzasm/   PLZ/ASM for the Z8000
 ```
 
-Planned: PLZ/SYS for the Z8000, then other processors (Z8, Z80). What the tools share across processors (the PLZ
-language part: scanner, expressions, declarations, structured statements, symbol table) moves to a directory of its
-own when the second processor comes; until then it is kept apart by file inside `z8000/plzasm`.
-
-Each program carries the name of its processor (`plzasmz8000`, later e.g. `plzasmz8`), so the programs for several
-processors can be installed side by side.
-
-## Building
-
-    make                 # every tool, with cc
-    make CC=gcc          # or CC=clang
-    make check           # every tool against the expected results of its tests
-    make clean
-
-## Testing
-
-`make check` runs each tool on the cases of its `tests/cases` (input files, arguments, the expected standard output,
-exit status and output files; the format: the `tests/README.md` of the tool) and needs nothing but a shell. The
-expected results are those of the original WEGA tools.
-
-The acceptance test is the corpus of the P8000 project (`WEGA/compare/as`): the original WEGA tools under the Z8000
-emulator against the programs of this repository on every case, comparing object, listing, intermediate file, stdout,
-stderr and exit status.
+What the tools share across processors (the PLZ language: scanner, expressions, declarations, structured
+statements, symbol table) gets a directory of its own when the tools for a second processor come.
