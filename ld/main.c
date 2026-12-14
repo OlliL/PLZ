@@ -51,7 +51,7 @@ char *xstrdup(const char *s)
 static void usage(void)
 {
 	fprintf(stderr, "usage: %s [-o file] [-e sym|addr] [-u sym] [-t addr] [-d addr] [-b addr] [-i] [-s]\n"
-	        "       [-F aout|bin|ihex] [-W lo:hi] [-P byte] [-Z size[:lanes]] [-D] [-M map]\n"
+	        "       [-F aout|bin|ihex] [-W lo:hi] [-P byte] [-Z size[:lanes]] [-D] [-m map]\n"
 	        "       [-L dir] [-l name] file ...\n", prog);
 	exit(2);
 }
@@ -128,7 +128,7 @@ int main(int argc, char **argv)
 			continue;
 		}
 		c = argv[i][1];
-		if (strchr("oeutdbFWPZML", c) || (c == 'l' && argv[i][2] == 0)) {
+		if (strchr("oeutdbFWPZmL", c) || (c == 'l' && argv[i][2] == 0)) {
 			if (argv[i][2])
 				arg = argv[i] + 2;
 			else if (++i < argc)
@@ -186,7 +186,7 @@ int main(int argc, char **argv)
 				fatal("-Z: %s: a size and lanes of 1 or more", arg);
 			break;
 		case 'D': o.dspace = 1; break;
-		case 'M': o.map = arg; break;
+		case 'm': o.map = arg; break;
 		case 'L':
 			if (ndirs == (int)(sizeof dirs / sizeof dirs[0]))
 				fatal("-L: too many directories");

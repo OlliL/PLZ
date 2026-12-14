@@ -18,7 +18,7 @@ in both formats of `plzasmz8000`, mixed as they come, and archives of them:
 ## Command line
 
     plzld [-o file] [-e sym|addr] [-u sym] [-t addr] [-d addr] [-b addr] [-i] [-s]
-          [-F aout|bin|ihex] [-W lo:hi] [-P byte] [-Z size[:lanes]] [-D] [-M map]
+          [-F aout|bin|ihex] [-W lo:hi] [-P byte] [-Z size[:lanes]] [-D] [-m map]
           [-L dir] [-l name] file ...
 
 Numbers are written as in C (`0x4000`, `16384`). Files and `-l` are loaded in the order of the command line; the
@@ -39,7 +39,7 @@ other options may stand anywhere.
 | `-P byte` | the fill byte (default `0xff`, the erased EPROM) |
 | `-Z size[:lanes]` | split the image into files of size bytes; with n lanes the address mod n chooses the file (2: the even and the odd bytes of a 16-bit bus): `NAME.PART.LANE`, else `NAME.PART`; the Intel-Hex addresses start at 0 in each file |
 | `-D` | the image of the data space (with `-i`) instead of the code space |
-| `-M map` | write a map: the areas, the objects with their addresses, the symbols by address and by name |
+| `-m map` | write a map: the areas, the objects with their addresses, the symbols by address and by name |
 | `-L dir` | a directory for `-l` (searched in the order given) |
 | `-l name` | the archive `libname.a` from the `-L` directories |
 
