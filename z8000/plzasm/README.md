@@ -37,7 +37,9 @@ Rules of the port:
       ../../tools/plzdata.py $S/version.s version 0x02d0 0x03d8
 
 - the host parts: smain.c (main), dspace.c, soverlay.c (pass 2 follows pass 1 in one process; the loader of the
-  overlay files and its errors are gone), overlays.c (temporary: the entries of the passes not yet ported);
+  overlay files and its errors are gone), outdispatch.c (sout.c for a.out and zobj.c for -z are both linked in, as
+  /lib/as2 and /lib/asz2 of the original; ovfflag chooses); format.c is the table of format.p;
+- the records of pass 2 (REC: offsetpart, x5f7e) live in dmem too, the code reads symbols through the same pointers;
 
 - values in `uint8_t`, `uint16_t`, `uint32_t` (BYTE, WORD, LONG), never in `char` or `int`; no undefined behaviour
   (shifts by 0 and by 32 or more as the original does them);
@@ -70,4 +72,5 @@ Measured on the way (the original under the Z8000 emulator):
 |---|---|
 | the resident part: zdriver, plzio, unixio, sstpage, soverlay, fio, cmdline, cmdio, longmath, cpu, main, the data of version, pst, tables | ported; the command line and its errors as the original (missing source, bad option, long names, -d, -o, -v) |
 | pass 1 (p1main .. end.one) | ported; the intermediate file (-i) of 1694 of the 1707 cases of the corpus (without the -z variants) byte-identical (2026-12-14); open: below |
-| pass 2 (p2main .. end.two, a.out and zobj) | not yet |
+| pass 2 (p2main .. end.two, a.out and zobj) | ported |
+| the whole program | 2026-12-14: every case of the corpus compare/as (3269 with the -z variants, the state of that day) gives the object, the listing, stdout, stderr and the status of the original, but the stack overflows and the endless loop (Open) |
