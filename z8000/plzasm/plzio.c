@@ -121,6 +121,7 @@ WORD PUTSEQ(BYTE lu, BYTE *buf, WORD n, BYTE *rc)
 			break;
 		}
 		count = (WORD)(count + w);
+		buf += len; /* on to the next block (the original writes the first 256 bytes again) */
 	}
 	return count;
 }

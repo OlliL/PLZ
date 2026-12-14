@@ -99,6 +99,8 @@ static void error(WORD code)
 	default: as_puts(2, &msg0[0], 18);
 	}
 	n = getword(&cbuf[0], NAMELEN);
+	if (n > NAMELEN) /* a longer word: getword stops at NAMELEN + 1, one byte behind cbuf */
+		n = NAMELEN;
 	as_puts(2, &cbuf[0], n);
 	as_abort();
 }

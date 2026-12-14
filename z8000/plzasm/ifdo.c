@@ -131,6 +131,12 @@ static void ifstmt(BYTE op)
 			copy(&save1[0], &opbuffer[0], 128);
 			copy(&save2[0], &oprbuf[0], 5);
 		}
+		if (lend == 0) {
+			/* without CASE in front (IF rr4, then a line): the labels as for a CASE (the original jumped to no
+			   label, its address from unset memory) */
+			lelse = makelabel();
+			lend = makelabel();
+		}
 		r = oper();
 		iputeols();
 		if (r == 0) {

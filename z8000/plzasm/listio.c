@@ -35,19 +35,17 @@ void listword(WORD w)
 }
 
 /* v in decimal in four columns (blanks in front); f 0: also into plineb[0..3]. The digits go into x65ea from the
-   right; a fifth digit is written in front of it (x65ea[255] of the original: a byte of the padding of end.two,
-   unused) and not listed: 10000 is listed as "0000". */
+   right; the last four digits are listed (10000 as "0000"; the original wrote a fifth digit outside x65ea). */
 void listdecword(WORD v, BYTE f)
 {
 	BYTE i = 3;
 
 	for (;;) {
-		if (i < 4)
-			x65ea[i] = (BYTE)(v % 10 + 0x30);
+		x65ea[i] = (BYTE)(v % 10 + 0x30);
 		v = v / 10;
-		i -= 1;
-		if (v == 0)
+		if (v == 0 || i == 0)
 			break;
+		i -= 1;
 	}
 	i = 0;
 	for (;;) {
@@ -91,7 +89,7 @@ static BYTE getsourcechar(void)
 	if (rc == 0xC9)
 		c = CR;
 	else if (rc != 0x80)
-		diskeror(4, rc, 0); /* the original passes no code: fatal gets a byte of its frame */
+		diskeror(4, rc, 2); /* the code of a read (the original passes none: fatal got a byte of its frame) */
 	return c;
 }
 

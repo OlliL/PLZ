@@ -7,13 +7,6 @@
 
 static BYTE errtxt[] = "ERROR ";
 
-/* noerror of pass1.p is a BYTE; this module declares it a WORD, so its test reads noerror and nostars behind it as
-   one word (`cp _noerror,#%00FF`): noerror is never written (TRUE), the word is %FFxx, the error %EC of a full
-   buffer is never given */
-static BYTE noerror_word_is_ff(void)
-{
-	return (WORD)(noerror << 8 | nostars) == 0xFF;
-}
 
 /* Writes a byte to the intermediate file (unit 7) through ifilebuf: a full block of 256 bytes is written (fatal error
    3 when that fails) and ifileflg set. */
@@ -147,11 +140,12 @@ void eolerror(BYTE code)
 	errout(code, zero());
 }
 
-/* Appends a byte to the instruction buffer opbuffer; error %EC when it is full (never: noerror_word_is_ff). */
+/* Appends a byte to the instruction buffer opbuffer; error %EC when it is full (the original compares noerror as a
+   WORD, with the byte behind it, and never gives the error). */
 void putb(BYTE c)
 {
 	if (opbufptr > endopbuf) {
-		if (noerror_word_is_ff())
+		if (noerror == 0xFF)
 			as_error(0xEC);
 	} else {
 		*opbufptr = c;
@@ -188,12 +182,12 @@ void deloprbyte(void)
 	opbufptr--;
 }
 
-/* Appends a byte to the opcode buffer oprbuf and keeps it in lastopr; error %EC when it is full (never, as putb). */
+/* Appends a byte to the opcode buffer oprbuf and keeps it in lastopr; error %EC when it is full. */
 void putc2(BYTE c)
 {
 	lastopr = c;
 	if (oprptr > endopr) {
-		if (noerror_word_is_ff())
+		if (noerror == 0xFF)
 			as_error(0xEC);
 	} else {
 		*oprptr = c;

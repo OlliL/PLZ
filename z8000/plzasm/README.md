@@ -37,22 +37,45 @@ Rules of the port:
 - the records of pass 2 (REC: offsetpart, x5f7e) live in dmem too, the code reads symbols through the same pointers;
 
 - values in `uint8_t`, `uint16_t`, `uint32_t` (BYTE, WORD, LONG), never in `char` or `int`; no undefined behaviour
-  (shifts by 0 and by 32 or more as the original does them);
+  (the shifts of an expression are logical over 32 bits: a count of 32 or more gives 0);
 - output written byte by byte, big-endian, whatever the host;
 - the limits of the original kept (symbol table, line length, nesting), with its messages and error numbers;
-- the quirks of the original kept.
+- the behaviour of the original kept, its bugs fixed (below): a fix is code of its own, there is no switch back to the
+  bug.
+
+## Bugs of the original fixed here
+
+The same fixes as the shipped build of the P8000 project (its step 3.5 of increment 170); the tests expect the fixed
+result.
+
+| Bug of the original | Fixed |
+|---|---|
+| `'%` or a wrong escape at the end of a line loops forever (error %E6 without end; scanner, gettok) | the string goes on with the next line |
+| error %EC (236) of a full instruction buffer is never given: putb and putc2 compare the byte noerror as a word | given |
+| a byte of %80 or more in the source takes its class from the data behind the 128 entries of cls | an invalid character (error 15 in a line) |
+| field returns an unset word of the stack frame after error %66 (%FE7A in a listing) | the offset 0 |
+| p5398 lists a long after an error of p4ca2 with an unset mark (one blank) | the mark of a plain value (two blanks) |
+| SIZEOF of a label or procedure: error 101 and the index of the symbol as the value | error 101 and the value 0 |
+| listdecword writes the fifth digit of a statement number from 10000 on outside its buffer | the last four digits listed, nothing written outside (10000 is listed "0000" as before) |
+| p4ca2 selects a short segmented address of a word value by the kind, not by the part: only its last branch is reached | selected by the part |
+| a read error of the source calls diskeror without the code of the fatal error | the code of a read (2) |
+| `$SECTION` with a number writes the new section into the symbol NIL, over the table of the overlay loader | error 99, nothing written |
+| PUTSEQ does not advance in its source: a record of more than 256 bytes repeats its first 256 | it advances |
+| a word of more than 68 characters in a command line error is written with one byte more (an empty line before "Assembler abort") | 68 characters at most |
+| the shifts: a count of 0 gives 0 in pass 1; a long count runs bit by bit (%FFFFFFFF: hours); 31 meets the wrong division below; SHR by 32 or more leaves x unchanged | logical over 32 bits: x for 0, 0 for 32 or more, at once |
+| the LONG division by 2^31 or more (plzcg jumps into the middle of an instruction): a / b is a for a < b | the quotient 1 or 0, the rest a - b or a; a / 0 = a and a MOD 0 = 0 kept |
+| `IF reg` whose first line is no CASE jumps to a label never made: its address from unset memory, error 50 | the labels made as for a CASE: the jump goes to the end of the IF |
 
 Measured on the way (the original under the Z8000 emulator):
 
-- the symbol NIL (index 0) is address 0 of the data space: pass 1 reads and writes a record there after some errors
-  ($SECTION with a number), over the table ovfiles of the overlay loader; its names then fail ("Overlay file: ...
-  I-space overlay error", status 99), and -z reads other values: dmem holds these bytes (dspace.c, soverlay.c);
+- the symbol NIL (index 0) is address 0 of the data space: the original wrote a record there with `$SECTION` and a
+  number (fixed above), over the table ovfiles of the overlay loader, and reads there after other errors: dmem
+  holds these bytes (dspace.c, soverlay.c);
 - plzcg compiles an INTEGER divided by 2 as `sra`, rounded down (the distance of a jump, ofile.c: half);
 - the command line of zdriver.p is cut at 100 characters, the name of the program counted: this program counts it
   as `as`, the name the original is called by;
 - getmem gives the whole rest up to %F000 at the first call (%7EFA bytes from _end; its test is the wrong way round);
-- the LONG division of plzcg (ldiv, lmod, lshr) for a divisor of 2^31 or more jumps into the middle of an
-  instruction: a / b is a for a < b; a / 0 is a, a MOD 0 is 0 (longmath.c).
+- DIVL by 0 leaves the registers as they are: a / 0 is a, a MOD 0 is 0 (kept, longmath.c).
 
 ## Tests
 
@@ -64,11 +87,6 @@ afterwards; the format of a case: tests/README.md.
 - **The stack of the original.** getmem takes the data space up to %F000, so the stack of /bin/as has the 4 KiB
   above it: a deep recursion (IF .. CASE nested 20 deep, an expression in 60 parentheses) ends in "Memory fault"
   (status 139) there. This program does not count its stack yet (the corpus: stmt_*_nestcase_*, err_longtok*).
-- **UNSET results.** A few procedures of the original return a value they never set after an error: a word of
-  their stack frame left by an earlier call (field after error %66 gives %FE7A: the cases err_paren*, the only ones
-  of the corpus that differ). Marked UNSET in the sources; here 0 or the value the caller had.
-- **Endless loops of the original** are endless here too: `'%` at the end of a line (escape: the CR is taken
-  again and again, error %E6 written forever; the corpus case err_strings).
 
 ## State
 

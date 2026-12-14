@@ -56,8 +56,7 @@ void dob3f8(void)
 }
 
 /* Parses .field (or [index]) behind a record name: the offset of the field (and of the fields and elements behind
-   it); error %66 when no field name follows. UNSET: the result after that error is a word of the stack frame never
-   written (here 0). */
+   it); error %66 when no field name follows, the offset 0 (the original returns an unset word of its stack frame). */
 WORD field(void)
 {
 	WORD t, r;

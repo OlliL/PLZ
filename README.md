@@ -11,8 +11,8 @@ PLZ is the language family Zilog used for its microprocessors around 1980:
 
 The tools here are faithful reimplementations of the PLZ tools of ZEUS, Zilog's UNIX for the Z8000, in the version
 of WEGA, the operating system of the P8000 computer. For the same input they write the same object file, listing,
-messages and exit status as the original programs, bugs included. They are written in plain C99 and build with gcc
-and clang alike.
+messages and exit status as the original programs, except where a bug of the original is fixed (the README of
+each tool lists them). They are written in plain C99 and build with gcc and clang alike.
 
 ## The tools
 
@@ -51,7 +51,7 @@ described in the `tests/README.md` of the tool.
 The tools are ported from the sources of the WEGA programs as the P8000 project reconstructed them
 (github.com/OlliL/P8000), byte-identical to the original binaries, module by module and procedure by procedure.
 The names of the modules and procedures are kept, so every part of the C code can be traced to its original. The
-README of each tool says what of the original it keeps on purpose and where it differs.
+README of each tool says which bugs of the original it fixes.
 
 ## Layout
 

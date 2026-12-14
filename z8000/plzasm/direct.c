@@ -157,6 +157,11 @@ static void secstmt(void)
 		updatelc((BYTE)tvalhi);
 		/* ALIGN = 0 only: the predefined sections checked */
 	} else {
+		if (curid == 0) {
+			/* no name (a number): the original writes the new section into the symbol NIL, address 0 of the data */
+			eolerror(0x63);
+			return;
+		}
 		if (nextsect >= 15) {
 			as_error(0xBA);
 			advance();

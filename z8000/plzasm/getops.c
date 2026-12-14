@@ -482,6 +482,7 @@ void getoperand(BYTE k)
 				default:
 					instrerrflg = TRUE;
 					saverror(0x65);
+					ex(exindex)[1] = 0; /* the original leaves the index of the symbol as the value */
 				}
 				break;
 			default:

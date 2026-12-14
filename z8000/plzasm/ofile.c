@@ -302,8 +302,8 @@ static void p4ca2(BYTE k, BYTE cl)
 			}
 			break;
 		case 0x34: case 0x38:
-			/* the original tests the kind here, not the part (bc): only the last branch is reached */
-			switch (R_KIND(x617c)) {
+			/* by the part, as the neighbours (the original selects by the kind: %4A %49 %FF never match) */
+			switch (R_BC(x617c)) {
 			case 0x4A:
 				oputsaddr(9, s, 0);
 				putlistbyte(0x24, s);
@@ -398,13 +398,11 @@ void getwordfield(BYTE k)
 	}
 }
 
-/* A long operand k (LVAL, the long fields); after an error %FFFF:%FFFF. UNSET: m when the operand is not plain
-   (the original: a byte of the frame, read after an error of p4ca2 for the mark of the listing): measured (corpus
-   expr_seg_ss) it is no mark, the value is listed with one blank behind it; here 0. */
+/* A long operand k (LVAL, the long fields); after an error %FFFF:%FFFF. */
 void p5398(BYTE k)
 {
 	WORD hi, lo;
-	BYTE m = 0;
+	BYTE m = 0x36; /* set first: the original leaves it unset when the operand is not plain */
 
 	x617c = OFFP(k);
 	if (operandtype[k] != 0x3B) {

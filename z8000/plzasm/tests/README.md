@@ -23,5 +23,7 @@ contents, or in `in/` unchanged; a file of `out/` that is missing, or any other 
 ## Where the cases come from
 
 The expected results are those of the original program, `/bin/as` of WEGA (plzasm 1.6), on the cases of the corpus
-of the P8000 project (github.com/OlliL/P8000, `WEGA/compare/as`), run under its Z8000 emulator; they are written by
-a tool of that project (`WEGA/host/tools/plzcases.py`). A case may as well be written by hand: a directory as above.
+of the P8000 project (github.com/OlliL/P8000, `WEGA/compare/as`), run under its Z8000 emulator, with the bugs of the original
+that this program fixes taken out (the `fixed:` lines of those cases: the result the fixed program gives, made from
+the original's result; ../README.md, "Bugs of the original fixed here"); they are written by a tool of that project
+(`WEGA/host/tools/plzcases.py`). A case may as well be written by hand: a directory as above.
