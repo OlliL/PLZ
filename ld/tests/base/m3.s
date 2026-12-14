@@ -1,0 +1,9 @@
+m3 MODULE
+GLOBAL
+vec PROCEDURE
+ENTRY
+  $ABS %100
+  nop
+  ret
+END vec
+END m3

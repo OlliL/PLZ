@@ -7,7 +7,7 @@ one the case expects. It needs nothing but the program and a shell.
 
 | Path | Content |
 |---|---|
-| `base/` | the input of every case: objects (`*.o`), archives (`*.a`), the C sources of the objects; copied into an empty directory, the program runs there |
+| `base/` | the input of every case: objects (`*.o` s.out, `*.z` the Zilog format), archives (`*.a`), the C and PLZ/ASM sources of the objects; copied into an empty directory, the program runs there |
 | `cases/NAME/args` | the arguments, one per line (without the name of the program) |
 | `cases/NAME/out/` | every file that is new or changed afterwards (the output, `t` in most cases) with its expected contents |
 | `cases/NAME/stdout` | the expected standard output |
@@ -21,6 +21,7 @@ of `out/` that is missing, or any other file, is a difference.
 
 Not from plzld: a link of the cases is made by an independent loader of the same objects (`ld` of WEGA under a Z8000
 emulator, in the P8000 project, github.com/OlliL/P8000, `WEGA/host/tools/plzldcases.py`). Its load module is
-reduced to what plzld writes (the code and data without padding, only the defined global symbols); the image cases
-(`-F`, `-W`, `-P`, `-Z`, `-D`) apply a model of those options to that load module. The cases `err_*` have
-hand-written messages.
+reduced to what plzld writes (the code and data without padding, only the defined global symbols); the image
+cases (`-F`, `-W`, `-P`, `-Z`, `-D`) apply a model of those options to that load module. The cases `z*` give plzld
+the objects of the Zilog format and the original ld the s.out objects of the same sources (`zm*`: both formats
+mixed). The cases `err_*` have hand-written messages.

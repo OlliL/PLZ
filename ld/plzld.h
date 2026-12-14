@@ -70,6 +70,9 @@ int is_archive(const uint8_t *data, unsigned long size);
 int load_archive(const char *name, const uint8_t *data, unsigned long size);
 uint8_t *read_file(const char *name, unsigned long *size);
 
+/* zobj.c */
+int is_zobj(const uint8_t *data, unsigned long size);
+struct obj *read_zobj(const char *name, const uint8_t *data, unsigned long size);
 /* link.c */
 extern struct obj *objs;
 extern struct sym *syms;

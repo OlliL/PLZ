@@ -1,6 +1,6 @@
 /*
  * input.c: the files of the command line: objects (s.out of the non-segmented Z8000: E707, and E711 with separate
- * code and data) and archives of them (ar: FF65).
+ * code and data; the Zilog format: zobj.c) and archives of them (ar: FF65).
  *
  * An object: a header of 24 bytes, a segment table of one entry (16 bytes: the sizes of code, data and bss), the
  * image (code, then data), a relocation word per word of the image, the symbol table (entries of 14 bytes: a long
@@ -76,6 +76,8 @@ struct obj *read_obj(const char *name, const uint8_t *d, unsigned long size)
 	unsigned magic, segt, flag, nsyms;
 	unsigned long imsize, code, data, bss;
 
+	if (is_zobj(d, size))
+		return read_zobj(name, d, size);
 	if (size < 40)
 		fatal("%s: not an object", name);
 	magic = w16(d);
@@ -140,7 +142,7 @@ int load_archive(const char *name, const uint8_t *d, unsigned long size)
 			msize = w32(d + p + 22);
 			if (p + 26 + msize > size)
 				fatal("%s: bad archive", name);
-			if (!strcmp(mname, "__.SYMDEF") || msize < 2 || d[p + 26] != 0xE7)
+			if (!strcmp(mname, "__.SYMDEF") || msize < 2 || (d[p + 26] != 0xE7 && !is_zobj(d + p + 26, msize)))
 				continue;	/* the table of contents, or no object (a text of the archive) */
 			full = xmalloc(strlen(name) + strlen(mname) + 3);
 			sprintf(full, "%s(%s)", name, mname);

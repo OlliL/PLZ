@@ -18,7 +18,7 @@ EPROM parts.
 | Program | Directory | What it is |
 |---|---|---|
 | `plzasmz8000` | `z8000/plzasm` | the PLZ/ASM assembler for the Z8000 (Z8001, Z8002): s.out objects, segmented or not, or Zilog objects with `-z` |
-| `plzld` | `ld` | the loader: binds the objects of the non-segmented Z8000 into a load module, a memory image, Intel-Hex or EPROM parts |
+| `plzld` | `ld` | the loader: binds the objects of the non-segmented Z8000 (s.out or the Zilog format) into a load module, a memory image, Intel-Hex or EPROM parts |
 
 Planned: PLZ/SYS for the Z8000, then the tools for other Zilog processors (Z8, Z80). A program for one processor
 carries its name, so the tools for several processors can be installed side by side; a tool for every processor

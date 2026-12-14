@@ -1,8 +1,12 @@
 # ld: plzld, the loader
 
-`plzld` binds the objects of `plzasmz8000` (and of other tools writing the same format) into a program: a load module
-(s.out), the plain memory image, Intel-Hex, or the parts of EPROMs. It reads the non-segmented Z8000 objects (s.out,
-magic E707, with separate code and data E711) and archives of them.
+`plzld` binds the objects of `plzasmz8000` (and of other tools writing the same formats) into a program: a load
+module (s.out), the plain memory image, Intel-Hex, or the parts of EPROMs. It reads the non-segmented Z8000 objects
+in both formats of `plzasmz8000`, mixed as they come, and archives of them:
+
+- s.out (magic E707, with separate code and data E711);
+- the Zilog format (`plzasmz8000 -z`): its sections go by the end of their names (`_p` code, `_b` bss, any other
+  data) into the areas of the program, in the order of the sections; zobj.c describes the records.
 
     plzld -o prog crt0.o prog.o -L lib -l c              # a load module
     plzld -F bin -o MON16 p.init.o p.term.o ...          # the image, from the lowest address the program writes
@@ -44,6 +48,9 @@ other options may stand anywhere.
 - An archive gives the members that define a symbol undefined at that point; it is read again until no member is
   taken, so the order of its members does not matter. A common does not take a member. Members that are no objects
   (`__.SYMDEF`) are skipped.
+- The two formats give the same program for the same source, with two differences in the symbols: s.out lists
+  every external the source declares, the Zilog format only those it uses; an external variable has its size in
+  s.out (so it is a common when nothing defines it) and none in the Zilog format (it must be defined).
 - Errors: a symbol defined twice, an undefined symbol (with the object that uses it first), overlapping areas, a
   relocation of another object format. plzld then writes no output and exits with status 1. A program beyond
   64 KiB is an error too.
@@ -60,7 +67,8 @@ other options may stand anywhere.
 ## Not supported yet
 
 - segmented objects (Z8001) and 8-bit objects (Z8, Z80);
-- objects of the Zilog format (`plzasmz8000 -z`, the assemblers of UDOS);
+- in the Zilog format: `$ABS` (code at an absolute address), the parts of an address (the high or low byte of a
+  relocatable value) and the records of segmented objects;
 - a relocatable output (an object made from objects).
 
 ## Tests
