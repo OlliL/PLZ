@@ -2,6 +2,17 @@
 
 *Deutsche Fassung: [plzasm.de.md](plzasm.de.md)*
 
+**Contents**
+
+- [1. A first module](#1-a-first-module)
+- [2. Statements](#2-statements)
+- [3. Operands](#3-operands)
+- [4. Assembly-time expressions](#4-assembly-time-expressions)
+- [5. Sections, the location counter and directives](#5-sections-the-location-counter-and-directives)
+- [6. The kernel in PLZ/ASM](#6-the-kernel-in-plzasm)
+- [7. The instructions of the Z8000](#7-the-instructions-of-the-z8000)
+- [8. Differences from the Zilog manual](#8-differences-from-the-zilog-manual)
+
 PLZ/ASM is the assembler member of the PLZ family: Z8000 machine instructions written inside the structure of the PLZ
 kernel (doc/plz.md), with its modules, declarations, procedures and structured statements. This document describes
 what PLZ/ASM adds to the kernel: the statements and operands of the processor, assembly-time expressions, the

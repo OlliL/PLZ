@@ -2,6 +2,19 @@
 
 *Deutsche Fassung: [plz.de.md](plz.de.md)*
 
+**Contents**
+
+- [1. Notation](#1-notation)
+- [2. Lexical structure](#2-lexical-structure)
+- [3. Constants](#3-constants)
+- [4. The module](#4-the-module)
+- [5. Types](#5-types)
+- [6. Variables](#6-variables)
+- [7. Procedures](#7-procedures)
+- [8. Statements](#8-statements)
+- [9. The members side by side](#9-the-members-side-by-side)
+- [Appendix: the grammar of the kernel](#appendix-the-grammar-of-the-kernel)
+
 PLZ (Programming Language Zilog) is a family of languages Zilog designed for its microprocessors around 1978–1981.
 Every member shares one *kernel*: the way a program is written down (its lexical rules), the module and its
 declaration classes, constants, data types, variables with their initial values, procedures, and the structured

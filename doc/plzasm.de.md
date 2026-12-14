@@ -2,6 +2,17 @@
 
 *English version: [plzasm.md](plzasm.md)*
 
+**Inhalt**
+
+- [1. Ein erstes Modul](#1-ein-erstes-modul)
+- [2. Anweisungen](#2-anweisungen)
+- [3. Operanden](#3-operanden)
+- [4. Ausdrücke zur Übersetzungszeit](#4-ausdrücke-zur-übersetzungszeit)
+- [5. Sektionen, Adresszähler und Assemblersteueranweisungen](#5-sektionen-adresszähler-und-assemblersteueranweisungen)
+- [6. Der Kern in PLZ/ASM](#6-der-kern-in-plzasm)
+- [7. Die Befehle des U8000/Z8000](#7-die-befehle-des-u8000z8000)
+- [8. Abweichungen vom Zilog-Handbuch](#8-abweichungen-vom-zilog-handbuch)
+
 PLZ/ASM ist das Assembler-Mitglied der PLZ-Familie: Z8000-Maschinenbefehle, geschrieben innerhalb der Struktur des
 PLZ-Kerns (doc/plz.de.md) mit seinen Modulen, Vereinbarungen, Prozeduren und strukturierten Anweisungen. Dieses
 Dokument beschreibt, was PLZ/ASM zum Kern hinzufügt: die Anweisungen und Operanden des Prozessors, die Ausdrücke zur

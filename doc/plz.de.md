@@ -2,6 +2,19 @@
 
 *English version: [plz.md](plz.md)*
 
+**Inhalt**
+
+- [1. Schreibweise](#1-schreibweise)
+- [2. Lexikalische Struktur](#2-lexikalische-struktur)
+- [3. Konstanten](#3-konstanten)
+- [4. Das Modul](#4-das-modul)
+- [5. Typen](#5-typen)
+- [6. Variablen](#6-variablen)
+- [7. Prozeduren](#7-prozeduren)
+- [8. Anweisungen](#8-anweisungen)
+- [9. Die Mitglieder im Vergleich](#9-die-mitglieder-im-vergleich)
+- [Anhang: die Syntax des Kerns](#anhang-die-syntax-des-kerns)
+
 PLZ (Programming Language Zilog) ist eine Familie von Programmiersprachen, die Zilog um 1978–1981 für seine
 Mikroprozessoren entworfen hat. Alle Mitglieder teilen einen *Kern*: die Schreibweise eines Programms (die
 lexikalischen Regeln), das Modul mit seinen Vereinbarungsklassen, Konstanten, Datentypen, Variablen mit ihren
