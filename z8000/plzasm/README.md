@@ -65,6 +65,7 @@ result.
 | the shifts: a count of 0 gives 0 in pass 1; a long count runs bit by bit (%FFFFFFFF: hours); 31 meets the wrong division below; SHR by 32 or more leaves x unchanged | logical over 32 bits: x for 0, 0 for 32 or more, at once |
 | the LONG division by 2^31 or more (plzcg jumps into the middle of an instruction): a / b is a for a < b | the quotient 1 or 0, the rest a - b or a; a / 0 = a and a MOD 0 = 0 kept |
 | `IF reg` whose first line is no CASE jumps to a label never made: its address from unset memory, error 50 | the labels made as for a CASE: the jump goes to the end of the IF |
+| the overlay loader names the code file (/lib/as2) also when the data file (/lib/as2d) is missing or wrong | the file that failed (here only reached through a bad name in the table of the loader) |
 | getmem gives the whole data space up to %F000 at its first call (its test is the wrong way round): the stack keeps 4 KiB, IF .. CASE nested 20 deep or very long tokens end in "Memory fault" | blocks of %2000 as needed (this program has no such stack limit anyway) |
 
 Measured on the way (the original under the Z8000 emulator):
@@ -76,6 +77,17 @@ Measured on the way (the original under the Z8000 emulator):
 - the command line of zdriver.p is cut at 100 characters, the name of the program counted: this program counts it
   as `as`, the name the original is called by;
 - DIVL by 0 leaves the registers as they are: a / 0 is a, a MOD 0 is 0 (kept, longmath.c).
+
+## As a cross assembler
+
+The PLZ/ASM sources of the P8000 project (227 modules of its tree, assembled with and without -z in the tests: the
+cases tree_*; with -f where its Makefiles use it, after cpp -P where the source has #ifdef) give the object of the
+original: none of the fixes above changes them, and the bugs the original keeps
+(below) do not occur in them.
+
+Kept as the original does it: a relative operand out of its range is no error (its distance is cut to the field);
+a / 0 is a and a MOD 0 is 0; the listing numbers statements in four digits (10000 is listed "0000"); the command line
+is cut at 100 characters.
 
 ## Tests
 

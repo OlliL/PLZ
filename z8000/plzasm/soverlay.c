@@ -61,7 +61,8 @@ static WORD sasov(WORD zflag)
 	case 3: case 5: msg = "Invalid overlay file format"; break;
 	case 6: msg = "I-space overlay error"; break;
 	}
-	snprintf(buf, sizeof buf, "Overlay file: %.*s\n%s\n", 64, dstr(codefile), msg);
+	/* errors 1 to 5 are those of the data file (the original names the code file for every error) */
+	snprintf(buf, sizeof buf, "Overlay file: %.*s\n%s\n", 64, dstr(err < 6 ? datafile : codefile), msg);
 	say(buf);
 	if (err < 4)
 		return err;
