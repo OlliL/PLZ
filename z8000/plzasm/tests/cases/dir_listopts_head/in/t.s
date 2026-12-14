@@ -1,0 +1,21 @@
+$LISTON $TTY
+t MODULE
+CONSTANT
+  K := 7
+TYPE
+  REC RECORD [a b BYTE w WORD]
+EXTERNAL
+  ext WORD
+GLOBAL
+$LISTON $BEX
+  wv WORD := 7
+  arr ARRAY [4 WORD]
+  arr2 ARRAY [2 3 BYTE]
+  rec REC
+GLOBAL
+tproc PROCEDURE
+ENTRY
+  nop
+  ret
+END tproc
+END t

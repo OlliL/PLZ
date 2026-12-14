@@ -13,7 +13,7 @@ GLOBAL
 GLOBAL
 tproc PROCEDURE
 ENTRY
-  $IF fwdl $THEN
+  $FI
   ret
 END tproc
 END t

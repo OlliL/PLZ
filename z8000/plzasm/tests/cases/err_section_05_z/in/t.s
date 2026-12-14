@@ -13,7 +13,7 @@ GLOBAL
 GLOBAL
 tproc PROCEDURE
 ENTRY
-  $SECTION s1
+  $ABS fwdl
   ret
 END tproc
 END t

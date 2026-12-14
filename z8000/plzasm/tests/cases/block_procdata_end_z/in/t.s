@@ -1,0 +1,9 @@
+t MODULE
+GLOBAL
+pp1 PROCEDURE
+ENTRY
+  nop
+$DATA
+  dv WORD := 1
+END pp1
+END t

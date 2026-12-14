@@ -1,0 +1,6 @@
+   8 	call undef
+             **** ERROR      50/      0
+   9 	ld r99,dat
+             **** ERROR      91/      0
+
+   2 errors

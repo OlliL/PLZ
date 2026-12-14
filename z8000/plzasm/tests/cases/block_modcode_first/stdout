@@ -1,0 +1,14 @@
+   2   nop
+             **** ERROR      61
+   2   nop
+             **** ERROR      62
+   3 t MODULE
+             **** ERROR      91
+   4 GLOBAL
+             **** ERROR      91
+   5   wv WORD
+             **** ERROR      91
+   5   wv WORD
+             **** ERROR       5
+
+   6 errors

@@ -18,32 +18,31 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
                      13 GLOBAL
                      14 tproc PROCEDURE
                      15 ENTRY
-                     16   $SECTION 5
-0000                 17   $SECTION wv
+0000                 16   $SECTION wv
              **** ERROR   99
              **** ERROR   91
-                     18   $SECTION ext
+                     17   $SECTION ext
              **** ERROR   99
              **** ERROR   91
-                     19   $SECTION K
+                     18   $SECTION K
              **** ERROR   99
              **** ERROR   91
-                     20   $SECTION tproc
+                     19   $SECTION tproc
              **** ERROR   99
              **** ERROR   91
-                     21   $SECTION s1
-                     22   $ABS fwdl
-                     23   $IF fwdl $THEN
-                     24   $FI
-                     25   $IF ext $THEN
-                     26   $FI
-                     27   $IF wv $THEN
-                     28   $FI
-                     29   $REL ext
-                     30   fwdl:
-0002 9E08            31   ret
-0004                 32 END tproc
-                     33 END t
+                     20   $SECTION s1
+                     21   $ABS fwdl
+                     22   $IF fwdl $THEN
+                     23   $FI
+                     24   $IF ext $THEN
+                     25   $FI
+                     26   $IF wv $THEN
+                     27   $FI
+                     28   $REL ext
+                     29   fwdl:
+0002 9E08            30   ret
+0004                 31 END tproc
+                     32 END t
 
    8 errors
 Assembly complete

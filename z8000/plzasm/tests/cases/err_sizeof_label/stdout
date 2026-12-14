@@ -1,0 +1,20 @@
+  14 ld r5,#SIZEOF q1
+             **** ERROR     101
+  15 ld r5,#SIZEOF tproc
+             **** ERROR     101
+  16 ld r5,#SIZEOF q2
+             **** ERROR     101
+  17 ld r5,#SIZEOF back
+             **** ERROR     101
+  18 ld r5,#SIZEOF fwd
+             **** ERROR     101
+  19 ld r5,#SIZEOF xp
+             **** ERROR     101
+  20 ld r5,#SIZEOF q1+2
+             **** ERROR     101
+  21 ldl rr4,#SIZEOF q2
+             **** ERROR     101
+  23 ld r5,SIZEOF q1(r3)
+             **** ERROR     101
+
+   9 errors

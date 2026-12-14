@@ -16,11 +16,11 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 000A                 11   arr2 ARRAY [2 3 BYTE]
 0010                 12   rec REC
                      13 GLOBAL
-                     14 tproc PROCEDURE
+0000                 14 tproc PROCEDURE
                      15 ENTRY
-0002                 16   $REL ext
-0002 9E08            17   ret
-0004                 18 END tproc
+                     16   fwdl:
+0000 9E08            17   ret
+0002                 18 END tproc
                      19 END t
 
    0 errors

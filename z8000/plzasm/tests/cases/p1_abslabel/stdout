@@ -1,0 +1,6 @@
+   7 l1: nop
+             **** ERROR       8
+   8   jpr l1
+             **** ERROR      92
+
+   2 errors

@@ -1,10 +1,4 @@
-  19 END t
+  16   $FI
              **** ERROR     182
-  19 END t
-             **** ERROR     199
-  19 END t
-             **** ERROR      90
-  19 END t
-             **** ERROR       5
 
-   4 errors
+   1 error 

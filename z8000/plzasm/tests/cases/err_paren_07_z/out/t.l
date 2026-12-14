@@ -18,7 +18,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
                      13 GLOBAL
 0000                 14 tproc PROCEDURE
                      15 ENTRY
-0000 6105  FE8A'     16   ld r5,rec.
+0000 6105  0010'     16   ld r5,rec.
              **** ERROR  102
 0004 9E08            17   ret
 0006                 18 END tproc

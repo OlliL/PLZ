@@ -1,0 +1,24 @@
+  59 	fldctl	@r15,fflags
+             **** ERROR      91
+  60 	fsetmode	rn
+             **** ERROR      91
+  65 	flds	f0,r2
+             **** ERROR      91
+  69 	flds	f0,r2
+             **** ERROR      91
+  78 	fmul	f0,@r3
+             **** ERROR      91
+  85 	flds	f1,r2
+             **** ERROR      91
+  87 	flds	f2,r2
+             **** ERROR      91
+  93 	fmul	f1,f2
+             **** ERROR      91
+  95 	fmul	f2,f2
+             **** ERROR      91
+ 100 	fldctl	fflags,@r15
+             **** ERROR      91
+ 102 	fmul	f0,f1
+             **** ERROR      91
+
+  11 errors

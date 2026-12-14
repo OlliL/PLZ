@@ -1,0 +1,4 @@
+   7   dv WORD := 1
+             **** ERROR      62
+
+   1 error 

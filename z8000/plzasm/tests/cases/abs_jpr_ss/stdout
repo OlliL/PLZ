@@ -1,0 +1,8 @@
+  26   jpr fw2
+             **** ERROR       8
+  32   ld r5,#ab[1]
+             **** ERROR      93
+  33   lda r5,rec.w
+             **** ERROR      91
+
+   3 errors

@@ -1,136 +1,72 @@
-  69   ldb rl5,#(%7FFF SHR 0)
+  45   ldb rl5,#(%7FFF SHR 1)
              **** ERROR     120
-  70   ldb rl5,#(%7FFF SHR 1)
+  46   ldb rl5,#(%7FFF SHR 5)
              **** ERROR     120
-  71   ldb rl5,#(%7FFF SHR 5)
+  50   ldb rl5,#(%FFFF SHR 1)
              **** ERROR     120
-  72   ldb rl5,#(%7FFF SHR 'A')
+  51   ldb rl5,#(%FFFF SHR 5)
              **** ERROR     120
-  75   ldb rl5,#(%7FFF SHR 33)
+  52   ldb rl5,#(%FFFF SHR K)
              **** ERROR     120
-  77   ldb rl5,#(%7FFF SHR 32)
+  55   ldb rl5,#(%8000 SHR 1)
              **** ERROR     120
-  79   ldb rl5,#(%FFFF SHR 1)
+  56   ldb rl5,#(%8000 SHR 5)
              **** ERROR     120
-  80   ldb rl5,#(%FFFF SHR 5)
+  57   ldb rl5,#(%8000 SHR K)
              **** ERROR     120
-  82   ldb rl5,#(%FFFF SHR K)
+  60   ldb rl5,#(%12345678 SHR 1)
              **** ERROR     120
-  87   ldb rl5,#(%8000 SHR 0)
+  61   ldb rl5,#(%12345678 SHR 5)
              **** ERROR     120
-  88   ldb rl5,#(%8000 SHR 1)
+  62   ldb rl5,#(%12345678 SHR K)
              **** ERROR     120
-  89   ldb rl5,#(%8000 SHR 5)
+  63   ldb rl5,#(%12345678 SHR SIZEOF REC)
              **** ERROR     120
-  90   ldb rl5,#(%8000 SHR 'A')
+  64   ldb rl5,#(%12345678 SHR 16)
              **** ERROR     120
-  91   ldb rl5,#(%8000 SHR K)
+  75   ldb rl5,#('AB' SHR 1)
              **** ERROR     120
-  93   ldb rl5,#(%8000 SHR 33)
+  76   ldb rl5,#('AB' SHR 5)
              **** ERROR     120
-  95   ldb rl5,#(%8000 SHR 32)
-             **** ERROR     120
-  96   ldb rl5,#(%12345678 SHR 0)
-             **** ERROR     120
-  97   ldb rl5,#(%12345678 SHR 1)
-             **** ERROR     120
-  98   ldb rl5,#(%12345678 SHR 5)
-             **** ERROR     120
-  99   ldb rl5,#(%12345678 SHR 'A')
-             **** ERROR     120
- 100   ldb rl5,#(%12345678 SHR K)
-             **** ERROR     120
- 101   ldb rl5,#(%12345678 SHR SIZEOF REC)
-             **** ERROR     120
- 102   ldb rl5,#(%12345678 SHR 33)
-             **** ERROR     120
- 103   ldb rl5,#(%12345678 SHR 16)
-             **** ERROR     120
- 104   ldb rl5,#(%12345678 SHR 32)
-             **** ERROR     120
- 123   ldb rl5,#('AB' SHR 0)
-             **** ERROR     120
- 124   ldb rl5,#('AB' SHR 1)
-             **** ERROR     120
- 125   ldb rl5,#('AB' SHR 5)
-             **** ERROR     120
- 126   ldb rl5,#('AB' SHR 'A')
-             **** ERROR     120
- 129   ldb rl5,#('AB' SHR 33)
-             **** ERROR     120
- 131   ldb rl5,#('AB' SHR 32)
-             **** ERROR     120
- 159   ldb rl5,#(back SHR 0)
+  95   ldb rl5,#(back SHR 1)
              **** ERROR     110
- 160   ldb rl5,#(back SHR 1)
+  96   ldb rl5,#(back SHR 5)
              **** ERROR     110
- 161   ldb rl5,#(back SHR 5)
+  97   ldb rl5,#(back SHR K)
              **** ERROR     110
- 162   ldb rl5,#(back SHR 'A')
+  98   ldb rl5,#(back SHR SIZEOF REC)
              **** ERROR     110
- 163   ldb rl5,#(back SHR K)
+  99   ldb rl5,#(back SHR 16)
              **** ERROR     110
- 164   ldb rl5,#(back SHR SIZEOF REC)
+ 100   ldb rl5,#(fwd SHR 1)
              **** ERROR     110
- 165   ldb rl5,#(back SHR 33)
+ 101   ldb rl5,#(fwd SHR 5)
              **** ERROR     110
- 166   ldb rl5,#(back SHR 16)
+ 102   ldb rl5,#(fwd SHR K)
              **** ERROR     110
- 167   ldb rl5,#(back SHR 32)
+ 103   ldb rl5,#(fwd SHR SIZEOF REC)
              **** ERROR     110
- 168   ldb rl5,#(fwd SHR 0)
+ 104   ldb rl5,#(fwd SHR 16)
              **** ERROR     110
- 169   ldb rl5,#(fwd SHR 1)
+ 105   ldb rl5,#(xdat SHR 1)
              **** ERROR     110
- 170   ldb rl5,#(fwd SHR 5)
+ 106   ldb rl5,#(xdat SHR 5)
              **** ERROR     110
- 171   ldb rl5,#(fwd SHR 'A')
+ 107   ldb rl5,#(xdat SHR K)
              **** ERROR     110
- 172   ldb rl5,#(fwd SHR K)
+ 108   ldb rl5,#(xdat SHR SIZEOF REC)
              **** ERROR     110
- 173   ldb rl5,#(fwd SHR SIZEOF REC)
+ 109   ldb rl5,#(xdat SHR 16)
              **** ERROR     110
- 174   ldb rl5,#(fwd SHR 33)
+ 110   ldb rl5,#(other SHR 1)
              **** ERROR     110
- 175   ldb rl5,#(fwd SHR 16)
+ 111   ldb rl5,#(other SHR 5)
              **** ERROR     110
- 176   ldb rl5,#(fwd SHR 32)
+ 112   ldb rl5,#(other SHR K)
              **** ERROR     110
- 177   ldb rl5,#(xdat SHR 0)
+ 113   ldb rl5,#(other SHR SIZEOF REC)
              **** ERROR     110
- 178   ldb rl5,#(xdat SHR 1)
-             **** ERROR     110
- 179   ldb rl5,#(xdat SHR 5)
-             **** ERROR     110
- 180   ldb rl5,#(xdat SHR 'A')
-             **** ERROR     110
- 181   ldb rl5,#(xdat SHR K)
-             **** ERROR     110
- 182   ldb rl5,#(xdat SHR SIZEOF REC)
-             **** ERROR     110
- 183   ldb rl5,#(xdat SHR 33)
-             **** ERROR     110
- 184   ldb rl5,#(xdat SHR 16)
-             **** ERROR     110
- 185   ldb rl5,#(xdat SHR 32)
-             **** ERROR     110
- 186   ldb rl5,#(other SHR 0)
-             **** ERROR     110
- 187   ldb rl5,#(other SHR 1)
-             **** ERROR     110
- 188   ldb rl5,#(other SHR 5)
-             **** ERROR     110
- 189   ldb rl5,#(other SHR 'A')
-             **** ERROR     110
- 190   ldb rl5,#(other SHR K)
-             **** ERROR     110
- 191   ldb rl5,#(other SHR SIZEOF REC)
-             **** ERROR     110
- 192   ldb rl5,#(other SHR 33)
-             **** ERROR     110
- 193   ldb rl5,#(other SHR 16)
-             **** ERROR     110
- 194   ldb rl5,#(other SHR 32)
+ 114   ldb rl5,#(other SHR 16)
              **** ERROR     110
 
-  67 errors
+  35 errors

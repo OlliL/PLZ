@@ -1,0 +1,12 @@
+   5 	fadd f0,f1
+             **** ERROR      91
+   6 	fld f2,@r3
+             **** ERROR      91
+   7 	fldctl fflags,r4
+             **** ERROR      91
+   8 	fcp f0,f1
+             **** ERROR      91
+   9 	fsqr f1,f2
+             **** ERROR      91
+
+   5 errors

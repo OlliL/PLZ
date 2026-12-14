@@ -1,0 +1,6 @@
+   8   dv WORD
+             **** ERROR      62
+  10   dw WORD := 2
+             **** ERROR      62
+
+   2 errors

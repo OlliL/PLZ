@@ -1,0 +1,19 @@
+t MODULE
+GLOBAL
+  dat WORD := 5
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	ld r5,#1
+	call undef
+	ld r99,dat
+	ret
+END ERROR      91/      0
+tproc
+END t
+   8 	call undef
+             **** ERROR      50
+   9 	ld r99,dat
+             **** ERROR      91
+
+   2 errors

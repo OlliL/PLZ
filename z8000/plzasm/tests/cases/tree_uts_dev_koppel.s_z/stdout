@@ -1,0 +1,42 @@
+  94 atab array [* long] := [_rint, _xint, _eint, _sint]
+             **** ERROR      50
+  94 atab array [* long] := [_rint, _xint, _eint, _sint]
+             **** ERROR      50
+ 107 	ld	_last_int_serv, #13	!KP-INT!
+             **** ERROR      50
+ 107 	ld	_last_int_serv, #13	!KP-INT!
+             **** ERROR      92
+ 129 	cp	_ksflag, #UD
+             **** ERROR      50
+ 129 	cp	_ksflag, #UD
+             **** ERROR      92
+ 130 	jpr	z, _udint		!Int. fuer /dev/ud!
+             **** ERROR      50
+ 130 	jpr	z, _udint		!Int. fuer /dev/ud!
+             **** ERROR      92
+ 131 	jpr	_fdint			!Int. fuer /dev/fd!
+             **** ERROR      50
+ 131 	jpr	_fdint			!Int. fuer /dev/fd!
+             **** ERROR      92
+ 392 	ld	r0, _fd_len
+             **** ERROR      50
+ 392 	ld	r0, _fd_len
+             **** ERROR      92
+ 421 	ld	r5, _fd_len
+             **** ERROR      50
+ 421 	ld	r5, _fd_len
+             **** ERROR      92
+ 422 	ldl	rr6, _fd_addr	!Memory Adresse!
+             **** ERROR      50
+ 422 	ldl	rr6, _fd_addr	!Memory Adresse!
+             **** ERROR      92
+ 432 	ld	r2, _fd_len
+             **** ERROR      50
+ 432 	ld	r2, _fd_len
+             **** ERROR      92
+ 433 	ldl	rr6, _fd_addr	!Memory Adresse!
+             **** ERROR      50
+ 433 	ldl	rr6, _fd_addr	!Memory Adresse!
+             **** ERROR      92
+
+  20 errors

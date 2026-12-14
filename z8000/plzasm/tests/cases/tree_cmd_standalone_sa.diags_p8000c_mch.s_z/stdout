@@ -1,0 +1,12 @@
+ 241 	lda	r3, _edata	!Beginn bss!
+             **** ERROR      50
+ 313 	lda	r1, _edata
+             **** ERROR      50
+ 315 	lda	r0, _end
+             **** ERROR      50
+ 349 	call	_main		!Kommandoeingabe!
+             **** ERROR      50
+ 478 	call	_printfv
+             **** ERROR      50
+
+   5 errors

@@ -33,9 +33,9 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
              **** ERROR   91
 0014 2105  0002'     22   ld r5,#arr[]
              **** ERROR  114
-0018 6105  FE8A'     23   ld r5,rec.
+0018 6105  0010'     23   ld r5,rec.
              **** ERROR  102
-001C 6105  FE8A'     24   ld r5,rec.zz
+001C 6105  0010'     24   ld r5,rec.zz
              **** ERROR  102
              **** ERROR   91
 0020 6105  0000'     25   ld r5,wv[1]

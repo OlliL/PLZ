@@ -1,0 +1,38 @@
+  15   ld r5,#(fwd SHL 1)
+             **** ERROR     110
+  16   ld r5,#(fwd SHL 5)
+             **** ERROR     110
+  17   ld r5,#(fwd2 SHL 1)
+             **** ERROR     110
+  18   ld r5,#(fwd2 SHL 5)
+             **** ERROR     110
+  19   ld r5,#((fwd + 2) SHL 1)
+             **** ERROR     110
+  20   ld r5,#((fwd + 2) SHL 5)
+             **** ERROR     110
+  21   ld r5,#((2 + fwd2) SHL 1)
+             **** ERROR     110
+  22   ld r5,#((2 + fwd2) SHL 5)
+             **** ERROR     110
+  23   ld r5,#((fwd - 2) SHL 1)
+             **** ERROR     110
+  24   ld r5,#((fwd - 2) SHL 5)
+             **** ERROR     110
+  31   ld r5,#(xdat SHL 1)
+             **** ERROR     110
+  32   ld r5,#(xdat SHL 5)
+             **** ERROR     110
+  33   ld r5,#((xdat + 1) SHL 1)
+             **** ERROR     110
+  34   ld r5,#((xdat + 1) SHL 5)
+             **** ERROR     110
+  35   ld r5,#(back SHL 1)
+             **** ERROR     110
+  36   ld r5,#(back SHL 5)
+             **** ERROR     110
+  37   ld r5,#((back + 2) SHL 1)
+             **** ERROR     110
+  38   ld r5,#((back + 2) SHL 5)
+             **** ERROR     110
+
+  18 errors

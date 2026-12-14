@@ -1,0 +1,10 @@
+   7   dv WORD := 1
+             **** ERROR      62
+   7   dv WORD := 1
+             **** ERROR     199
+   7   dv WORD := 1
+             **** ERROR      90
+   7   dv WORD := 1
+             **** ERROR       5
+
+   4 errors

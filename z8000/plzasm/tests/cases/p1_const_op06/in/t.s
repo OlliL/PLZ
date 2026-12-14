@@ -9,231 +9,131 @@ EXTERNAL
 GLOBAL
   other WORD
 CONSTANT
-  c000 := 0 SHR 0
-  c001 := 0 SHR 1
-  c002 := 0 SHR 5
-  c003 := 0 SHR 'A'
-  c004 := 0 SHR K
-  c005 := 0 SHR SIZEOF REC
-  c006 := 0 SHR 33
-  c007 := 0 SHR 16
-  c008 := 0 SHR 32
-  c009 := 1 SHR 0
-  c010 := 1 SHR 1
-  c011 := 1 SHR 5
-  c012 := 1 SHR 'A'
-  c013 := 1 SHR K
-  c014 := 1 SHR SIZEOF REC
-  c015 := 1 SHR 33
-  c016 := 1 SHR 16
-  c017 := 1 SHR 32
-  c018 := 5 SHR 0
-  c019 := 5 SHR 1
-  c020 := 5 SHR 5
-  c021 := 5 SHR 'A'
-  c022 := 5 SHR K
-  c023 := 5 SHR SIZEOF REC
-  c024 := 5 SHR 33
-  c025 := 5 SHR 16
-  c026 := 5 SHR 32
-  c027 := -5 SHR 0
-  c028 := -5 SHR 1
-  c029 := -5 SHR 5
-  c030 := -5 SHR 'A'
-  c031 := -5 SHR K
-  c032 := -5 SHR SIZEOF REC
-  c033 := -5 SHR 33
-  c034 := -5 SHR 16
-  c035 := -5 SHR 32
-  c036 := %7F SHR 0
-  c037 := %7F SHR 1
-  c038 := %7F SHR 5
-  c039 := %7F SHR 'A'
-  c040 := %7F SHR K
-  c041 := %7F SHR SIZEOF REC
-  c042 := %7F SHR 33
-  c043 := %7F SHR 16
-  c044 := %7F SHR 32
-  c045 := %FF SHR 0
-  c046 := %FF SHR 1
-  c047 := %FF SHR 5
-  c048 := %FF SHR 'A'
-  c049 := %FF SHR K
-  c050 := %FF SHR SIZEOF REC
-  c051 := %FF SHR 33
-  c052 := %FF SHR 16
-  c053 := %FF SHR 32
-  c054 := %7FFF SHR 0
-  c055 := %7FFF SHR 1
-  c056 := %7FFF SHR 5
-  c057 := %7FFF SHR 'A'
-  c058 := %7FFF SHR K
-  c059 := %7FFF SHR SIZEOF REC
-  c060 := %7FFF SHR 33
-  c061 := %7FFF SHR 16
-  c062 := %7FFF SHR 32
-  c063 := %FFFF SHR 0
-  c064 := %FFFF SHR 1
-  c065 := %FFFF SHR 5
-  c066 := %FFFF SHR 'A'
-  c067 := %FFFF SHR K
-  c068 := %FFFF SHR SIZEOF REC
-  c069 := %FFFF SHR 33
-  c070 := %FFFF SHR 16
-  c071 := %FFFF SHR 32
-  c072 := %8000 SHR 0
-  c073 := %8000 SHR 1
-  c074 := %8000 SHR 5
-  c075 := %8000 SHR 'A'
-  c076 := %8000 SHR K
-  c077 := %8000 SHR SIZEOF REC
-  c078 := %8000 SHR 33
-  c079 := %8000 SHR 16
-  c080 := %8000 SHR 32
-  c081 := %12345678 SHR 0
-  c082 := %12345678 SHR 1
-  c083 := %12345678 SHR 5
-  c084 := %12345678 SHR 'A'
-  c085 := %12345678 SHR K
-  c086 := %12345678 SHR SIZEOF REC
-  c087 := %12345678 SHR 33
-  c088 := %12345678 SHR 16
-  c089 := %12345678 SHR 32
-  c090 := %FFFFFFFF SHR 0
-  c091 := %FFFFFFFF SHR 1
-  c092 := %FFFFFFFF SHR 5
-  c093 := %FFFFFFFF SHR 'A'
-  c094 := %FFFFFFFF SHR K
-  c095 := %FFFFFFFF SHR SIZEOF REC
-  c096 := %FFFFFFFF SHR 33
-  c097 := %FFFFFFFF SHR 16
-  c098 := %FFFFFFFF SHR 32
-  c099 := 'A' SHR 0
-  c100 := 'A' SHR 1
-  c101 := 'A' SHR 5
-  c102 := 'A' SHR 'A'
-  c103 := 'A' SHR K
-  c104 := 'A' SHR SIZEOF REC
-  c105 := 'A' SHR 33
-  c106 := 'A' SHR 16
-  c107 := 'A' SHR 32
-  c108 := 'AB' SHR 0
-  c109 := 'AB' SHR 1
-  c110 := 'AB' SHR 5
-  c111 := 'AB' SHR 'A'
-  c112 := 'AB' SHR K
-  c113 := 'AB' SHR SIZEOF REC
-  c114 := 'AB' SHR 33
-  c115 := 'AB' SHR 16
-  c116 := 'AB' SHR 32
-  c117 := K SHR 0
-  c118 := K SHR 1
-  c119 := K SHR 5
-  c120 := K SHR 'A'
-  c121 := K SHR K
-  c122 := K SHR SIZEOF REC
-  c123 := K SHR 33
-  c124 := K SHR 16
-  c125 := K SHR 32
-  c126 := KN SHR 0
-  c127 := KN SHR 1
-  c128 := KN SHR 5
-  c129 := KN SHR 'A'
-  c130 := KN SHR K
-  c131 := KN SHR SIZEOF REC
-  c132 := KN SHR 33
-  c133 := KN SHR 16
-  c134 := KN SHR 32
-  c135 := SIZEOF REC SHR 0
-  c136 := SIZEOF REC SHR 1
-  c137 := SIZEOF REC SHR 5
-  c138 := SIZEOF REC SHR 'A'
-  c139 := SIZEOF REC SHR K
-  c140 := SIZEOF REC SHR SIZEOF REC
-  c141 := SIZEOF REC SHR 33
-  c142 := SIZEOF REC SHR 16
-  c143 := SIZEOF REC SHR 32
-  c144 := xdat SHR 0
-  c145 := xdat SHR 1
-  c146 := xdat SHR 5
-  c147 := xdat SHR 'A'
-  c148 := xdat SHR K
-  c149 := xdat SHR SIZEOF REC
-  c150 := xdat SHR 33
-  c151 := xdat SHR 16
-  c152 := xdat SHR 32
-  c153 := other SHR 0
-  c154 := other SHR 1
-  c155 := other SHR 5
-  c156 := other SHR 'A'
-  c157 := other SHR K
-  c158 := other SHR SIZEOF REC
-  c159 := other SHR 33
-  c160 := other SHR 16
-  c161 := other SHR 32
-  c162 := 33 SHR 0
-  c163 := 33 SHR 1
-  c164 := 33 SHR 5
-  c165 := 33 SHR 'A'
-  c166 := 33 SHR K
-  c167 := 33 SHR SIZEOF REC
-  c168 := 33 SHR 33
-  c169 := 33 SHR 16
-  c170 := 33 SHR 32
-  c171 := 16 SHR 0
-  c172 := 16 SHR 1
-  c173 := 16 SHR 5
-  c174 := 16 SHR 'A'
-  c175 := 16 SHR K
-  c176 := 16 SHR SIZEOF REC
-  c177 := 16 SHR 33
-  c178 := 16 SHR 16
-  c179 := 16 SHR 32
-  c180 := 32 SHR 0
-  c181 := 32 SHR 1
-  c182 := 32 SHR 5
-  c183 := 32 SHR 'A'
-  c184 := 32 SHR K
-  c185 := 32 SHR SIZEOF REC
-  c186 := 32 SHR 33
-  c187 := 32 SHR 16
-  c188 := 32 SHR 32
-  c189 := dA SHR 0
-  c190 := dA SHR 1
-  c191 := dA SHR 5
-  c192 := dA SHR 'A'
-  c193 := dA SHR K
-  c194 := dA SHR SIZEOF REC
-  c195 := dA SHR 33
-  c196 := dA SHR 16
-  c197 := dA SHR 32
-  c198 := dB SHR 0
-  c199 := dB SHR 1
-  c200 := dB SHR 5
-  c201 := dB SHR 'A'
-  c202 := dB SHR K
-  c203 := dB SHR SIZEOF REC
-  c204 := dB SHR 33
-  c205 := dB SHR 16
-  c206 := dB SHR 32
-  c207 := dZ SHR 0
-  c208 := dZ SHR 1
-  c209 := dZ SHR 5
-  c210 := dZ SHR 'A'
-  c211 := dZ SHR K
-  c212 := dZ SHR SIZEOF REC
-  c213 := dZ SHR 33
-  c214 := dZ SHR 16
-  c215 := dZ SHR 32
-  c216 := SIZEOF dB SHR 0
-  c217 := SIZEOF dB SHR 1
-  c218 := SIZEOF dB SHR 5
-  c219 := SIZEOF dB SHR 'A'
-  c220 := SIZEOF dB SHR K
-  c221 := SIZEOF dB SHR SIZEOF REC
-  c222 := SIZEOF dB SHR 33
-  c223 := SIZEOF dB SHR 16
-  c224 := SIZEOF dB SHR 32
+  c000 := 0 SHR 1
+  c001 := 0 SHR 5
+  c002 := 0 SHR K
+  c003 := 0 SHR SIZEOF REC
+  c004 := 0 SHR 16
+  c005 := 1 SHR 1
+  c006 := 1 SHR 5
+  c007 := 1 SHR K
+  c008 := 1 SHR SIZEOF REC
+  c009 := 1 SHR 16
+  c010 := 5 SHR 1
+  c011 := 5 SHR 5
+  c012 := 5 SHR K
+  c013 := 5 SHR SIZEOF REC
+  c014 := 5 SHR 16
+  c015 := -5 SHR 1
+  c016 := -5 SHR 5
+  c017 := -5 SHR K
+  c018 := -5 SHR SIZEOF REC
+  c019 := -5 SHR 16
+  c020 := %7F SHR 1
+  c021 := %7F SHR 5
+  c022 := %7F SHR K
+  c023 := %7F SHR SIZEOF REC
+  c024 := %7F SHR 16
+  c025 := %FF SHR 1
+  c026 := %FF SHR 5
+  c027 := %FF SHR K
+  c028 := %FF SHR SIZEOF REC
+  c029 := %FF SHR 16
+  c030 := %7FFF SHR 1
+  c031 := %7FFF SHR 5
+  c032 := %7FFF SHR K
+  c033 := %7FFF SHR SIZEOF REC
+  c034 := %7FFF SHR 16
+  c035 := %FFFF SHR 1
+  c036 := %FFFF SHR 5
+  c037 := %FFFF SHR K
+  c038 := %FFFF SHR SIZEOF REC
+  c039 := %FFFF SHR 16
+  c040 := %8000 SHR 1
+  c041 := %8000 SHR 5
+  c042 := %8000 SHR K
+  c043 := %8000 SHR SIZEOF REC
+  c044 := %8000 SHR 16
+  c045 := %12345678 SHR 1
+  c046 := %12345678 SHR 5
+  c047 := %12345678 SHR K
+  c048 := %12345678 SHR SIZEOF REC
+  c049 := %12345678 SHR 16
+  c050 := %FFFFFFFF SHR 1
+  c051 := %FFFFFFFF SHR 5
+  c052 := %FFFFFFFF SHR K
+  c053 := %FFFFFFFF SHR SIZEOF REC
+  c054 := %FFFFFFFF SHR 16
+  c055 := 'A' SHR 1
+  c056 := 'A' SHR 5
+  c057 := 'A' SHR K
+  c058 := 'A' SHR SIZEOF REC
+  c059 := 'A' SHR 16
+  c060 := 'AB' SHR 1
+  c061 := 'AB' SHR 5
+  c062 := 'AB' SHR K
+  c063 := 'AB' SHR SIZEOF REC
+  c064 := 'AB' SHR 16
+  c065 := K SHR 1
+  c066 := K SHR 5
+  c067 := K SHR K
+  c068 := K SHR SIZEOF REC
+  c069 := K SHR 16
+  c070 := KN SHR 1
+  c071 := KN SHR 5
+  c072 := KN SHR K
+  c073 := KN SHR SIZEOF REC
+  c074 := KN SHR 16
+  c075 := SIZEOF REC SHR 1
+  c076 := SIZEOF REC SHR 5
+  c077 := SIZEOF REC SHR K
+  c078 := SIZEOF REC SHR SIZEOF REC
+  c079 := SIZEOF REC SHR 16
+  c080 := xdat SHR 1
+  c081 := xdat SHR 5
+  c082 := xdat SHR K
+  c083 := xdat SHR SIZEOF REC
+  c084 := xdat SHR 16
+  c085 := other SHR 1
+  c086 := other SHR 5
+  c087 := other SHR K
+  c088 := other SHR SIZEOF REC
+  c089 := other SHR 16
+  c090 := 33 SHR 1
+  c091 := 33 SHR 5
+  c092 := 33 SHR K
+  c093 := 33 SHR SIZEOF REC
+  c094 := 33 SHR 16
+  c095 := 16 SHR 1
+  c096 := 16 SHR 5
+  c097 := 16 SHR K
+  c098 := 16 SHR SIZEOF REC
+  c099 := 16 SHR 16
+  c100 := 32 SHR 1
+  c101 := 32 SHR 5
+  c102 := 32 SHR K
+  c103 := 32 SHR SIZEOF REC
+  c104 := 32 SHR 16
+  c105 := dA SHR 1
+  c106 := dA SHR 5
+  c107 := dA SHR K
+  c108 := dA SHR SIZEOF REC
+  c109 := dA SHR 16
+  c110 := dB SHR 1
+  c111 := dB SHR 5
+  c112 := dB SHR K
+  c113 := dB SHR SIZEOF REC
+  c114 := dB SHR 16
+  c115 := dZ SHR 1
+  c116 := dZ SHR 5
+  c117 := dZ SHR K
+  c118 := dZ SHR SIZEOF REC
+  c119 := dZ SHR 16
+  c120 := SIZEOF dB SHR 1
+  c121 := SIZEOF dB SHR 5
+  c122 := SIZEOF dB SHR K
+  c123 := SIZEOF dB SHR SIZEOF REC
+  c124 := SIZEOF dB SHR 16
 GLOBAL
   dA WORD
   dB ARRAY [3 WORD]
@@ -366,106 +266,6 @@ back:
   ldl rr4,#c122
   ldl rr4,#c123
   ldl rr4,#c124
-  ldl rr4,#c125
-  ldl rr4,#c126
-  ldl rr4,#c127
-  ldl rr4,#c128
-  ldl rr4,#c129
-  ldl rr4,#c130
-  ldl rr4,#c131
-  ldl rr4,#c132
-  ldl rr4,#c133
-  ldl rr4,#c134
-  ldl rr4,#c135
-  ldl rr4,#c136
-  ldl rr4,#c137
-  ldl rr4,#c138
-  ldl rr4,#c139
-  ldl rr4,#c140
-  ldl rr4,#c141
-  ldl rr4,#c142
-  ldl rr4,#c143
-  ldl rr4,#c144
-  ldl rr4,#c145
-  ldl rr4,#c146
-  ldl rr4,#c147
-  ldl rr4,#c148
-  ldl rr4,#c149
-  ldl rr4,#c150
-  ldl rr4,#c151
-  ldl rr4,#c152
-  ldl rr4,#c153
-  ldl rr4,#c154
-  ldl rr4,#c155
-  ldl rr4,#c156
-  ldl rr4,#c157
-  ldl rr4,#c158
-  ldl rr4,#c159
-  ldl rr4,#c160
-  ldl rr4,#c161
-  ldl rr4,#c162
-  ldl rr4,#c163
-  ldl rr4,#c164
-  ldl rr4,#c165
-  ldl rr4,#c166
-  ldl rr4,#c167
-  ldl rr4,#c168
-  ldl rr4,#c169
-  ldl rr4,#c170
-  ldl rr4,#c171
-  ldl rr4,#c172
-  ldl rr4,#c173
-  ldl rr4,#c174
-  ldl rr4,#c175
-  ldl rr4,#c176
-  ldl rr4,#c177
-  ldl rr4,#c178
-  ldl rr4,#c179
-  ldl rr4,#c180
-  ldl rr4,#c181
-  ldl rr4,#c182
-  ldl rr4,#c183
-  ldl rr4,#c184
-  ldl rr4,#c185
-  ldl rr4,#c186
-  ldl rr4,#c187
-  ldl rr4,#c188
-  ldl rr4,#c189
-  ldl rr4,#c190
-  ldl rr4,#c191
-  ldl rr4,#c192
-  ldl rr4,#c193
-  ldl rr4,#c194
-  ldl rr4,#c195
-  ldl rr4,#c196
-  ldl rr4,#c197
-  ldl rr4,#c198
-  ldl rr4,#c199
-  ldl rr4,#c200
-  ldl rr4,#c201
-  ldl rr4,#c202
-  ldl rr4,#c203
-  ldl rr4,#c204
-  ldl rr4,#c205
-  ldl rr4,#c206
-  ldl rr4,#c207
-  ldl rr4,#c208
-  ldl rr4,#c209
-  ldl rr4,#c210
-  ldl rr4,#c211
-  ldl rr4,#c212
-  ldl rr4,#c213
-  ldl rr4,#c214
-  ldl rr4,#c215
-  ldl rr4,#c216
-  ldl rr4,#c217
-  ldl rr4,#c218
-  ldl rr4,#c219
-  ldl rr4,#c220
-  ldl rr4,#c221
-  ldl rr4,#c222
-  ldl rr4,#c223
-  ldl rr4,#c224
 fwd:
   ret
 END tproc

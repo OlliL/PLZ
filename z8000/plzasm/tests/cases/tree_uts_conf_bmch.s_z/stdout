@@ -1,0 +1,16 @@
+  86 	SYSADR array [11 word] := [
+             **** ERROR      50
+  86 	SYSADR array [11 word] := [
+             **** ERROR      50
+ 243 	lda	r3, _edata	!Beginn bss!
+             **** ERROR      50
+ 315 	lda	r1, _edata
+             **** ERROR      50
+ 317 	lda	r0, _end
+             **** ERROR      50
+ 351 	call	_main		!Kommandoeingabe!
+             **** ERROR      50
+ 480 	call	_printfv
+             **** ERROR      50
+
+   7 errors

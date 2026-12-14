@@ -1,0 +1,288 @@
+  12   x000 := dZ LXOR dZ
+             **** ERROR     112
+  13   x001 := dZ LXOR dY
+             **** ERROR     112
+  14   x002 := dZ LXOR (dZ + 2)
+             **** ERROR     112
+  15   x003 := dZ LXOR (2 + dY)
+             **** ERROR     112
+  16   x004 := dZ LXOR (dZ - 2)
+             **** ERROR     112
+  17   x005 := dZ LXOR (dZ - dY)
+             **** ERROR     112
+  18   x006 := dZ LXOR (dY + 2 - dZ)
+             **** ERROR     112
+  19   x007 := dZ LXOR 3
+             **** ERROR     112
+  20   x008 := dZ LXOR xdat
+             **** ERROR     112
+  21   x009 := dZ LXOR (xdat + 1)
+             **** ERROR     112
+  22   x010 := dZ LXOR dA
+             **** ERROR     112
+  23   x011 := dZ LXOR (dA + 2)
+             **** ERROR     112
+  24   x012 := dY LXOR dZ
+             **** ERROR     112
+  25   x013 := dY LXOR dY
+             **** ERROR     112
+  26   x014 := dY LXOR (dZ + 2)
+             **** ERROR     112
+  27   x015 := dY LXOR (2 + dY)
+             **** ERROR     112
+  28   x016 := dY LXOR (dZ - 2)
+             **** ERROR     112
+  29   x017 := dY LXOR (dZ - dY)
+             **** ERROR     112
+  30   x018 := dY LXOR (dY + 2 - dZ)
+             **** ERROR     112
+  31   x019 := dY LXOR 3
+             **** ERROR     112
+  32   x020 := dY LXOR xdat
+             **** ERROR     112
+  33   x021 := dY LXOR (xdat + 1)
+             **** ERROR     112
+  34   x022 := dY LXOR dA
+             **** ERROR     112
+  35   x023 := dY LXOR (dA + 2)
+             **** ERROR     112
+  36   x024 := (dZ + 2) LXOR dZ
+             **** ERROR     112
+  37   x025 := (dZ + 2) LXOR dY
+             **** ERROR     112
+  38   x026 := (dZ + 2) LXOR (dZ + 2)
+             **** ERROR     112
+  39   x027 := (dZ + 2) LXOR (2 + dY)
+             **** ERROR     112
+  40   x028 := (dZ + 2) LXOR (dZ - 2)
+             **** ERROR     112
+  41   x029 := (dZ + 2) LXOR (dZ - dY)
+             **** ERROR     112
+  42   x030 := (dZ + 2) LXOR (dY + 2 - dZ)
+             **** ERROR     112
+  43   x031 := (dZ + 2) LXOR 3
+             **** ERROR     112
+  44   x032 := (dZ + 2) LXOR xdat
+             **** ERROR     112
+  45   x033 := (dZ + 2) LXOR (xdat + 1)
+             **** ERROR     112
+  46   x034 := (dZ + 2) LXOR dA
+             **** ERROR     112
+  47   x035 := (dZ + 2) LXOR (dA + 2)
+             **** ERROR     112
+  48   x036 := (2 + dY) LXOR dZ
+             **** ERROR     112
+  49   x037 := (2 + dY) LXOR dY
+             **** ERROR     112
+  50   x038 := (2 + dY) LXOR (dZ + 2)
+             **** ERROR     112
+  51   x039 := (2 + dY) LXOR (2 + dY)
+             **** ERROR     112
+  52   x040 := (2 + dY) LXOR (dZ - 2)
+             **** ERROR     112
+  53   x041 := (2 + dY) LXOR (dZ - dY)
+             **** ERROR     112
+  54   x042 := (2 + dY) LXOR (dY + 2 - dZ)
+             **** ERROR     112
+  55   x043 := (2 + dY) LXOR 3
+             **** ERROR     112
+  56   x044 := (2 + dY) LXOR xdat
+             **** ERROR     112
+  57   x045 := (2 + dY) LXOR (xdat + 1)
+             **** ERROR     112
+  58   x046 := (2 + dY) LXOR dA
+             **** ERROR     112
+  59   x047 := (2 + dY) LXOR (dA + 2)
+             **** ERROR     112
+  60   x048 := (dZ - 2) LXOR dZ
+             **** ERROR     112
+  61   x049 := (dZ - 2) LXOR dY
+             **** ERROR     112
+  62   x050 := (dZ - 2) LXOR (dZ + 2)
+             **** ERROR     112
+  63   x051 := (dZ - 2) LXOR (2 + dY)
+             **** ERROR     112
+  64   x052 := (dZ - 2) LXOR (dZ - 2)
+             **** ERROR     112
+  65   x053 := (dZ - 2) LXOR (dZ - dY)
+             **** ERROR     112
+  66   x054 := (dZ - 2) LXOR (dY + 2 - dZ)
+             **** ERROR     112
+  67   x055 := (dZ - 2) LXOR 3
+             **** ERROR     112
+  68   x056 := (dZ - 2) LXOR xdat
+             **** ERROR     112
+  69   x057 := (dZ - 2) LXOR (xdat + 1)
+             **** ERROR     112
+  70   x058 := (dZ - 2) LXOR dA
+             **** ERROR     112
+  71   x059 := (dZ - 2) LXOR (dA + 2)
+             **** ERROR     112
+  72   x060 := (dZ - dY) LXOR dZ
+             **** ERROR     112
+  73   x061 := (dZ - dY) LXOR dY
+             **** ERROR     112
+  74   x062 := (dZ - dY) LXOR (dZ + 2)
+             **** ERROR     112
+  75   x063 := (dZ - dY) LXOR (2 + dY)
+             **** ERROR     112
+  76   x064 := (dZ - dY) LXOR (dZ - 2)
+             **** ERROR     112
+  77   x065 := (dZ - dY) LXOR (dZ - dY)
+             **** ERROR     112
+  78   x066 := (dZ - dY) LXOR (dY + 2 - dZ)
+             **** ERROR     112
+  79   x067 := (dZ - dY) LXOR 3
+             **** ERROR     112
+  80   x068 := (dZ - dY) LXOR xdat
+             **** ERROR     112
+  81   x069 := (dZ - dY) LXOR (xdat + 1)
+             **** ERROR     112
+  82   x070 := (dZ - dY) LXOR dA
+             **** ERROR     112
+  83   x071 := (dZ - dY) LXOR (dA + 2)
+             **** ERROR     112
+  84   x072 := (dY + 2 - dZ) LXOR dZ
+             **** ERROR     112
+  85   x073 := (dY + 2 - dZ) LXOR dY
+             **** ERROR     112
+  86   x074 := (dY + 2 - dZ) LXOR (dZ + 2)
+             **** ERROR     112
+  87   x075 := (dY + 2 - dZ) LXOR (2 + dY)
+             **** ERROR     112
+  88   x076 := (dY + 2 - dZ) LXOR (dZ - 2)
+             **** ERROR     112
+  89   x077 := (dY + 2 - dZ) LXOR (dZ - dY)
+             **** ERROR     112
+  90   x078 := (dY + 2 - dZ) LXOR (dY + 2 - dZ)
+             **** ERROR     112
+  91   x079 := (dY + 2 - dZ) LXOR 3
+             **** ERROR     112
+  92   x080 := (dY + 2 - dZ) LXOR xdat
+             **** ERROR     112
+  93   x081 := (dY + 2 - dZ) LXOR (xdat + 1)
+             **** ERROR     112
+  94   x082 := (dY + 2 - dZ) LXOR dA
+             **** ERROR     112
+  95   x083 := (dY + 2 - dZ) LXOR (dA + 2)
+             **** ERROR     112
+  96   x084 := 3 LXOR dZ
+             **** ERROR     112
+  97   x085 := 3 LXOR dY
+             **** ERROR     112
+  98   x086 := 3 LXOR (dZ + 2)
+             **** ERROR     112
+  99   x087 := 3 LXOR (2 + dY)
+             **** ERROR     112
+ 100   x088 := 3 LXOR (dZ - 2)
+             **** ERROR     112
+ 101   x089 := 3 LXOR (dZ - dY)
+             **** ERROR     112
+ 102   x090 := 3 LXOR (dY + 2 - dZ)
+             **** ERROR     112
+ 104   x092 := 3 LXOR xdat
+             **** ERROR     112
+ 105   x093 := 3 LXOR (xdat + 1)
+             **** ERROR     112
+ 106   x094 := 3 LXOR dA
+             **** ERROR     112
+ 107   x095 := 3 LXOR (dA + 2)
+             **** ERROR     112
+ 108   x096 := xdat LXOR dZ
+             **** ERROR     112
+ 109   x097 := xdat LXOR dY
+             **** ERROR     112
+ 110   x098 := xdat LXOR (dZ + 2)
+             **** ERROR     112
+ 111   x099 := xdat LXOR (2 + dY)
+             **** ERROR     112
+ 112   x100 := xdat LXOR (dZ - 2)
+             **** ERROR     112
+ 113   x101 := xdat LXOR (dZ - dY)
+             **** ERROR     112
+ 114   x102 := xdat LXOR (dY + 2 - dZ)
+             **** ERROR     112
+ 115   x103 := xdat LXOR 3
+             **** ERROR     112
+ 116   x104 := xdat LXOR xdat
+             **** ERROR     112
+ 117   x105 := xdat LXOR (xdat + 1)
+             **** ERROR     112
+ 118   x106 := xdat LXOR dA
+             **** ERROR     112
+ 119   x107 := xdat LXOR (dA + 2)
+             **** ERROR     112
+ 120   x108 := (xdat + 1) LXOR dZ
+             **** ERROR     112
+ 121   x109 := (xdat + 1) LXOR dY
+             **** ERROR     112
+ 122   x110 := (xdat + 1) LXOR (dZ + 2)
+             **** ERROR     112
+ 123   x111 := (xdat + 1) LXOR (2 + dY)
+             **** ERROR     112
+ 124   x112 := (xdat + 1) LXOR (dZ - 2)
+             **** ERROR     112
+ 125   x113 := (xdat + 1) LXOR (dZ - dY)
+             **** ERROR     112
+ 126   x114 := (xdat + 1) LXOR (dY + 2 - dZ)
+             **** ERROR     112
+ 127   x115 := (xdat + 1) LXOR 3
+             **** ERROR     112
+ 128   x116 := (xdat + 1) LXOR xdat
+             **** ERROR     112
+ 129   x117 := (xdat + 1) LXOR (xdat + 1)
+             **** ERROR     112
+ 130   x118 := (xdat + 1) LXOR dA
+             **** ERROR     112
+ 131   x119 := (xdat + 1) LXOR (dA + 2)
+             **** ERROR     112
+ 132   x120 := dA LXOR dZ
+             **** ERROR     112
+ 133   x121 := dA LXOR dY
+             **** ERROR     112
+ 134   x122 := dA LXOR (dZ + 2)
+             **** ERROR     112
+ 135   x123 := dA LXOR (2 + dY)
+             **** ERROR     112
+ 136   x124 := dA LXOR (dZ - 2)
+             **** ERROR     112
+ 137   x125 := dA LXOR (dZ - dY)
+             **** ERROR     112
+ 138   x126 := dA LXOR (dY + 2 - dZ)
+             **** ERROR     112
+ 139   x127 := dA LXOR 3
+             **** ERROR     112
+ 140   x128 := dA LXOR xdat
+             **** ERROR     112
+ 141   x129 := dA LXOR (xdat + 1)
+             **** ERROR     112
+ 142   x130 := dA LXOR dA
+             **** ERROR     112
+ 143   x131 := dA LXOR (dA + 2)
+             **** ERROR     112
+ 144   x132 := (dA + 2) LXOR dZ
+             **** ERROR     112
+ 145   x133 := (dA + 2) LXOR dY
+             **** ERROR     112
+ 146   x134 := (dA + 2) LXOR (dZ + 2)
+             **** ERROR     112
+ 147   x135 := (dA + 2) LXOR (2 + dY)
+             **** ERROR     112
+ 148   x136 := (dA + 2) LXOR (dZ - 2)
+             **** ERROR     112
+ 149   x137 := (dA + 2) LXOR (dZ - dY)
+             **** ERROR     112
+ 150   x138 := (dA + 2) LXOR (dY + 2 - dZ)
+             **** ERROR     112
+ 151   x139 := (dA + 2) LXOR 3
+             **** ERROR     112
+ 152   x140 := (dA + 2) LXOR xdat
+             **** ERROR     112
+ 153   x141 := (dA + 2) LXOR (xdat + 1)
+             **** ERROR     112
+ 154   x142 := (dA + 2) LXOR dA
+             **** ERROR     112
+ 155   x143 := (dA + 2) LXOR (dA + 2)
+             **** ERROR     112
+
+ 143 errors

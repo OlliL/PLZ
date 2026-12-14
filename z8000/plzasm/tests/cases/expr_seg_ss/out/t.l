@@ -21,7 +21,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0000 1404  FFFF      16   ldl rr4,#SEG back
              **** ERROR   92
 0004 FFFF  FFFF  
-0008 FFFF 
+0008 FFFF  
 000A 2105  0000'     17   ld r5,#OFFSET back
 000E FF              18   ldb rl5,#SEG back
              **** ERROR   93
@@ -39,7 +39,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0029 1404  FFFF      24   ldl rr4,#SEG fwd
              **** ERROR   92
 002D FFFF  FFFF  
-0031 FFFF 
+0031 FFFF  
 0033 2105  00E4'     25   ld r5,#OFFSET fwd
 0037 FF              26   ldb rl5,#SEG fwd
              **** ERROR   93
@@ -57,7 +57,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0052 1404  FFFF      32   ldl rr4,#SEG xdat
              **** ERROR   92
 0056 FFFF  FFFF  
-005A FFFF 
+005A FFFF  
 005C 2105  0000*     33   ld r5,#OFFSET xdat
 0060 FF              34   ldb rl5,#SEG xdat
              **** ERROR   93
@@ -75,7 +75,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 007B 1404  FFFF      40   ldl rr4,#SEG other
              **** ERROR   92
 007F FFFF  FFFF  
-0083 FFFF 
+0083 FFFF  
 0085 2105  0000'     41   ld r5,#OFFSET other
 0089 FF              42   ldb rl5,#SEG other
              **** ERROR   93
@@ -92,7 +92,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 00A0 6105  01' 00' 
 00A4 1404  FFFF      48   ldl rr4,#SEG %12345678
              **** ERROR   92
-00A8 FFFF 
+00A8 FFFF  
 00AA 2105            49   ld r5,#OFFSET %12345678
              **** ERROR   92
 00AC CD78            50   ldb rl5,#SEG %12345678
@@ -110,7 +110,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 00C2 6105  FF  78  
 00C6 1404  FFFF      56   ldl rr4,#SEG 5
              **** ERROR   92
-00CA FFFF 
+00CA FFFF  
 00CC 2105            57   ld r5,#OFFSET 5
              **** ERROR   92
 00CE CD05            58   ldb rl5,#SEG 5

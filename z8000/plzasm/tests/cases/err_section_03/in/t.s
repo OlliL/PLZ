@@ -13,7 +13,7 @@ GLOBAL
 GLOBAL
 tproc PROCEDURE
 ENTRY
-  $SECTION K
+  $SECTION tproc
   ret
 END tproc
 END t

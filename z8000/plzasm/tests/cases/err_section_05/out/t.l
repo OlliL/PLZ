@@ -18,10 +18,11 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
                      13 GLOBAL
                      14 tproc PROCEDURE
                      15 ENTRY
-0000                 16   $SECTION s1
+0000                 16   $ABS fwdl
 0000 9E08            17   ret
+             **** ERROR    8
 0002                 18 END tproc
                      19 END t
 
-   0 errors
+   1 error 
 Assembly complete

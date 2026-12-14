@@ -1,452 +1,422 @@
-  32   a016 ARRAY [0 / xdat BYTE]
+  29   a013 ARRAY [0 / xdat BYTE]
              **** ERROR      65
-  33   a017 ARRAY [0 / other BYTE]
+  30   a014 ARRAY [0 / other BYTE]
              **** ERROR      65
-  37   a021 ARRAY [0 / dA BYTE]
+  34   a018 ARRAY [0 / dA BYTE]
              **** ERROR      65
-  38   a022 ARRAY [0 / dB BYTE]
+  35   a019 ARRAY [0 / dB BYTE]
              **** ERROR      65
-  39   a023 ARRAY [0 / dZ BYTE]
+  36   a020 ARRAY [0 / dZ BYTE]
              **** ERROR      65
-  57   a041 ARRAY [1 / xdat BYTE]
+  51   a035 ARRAY [1 / xdat BYTE]
              **** ERROR      65
-  58   a042 ARRAY [1 / other BYTE]
+  52   a036 ARRAY [1 / other BYTE]
              **** ERROR      65
-  62   a046 ARRAY [1 / dA BYTE]
+  56   a040 ARRAY [1 / dA BYTE]
              **** ERROR      65
-  63   a047 ARRAY [1 / dB BYTE]
+  57   a041 ARRAY [1 / dB BYTE]
              **** ERROR      65
-  64   a048 ARRAY [1 / dZ BYTE]
+  58   a042 ARRAY [1 / dZ BYTE]
              **** ERROR      65
-  82   a066 ARRAY [5 / xdat BYTE]
+  73   a057 ARRAY [5 / xdat BYTE]
              **** ERROR      65
-  83   a067 ARRAY [5 / other BYTE]
+  74   a058 ARRAY [5 / other BYTE]
              **** ERROR      65
-  87   a071 ARRAY [5 / dA BYTE]
+  78   a062 ARRAY [5 / dA BYTE]
              **** ERROR      65
-  88   a072 ARRAY [5 / dB BYTE]
+  79   a063 ARRAY [5 / dB BYTE]
              **** ERROR      65
-  89   a073 ARRAY [5 / dZ BYTE]
+  80   a064 ARRAY [5 / dZ BYTE]
              **** ERROR      65
- 107   a091 ARRAY [-5 / xdat BYTE]
+  95   a079 ARRAY [-5 / xdat BYTE]
              **** ERROR      65
- 108   a092 ARRAY [-5 / other BYTE]
+  96   a080 ARRAY [-5 / other BYTE]
              **** ERROR      65
- 112   a096 ARRAY [-5 / dA BYTE]
+ 100   a084 ARRAY [-5 / dA BYTE]
              **** ERROR      65
- 113   a097 ARRAY [-5 / dB BYTE]
+ 101   a085 ARRAY [-5 / dB BYTE]
              **** ERROR      65
- 114   a098 ARRAY [-5 / dZ BYTE]
+ 102   a086 ARRAY [-5 / dZ BYTE]
              **** ERROR      65
- 132   a116 ARRAY [%7F / xdat BYTE]
+ 117   a101 ARRAY [%7F / xdat BYTE]
              **** ERROR      65
- 133   a117 ARRAY [%7F / other BYTE]
+ 118   a102 ARRAY [%7F / other BYTE]
              **** ERROR      65
- 137   a121 ARRAY [%7F / dA BYTE]
+ 122   a106 ARRAY [%7F / dA BYTE]
              **** ERROR      65
- 138   a122 ARRAY [%7F / dB BYTE]
+ 123   a107 ARRAY [%7F / dB BYTE]
              **** ERROR      65
- 139   a123 ARRAY [%7F / dZ BYTE]
+ 124   a108 ARRAY [%7F / dZ BYTE]
              **** ERROR      65
- 157   a141 ARRAY [%FF / xdat BYTE]
+ 139   a123 ARRAY [%FF / xdat BYTE]
              **** ERROR      65
- 158   a142 ARRAY [%FF / other BYTE]
+ 140   a124 ARRAY [%FF / other BYTE]
              **** ERROR      65
- 162   a146 ARRAY [%FF / dA BYTE]
+ 144   a128 ARRAY [%FF / dA BYTE]
              **** ERROR      65
- 163   a147 ARRAY [%FF / dB BYTE]
+ 145   a129 ARRAY [%FF / dB BYTE]
              **** ERROR      65
- 164   a148 ARRAY [%FF / dZ BYTE]
+ 146   a130 ARRAY [%FF / dZ BYTE]
              **** ERROR      65
- 182   a166 ARRAY [%7FFF / xdat BYTE]
+ 161   a145 ARRAY [%7FFF / xdat BYTE]
              **** ERROR      65
- 183   a167 ARRAY [%7FFF / other BYTE]
+ 162   a146 ARRAY [%7FFF / other BYTE]
              **** ERROR      65
- 187   a171 ARRAY [%7FFF / dA BYTE]
+ 166   a150 ARRAY [%7FFF / dA BYTE]
              **** ERROR      65
- 188   a172 ARRAY [%7FFF / dB BYTE]
+ 167   a151 ARRAY [%7FFF / dB BYTE]
              **** ERROR      65
- 189   a173 ARRAY [%7FFF / dZ BYTE]
+ 168   a152 ARRAY [%7FFF / dZ BYTE]
              **** ERROR      65
- 207   a191 ARRAY [%FFFF / xdat BYTE]
+ 183   a167 ARRAY [%FFFF / xdat BYTE]
              **** ERROR      65
- 208   a192 ARRAY [%FFFF / other BYTE]
+ 184   a168 ARRAY [%FFFF / other BYTE]
              **** ERROR      65
- 212   a196 ARRAY [%FFFF / dA BYTE]
+ 188   a172 ARRAY [%FFFF / dA BYTE]
              **** ERROR      65
- 213   a197 ARRAY [%FFFF / dB BYTE]
+ 189   a173 ARRAY [%FFFF / dB BYTE]
              **** ERROR      65
- 214   a198 ARRAY [%FFFF / dZ BYTE]
+ 190   a174 ARRAY [%FFFF / dZ BYTE]
              **** ERROR      65
- 232   a216 ARRAY [%8000 / xdat BYTE]
+ 205   a189 ARRAY [%8000 / xdat BYTE]
              **** ERROR      65
- 233   a217 ARRAY [%8000 / other BYTE]
+ 206   a190 ARRAY [%8000 / other BYTE]
              **** ERROR      65
- 237   a221 ARRAY [%8000 / dA BYTE]
+ 210   a194 ARRAY [%8000 / dA BYTE]
              **** ERROR      65
- 238   a222 ARRAY [%8000 / dB BYTE]
+ 211   a195 ARRAY [%8000 / dB BYTE]
              **** ERROR      65
- 239   a223 ARRAY [%8000 / dZ BYTE]
+ 212   a196 ARRAY [%8000 / dZ BYTE]
              **** ERROR      65
- 257   a241 ARRAY [%12345678 / xdat BYTE]
+ 227   a211 ARRAY [%12345678 / xdat BYTE]
              **** ERROR      65
- 258   a242 ARRAY [%12345678 / other BYTE]
+ 228   a212 ARRAY [%12345678 / other BYTE]
              **** ERROR      65
- 262   a246 ARRAY [%12345678 / dA BYTE]
+ 232   a216 ARRAY [%12345678 / dA BYTE]
              **** ERROR      65
- 263   a247 ARRAY [%12345678 / dB BYTE]
+ 233   a217 ARRAY [%12345678 / dB BYTE]
              **** ERROR      65
- 264   a248 ARRAY [%12345678 / dZ BYTE]
+ 234   a218 ARRAY [%12345678 / dZ BYTE]
              **** ERROR      65
- 282   a266 ARRAY [%FFFFFFFF / xdat BYTE]
+ 249   a233 ARRAY [%FFFFFFFF / xdat BYTE]
              **** ERROR      65
- 283   a267 ARRAY [%FFFFFFFF / other BYTE]
+ 250   a234 ARRAY [%FFFFFFFF / other BYTE]
              **** ERROR      65
- 287   a271 ARRAY [%FFFFFFFF / dA BYTE]
+ 254   a238 ARRAY [%FFFFFFFF / dA BYTE]
              **** ERROR      65
- 288   a272 ARRAY [%FFFFFFFF / dB BYTE]
+ 255   a239 ARRAY [%FFFFFFFF / dB BYTE]
              **** ERROR      65
- 289   a273 ARRAY [%FFFFFFFF / dZ BYTE]
+ 256   a240 ARRAY [%FFFFFFFF / dZ BYTE]
              **** ERROR      65
- 307   a291 ARRAY ['A' / xdat BYTE]
+ 271   a255 ARRAY ['A' / xdat BYTE]
              **** ERROR      65
- 308   a292 ARRAY ['A' / other BYTE]
+ 272   a256 ARRAY ['A' / other BYTE]
              **** ERROR      65
- 312   a296 ARRAY ['A' / dA BYTE]
+ 276   a260 ARRAY ['A' / dA BYTE]
              **** ERROR      65
- 313   a297 ARRAY ['A' / dB BYTE]
+ 277   a261 ARRAY ['A' / dB BYTE]
              **** ERROR      65
- 314   a298 ARRAY ['A' / dZ BYTE]
+ 278   a262 ARRAY ['A' / dZ BYTE]
              **** ERROR      65
- 332   a316 ARRAY ['AB' / xdat BYTE]
+ 293   a277 ARRAY ['AB' / xdat BYTE]
              **** ERROR      65
- 333   a317 ARRAY ['AB' / other BYTE]
+ 294   a278 ARRAY ['AB' / other BYTE]
              **** ERROR      65
- 337   a321 ARRAY ['AB' / dA BYTE]
+ 298   a282 ARRAY ['AB' / dA BYTE]
              **** ERROR      65
- 338   a322 ARRAY ['AB' / dB BYTE]
+ 299   a283 ARRAY ['AB' / dB BYTE]
              **** ERROR      65
- 339   a323 ARRAY ['AB' / dZ BYTE]
+ 300   a284 ARRAY ['AB' / dZ BYTE]
              **** ERROR      65
- 357   a341 ARRAY [K / xdat BYTE]
+ 315   a299 ARRAY [K / xdat BYTE]
              **** ERROR      65
- 358   a342 ARRAY [K / other BYTE]
+ 316   a300 ARRAY [K / other BYTE]
              **** ERROR      65
- 362   a346 ARRAY [K / dA BYTE]
+ 320   a304 ARRAY [K / dA BYTE]
              **** ERROR      65
- 363   a347 ARRAY [K / dB BYTE]
+ 321   a305 ARRAY [K / dB BYTE]
              **** ERROR      65
- 364   a348 ARRAY [K / dZ BYTE]
+ 322   a306 ARRAY [K / dZ BYTE]
              **** ERROR      65
- 382   a366 ARRAY [KN / xdat BYTE]
+ 337   a321 ARRAY [KN / xdat BYTE]
              **** ERROR      65
- 383   a367 ARRAY [KN / other BYTE]
+ 338   a322 ARRAY [KN / other BYTE]
              **** ERROR      65
- 387   a371 ARRAY [KN / dA BYTE]
+ 342   a326 ARRAY [KN / dA BYTE]
              **** ERROR      65
- 388   a372 ARRAY [KN / dB BYTE]
+ 343   a327 ARRAY [KN / dB BYTE]
              **** ERROR      65
- 389   a373 ARRAY [KN / dZ BYTE]
+ 344   a328 ARRAY [KN / dZ BYTE]
              **** ERROR      65
- 407   a391 ARRAY [SIZEOF REC / xdat BYTE]
+ 359   a343 ARRAY [SIZEOF REC / xdat BYTE]
              **** ERROR      65
- 408   a392 ARRAY [SIZEOF REC / other BYTE]
+ 360   a344 ARRAY [SIZEOF REC / other BYTE]
              **** ERROR      65
- 412   a396 ARRAY [SIZEOF REC / dA BYTE]
+ 364   a348 ARRAY [SIZEOF REC / dA BYTE]
              **** ERROR      65
- 413   a397 ARRAY [SIZEOF REC / dB BYTE]
+ 365   a349 ARRAY [SIZEOF REC / dB BYTE]
              **** ERROR      65
- 414   a398 ARRAY [SIZEOF REC / dZ BYTE]
+ 366   a350 ARRAY [SIZEOF REC / dZ BYTE]
              **** ERROR      65
- 416   a400 ARRAY [xdat / 0 BYTE]
+ 368   a352 ARRAY [xdat / 0 BYTE]
              **** ERROR      65
- 417   a401 ARRAY [xdat / 1 BYTE]
+ 369   a353 ARRAY [xdat / 1 BYTE]
              **** ERROR      65
- 418   a402 ARRAY [xdat / 5 BYTE]
+ 370   a354 ARRAY [xdat / 5 BYTE]
              **** ERROR      65
- 419   a403 ARRAY [xdat / -5 BYTE]
+ 371   a355 ARRAY [xdat / %7F BYTE]
              **** ERROR      65
- 420   a404 ARRAY [xdat / %7F BYTE]
+ 372   a356 ARRAY [xdat / %FF BYTE]
              **** ERROR      65
- 421   a405 ARRAY [xdat / %FF BYTE]
+ 373   a357 ARRAY [xdat / %7FFF BYTE]
              **** ERROR      65
- 422   a406 ARRAY [xdat / %7FFF BYTE]
+ 374   a358 ARRAY [xdat / %FFFF BYTE]
              **** ERROR      65
- 423   a407 ARRAY [xdat / %FFFF BYTE]
+ 375   a359 ARRAY [xdat / %8000 BYTE]
              **** ERROR      65
- 424   a408 ARRAY [xdat / %8000 BYTE]
+ 376   a360 ARRAY [xdat / %12345678 BYTE]
              **** ERROR      65
- 425   a409 ARRAY [xdat / %12345678 BYTE]
+ 377   a361 ARRAY [xdat / 'A' BYTE]
              **** ERROR      65
- 426   a410 ARRAY [xdat / %FFFFFFFF BYTE]
+ 378   a362 ARRAY [xdat / 'AB' BYTE]
              **** ERROR      65
- 427   a411 ARRAY [xdat / 'A' BYTE]
+ 379   a363 ARRAY [xdat / K BYTE]
              **** ERROR      65
- 428   a412 ARRAY [xdat / 'AB' BYTE]
+ 380   a364 ARRAY [xdat / SIZEOF REC BYTE]
              **** ERROR      65
- 429   a413 ARRAY [xdat / K BYTE]
+ 381   a365 ARRAY [xdat / xdat BYTE]
              **** ERROR      65
- 430   a414 ARRAY [xdat / KN BYTE]
+ 382   a366 ARRAY [xdat / other BYTE]
              **** ERROR      65
- 431   a415 ARRAY [xdat / SIZEOF REC BYTE]
+ 383   a367 ARRAY [xdat / 33 BYTE]
              **** ERROR      65
- 432   a416 ARRAY [xdat / xdat BYTE]
+ 384   a368 ARRAY [xdat / 16 BYTE]
              **** ERROR      65
- 433   a417 ARRAY [xdat / other BYTE]
+ 385   a369 ARRAY [xdat / 32 BYTE]
              **** ERROR      65
- 434   a418 ARRAY [xdat / 33 BYTE]
+ 386   a370 ARRAY [xdat / dA BYTE]
              **** ERROR      65
- 435   a419 ARRAY [xdat / 16 BYTE]
+ 387   a371 ARRAY [xdat / dB BYTE]
              **** ERROR      65
- 436   a420 ARRAY [xdat / 32 BYTE]
+ 388   a372 ARRAY [xdat / dZ BYTE]
              **** ERROR      65
- 437   a421 ARRAY [xdat / dA BYTE]
+ 389   a373 ARRAY [xdat / SIZEOF dB BYTE]
              **** ERROR      65
- 438   a422 ARRAY [xdat / dB BYTE]
+ 390   a374 ARRAY [other / 0 BYTE]
              **** ERROR      65
- 439   a423 ARRAY [xdat / dZ BYTE]
+ 391   a375 ARRAY [other / 1 BYTE]
              **** ERROR      65
- 440   a424 ARRAY [xdat / SIZEOF dB BYTE]
+ 392   a376 ARRAY [other / 5 BYTE]
              **** ERROR      65
- 441   a425 ARRAY [other / 0 BYTE]
+ 393   a377 ARRAY [other / %7F BYTE]
              **** ERROR      65
- 442   a426 ARRAY [other / 1 BYTE]
+ 394   a378 ARRAY [other / %FF BYTE]
              **** ERROR      65
- 443   a427 ARRAY [other / 5 BYTE]
+ 395   a379 ARRAY [other / %7FFF BYTE]
              **** ERROR      65
- 444   a428 ARRAY [other / -5 BYTE]
+ 396   a380 ARRAY [other / %FFFF BYTE]
              **** ERROR      65
- 445   a429 ARRAY [other / %7F BYTE]
+ 397   a381 ARRAY [other / %8000 BYTE]
              **** ERROR      65
- 446   a430 ARRAY [other / %FF BYTE]
+ 398   a382 ARRAY [other / %12345678 BYTE]
              **** ERROR      65
- 447   a431 ARRAY [other / %7FFF BYTE]
+ 399   a383 ARRAY [other / 'A' BYTE]
              **** ERROR      65
- 448   a432 ARRAY [other / %FFFF BYTE]
+ 400   a384 ARRAY [other / 'AB' BYTE]
              **** ERROR      65
- 449   a433 ARRAY [other / %8000 BYTE]
+ 401   a385 ARRAY [other / K BYTE]
              **** ERROR      65
- 450   a434 ARRAY [other / %12345678 BYTE]
+ 402   a386 ARRAY [other / SIZEOF REC BYTE]
              **** ERROR      65
- 451   a435 ARRAY [other / %FFFFFFFF BYTE]
+ 403   a387 ARRAY [other / xdat BYTE]
              **** ERROR      65
- 452   a436 ARRAY [other / 'A' BYTE]
+ 404   a388 ARRAY [other / other BYTE]
              **** ERROR      65
- 453   a437 ARRAY [other / 'AB' BYTE]
+ 405   a389 ARRAY [other / 33 BYTE]
              **** ERROR      65
- 454   a438 ARRAY [other / K BYTE]
+ 406   a390 ARRAY [other / 16 BYTE]
              **** ERROR      65
- 455   a439 ARRAY [other / KN BYTE]
+ 407   a391 ARRAY [other / 32 BYTE]
              **** ERROR      65
- 456   a440 ARRAY [other / SIZEOF REC BYTE]
+ 408   a392 ARRAY [other / dA BYTE]
              **** ERROR      65
- 457   a441 ARRAY [other / xdat BYTE]
+ 409   a393 ARRAY [other / dB BYTE]
              **** ERROR      65
- 458   a442 ARRAY [other / other BYTE]
+ 410   a394 ARRAY [other / dZ BYTE]
              **** ERROR      65
- 459   a443 ARRAY [other / 33 BYTE]
+ 411   a395 ARRAY [other / SIZEOF dB BYTE]
              **** ERROR      65
- 460   a444 ARRAY [other / 16 BYTE]
+ 425   a409 ARRAY [33 / xdat BYTE]
              **** ERROR      65
- 461   a445 ARRAY [other / 32 BYTE]
+ 426   a410 ARRAY [33 / other BYTE]
              **** ERROR      65
- 462   a446 ARRAY [other / dA BYTE]
+ 430   a414 ARRAY [33 / dA BYTE]
              **** ERROR      65
- 463   a447 ARRAY [other / dB BYTE]
+ 431   a415 ARRAY [33 / dB BYTE]
              **** ERROR      65
- 464   a448 ARRAY [other / dZ BYTE]
+ 432   a416 ARRAY [33 / dZ BYTE]
              **** ERROR      65
- 465   a449 ARRAY [other / SIZEOF dB BYTE]
+ 447   a431 ARRAY [16 / xdat BYTE]
              **** ERROR      65
- 482   a466 ARRAY [33 / xdat BYTE]
+ 448   a432 ARRAY [16 / other BYTE]
              **** ERROR      65
- 483   a467 ARRAY [33 / other BYTE]
+ 452   a436 ARRAY [16 / dA BYTE]
              **** ERROR      65
- 487   a471 ARRAY [33 / dA BYTE]
+ 453   a437 ARRAY [16 / dB BYTE]
              **** ERROR      65
- 488   a472 ARRAY [33 / dB BYTE]
+ 454   a438 ARRAY [16 / dZ BYTE]
              **** ERROR      65
- 489   a473 ARRAY [33 / dZ BYTE]
+ 469   a453 ARRAY [32 / xdat BYTE]
              **** ERROR      65
- 507   a491 ARRAY [16 / xdat BYTE]
+ 470   a454 ARRAY [32 / other BYTE]
              **** ERROR      65
- 508   a492 ARRAY [16 / other BYTE]
+ 474   a458 ARRAY [32 / dA BYTE]
              **** ERROR      65
- 512   a496 ARRAY [16 / dA BYTE]
+ 475   a459 ARRAY [32 / dB BYTE]
              **** ERROR      65
- 513   a497 ARRAY [16 / dB BYTE]
+ 476   a460 ARRAY [32 / dZ BYTE]
              **** ERROR      65
- 514   a498 ARRAY [16 / dZ BYTE]
+ 478   a462 ARRAY [dA / 0 BYTE]
              **** ERROR      65
- 532   a516 ARRAY [32 / xdat BYTE]
+ 479   a463 ARRAY [dA / 1 BYTE]
              **** ERROR      65
- 533   a517 ARRAY [32 / other BYTE]
+ 480   a464 ARRAY [dA / 5 BYTE]
              **** ERROR      65
- 537   a521 ARRAY [32 / dA BYTE]
+ 481   a465 ARRAY [dA / %7F BYTE]
              **** ERROR      65
- 538   a522 ARRAY [32 / dB BYTE]
+ 482   a466 ARRAY [dA / %FF BYTE]
              **** ERROR      65
- 539   a523 ARRAY [32 / dZ BYTE]
+ 483   a467 ARRAY [dA / %7FFF BYTE]
              **** ERROR      65
- 541   a525 ARRAY [dA / 0 BYTE]
+ 484   a468 ARRAY [dA / %FFFF BYTE]
              **** ERROR      65
- 542   a526 ARRAY [dA / 1 BYTE]
+ 485   a469 ARRAY [dA / %8000 BYTE]
              **** ERROR      65
- 543   a527 ARRAY [dA / 5 BYTE]
+ 486   a470 ARRAY [dA / %12345678 BYTE]
              **** ERROR      65
- 544   a528 ARRAY [dA / -5 BYTE]
+ 487   a471 ARRAY [dA / 'A' BYTE]
              **** ERROR      65
- 545   a529 ARRAY [dA / %7F BYTE]
+ 488   a472 ARRAY [dA / 'AB' BYTE]
              **** ERROR      65
- 546   a530 ARRAY [dA / %FF BYTE]
+ 489   a473 ARRAY [dA / K BYTE]
              **** ERROR      65
- 547   a531 ARRAY [dA / %7FFF BYTE]
+ 490   a474 ARRAY [dA / SIZEOF REC BYTE]
              **** ERROR      65
- 548   a532 ARRAY [dA / %FFFF BYTE]
+ 491   a475 ARRAY [dA / xdat BYTE]
              **** ERROR      65
- 549   a533 ARRAY [dA / %8000 BYTE]
+ 492   a476 ARRAY [dA / other BYTE]
              **** ERROR      65
- 550   a534 ARRAY [dA / %12345678 BYTE]
+ 493   a477 ARRAY [dA / 33 BYTE]
              **** ERROR      65
- 551   a535 ARRAY [dA / %FFFFFFFF BYTE]
+ 494   a478 ARRAY [dA / 16 BYTE]
              **** ERROR      65
- 552   a536 ARRAY [dA / 'A' BYTE]
+ 495   a479 ARRAY [dA / 32 BYTE]
              **** ERROR      65
- 553   a537 ARRAY [dA / 'AB' BYTE]
+ 496   a480 ARRAY [dA / dA BYTE]
              **** ERROR      65
- 554   a538 ARRAY [dA / K BYTE]
+ 497   a481 ARRAY [dA / dB BYTE]
              **** ERROR      65
- 555   a539 ARRAY [dA / KN BYTE]
+ 498   a482 ARRAY [dA / dZ BYTE]
              **** ERROR      65
- 556   a540 ARRAY [dA / SIZEOF REC BYTE]
+ 499   a483 ARRAY [dA / SIZEOF dB BYTE]
              **** ERROR      65
- 557   a541 ARRAY [dA / xdat BYTE]
+ 500   a484 ARRAY [dB / 0 BYTE]
              **** ERROR      65
- 558   a542 ARRAY [dA / other BYTE]
+ 501   a485 ARRAY [dB / 1 BYTE]
              **** ERROR      65
- 559   a543 ARRAY [dA / 33 BYTE]
+ 502   a486 ARRAY [dB / 5 BYTE]
              **** ERROR      65
- 560   a544 ARRAY [dA / 16 BYTE]
+ 503   a487 ARRAY [dB / %7F BYTE]
              **** ERROR      65
- 561   a545 ARRAY [dA / 32 BYTE]
+ 504   a488 ARRAY [dB / %FF BYTE]
              **** ERROR      65
- 562   a546 ARRAY [dA / dA BYTE]
+ 505   a489 ARRAY [dB / %7FFF BYTE]
              **** ERROR      65
- 563   a547 ARRAY [dA / dB BYTE]
+ 506   a490 ARRAY [dB / %FFFF BYTE]
              **** ERROR      65
- 564   a548 ARRAY [dA / dZ BYTE]
+ 507   a491 ARRAY [dB / %8000 BYTE]
              **** ERROR      65
- 565   a549 ARRAY [dA / SIZEOF dB BYTE]
+ 508   a492 ARRAY [dB / %12345678 BYTE]
              **** ERROR      65
- 566   a550 ARRAY [dB / 0 BYTE]
+ 509   a493 ARRAY [dB / 'A' BYTE]
              **** ERROR      65
- 567   a551 ARRAY [dB / 1 BYTE]
+ 510   a494 ARRAY [dB / 'AB' BYTE]
              **** ERROR      65
- 568   a552 ARRAY [dB / 5 BYTE]
+ 511   a495 ARRAY [dB / K BYTE]
              **** ERROR      65
- 569   a553 ARRAY [dB / -5 BYTE]
+ 512   a496 ARRAY [dB / SIZEOF REC BYTE]
              **** ERROR      65
- 570   a554 ARRAY [dB / %7F BYTE]
+ 513   a497 ARRAY [dB / xdat BYTE]
              **** ERROR      65
- 571   a555 ARRAY [dB / %FF BYTE]
+ 514   a498 ARRAY [dB / other BYTE]
              **** ERROR      65
- 572   a556 ARRAY [dB / %7FFF BYTE]
+ 515   a499 ARRAY [dB / 33 BYTE]
              **** ERROR      65
- 573   a557 ARRAY [dB / %FFFF BYTE]
+ 516   a500 ARRAY [dB / 16 BYTE]
              **** ERROR      65
- 574   a558 ARRAY [dB / %8000 BYTE]
+ 517   a501 ARRAY [dB / 32 BYTE]
              **** ERROR      65
- 575   a559 ARRAY [dB / %12345678 BYTE]
+ 518   a502 ARRAY [dB / dA BYTE]
              **** ERROR      65
- 576   a560 ARRAY [dB / %FFFFFFFF BYTE]
+ 519   a503 ARRAY [dB / dB BYTE]
              **** ERROR      65
- 577   a561 ARRAY [dB / 'A' BYTE]
+ 520   a504 ARRAY [dB / dZ BYTE]
              **** ERROR      65
- 578   a562 ARRAY [dB / 'AB' BYTE]
+ 521   a505 ARRAY [dB / SIZEOF dB BYTE]
              **** ERROR      65
- 579   a563 ARRAY [dB / K BYTE]
+ 522   a506 ARRAY [dZ / 0 BYTE]
              **** ERROR      65
- 580   a564 ARRAY [dB / KN BYTE]
+ 523   a507 ARRAY [dZ / 1 BYTE]
              **** ERROR      65
- 581   a565 ARRAY [dB / SIZEOF REC BYTE]
+ 524   a508 ARRAY [dZ / 5 BYTE]
              **** ERROR      65
- 582   a566 ARRAY [dB / xdat BYTE]
+ 525   a509 ARRAY [dZ / %7F BYTE]
              **** ERROR      65
- 583   a567 ARRAY [dB / other BYTE]
+ 526   a510 ARRAY [dZ / %FF BYTE]
              **** ERROR      65
- 584   a568 ARRAY [dB / 33 BYTE]
+ 527   a511 ARRAY [dZ / %7FFF BYTE]
              **** ERROR      65
- 585   a569 ARRAY [dB / 16 BYTE]
+ 528   a512 ARRAY [dZ / %FFFF BYTE]
              **** ERROR      65
- 586   a570 ARRAY [dB / 32 BYTE]
+ 529   a513 ARRAY [dZ / %8000 BYTE]
              **** ERROR      65
- 587   a571 ARRAY [dB / dA BYTE]
+ 530   a514 ARRAY [dZ / %12345678 BYTE]
              **** ERROR      65
- 588   a572 ARRAY [dB / dB BYTE]
+ 531   a515 ARRAY [dZ / 'A' BYTE]
              **** ERROR      65
- 589   a573 ARRAY [dB / dZ BYTE]
+ 532   a516 ARRAY [dZ / 'AB' BYTE]
              **** ERROR      65
- 590   a574 ARRAY [dB / SIZEOF dB BYTE]
+ 533   a517 ARRAY [dZ / K BYTE]
              **** ERROR      65
- 591   a575 ARRAY [dZ / 0 BYTE]
+ 534   a518 ARRAY [dZ / SIZEOF REC BYTE]
              **** ERROR      65
- 592   a576 ARRAY [dZ / 1 BYTE]
+ 535   a519 ARRAY [dZ / xdat BYTE]
              **** ERROR      65
- 593   a577 ARRAY [dZ / 5 BYTE]
+ 536   a520 ARRAY [dZ / other BYTE]
              **** ERROR      65
- 594   a578 ARRAY [dZ / -5 BYTE]
+ 537   a521 ARRAY [dZ / 33 BYTE]
              **** ERROR      65
- 595   a579 ARRAY [dZ / %7F BYTE]
+ 538   a522 ARRAY [dZ / 16 BYTE]
              **** ERROR      65
- 596   a580 ARRAY [dZ / %FF BYTE]
+ 539   a523 ARRAY [dZ / 32 BYTE]
              **** ERROR      65
- 597   a581 ARRAY [dZ / %7FFF BYTE]
+ 540   a524 ARRAY [dZ / dA BYTE]
              **** ERROR      65
- 598   a582 ARRAY [dZ / %FFFF BYTE]
+ 541   a525 ARRAY [dZ / dB BYTE]
              **** ERROR      65
- 599   a583 ARRAY [dZ / %8000 BYTE]
+ 542   a526 ARRAY [dZ / dZ BYTE]
              **** ERROR      65
- 600   a584 ARRAY [dZ / %12345678 BYTE]
+ 543   a527 ARRAY [dZ / SIZEOF dB BYTE]
              **** ERROR      65
- 601   a585 ARRAY [dZ / %FFFFFFFF BYTE]
+ 557   a541 ARRAY [SIZEOF dB / xdat BYTE]
              **** ERROR      65
- 602   a586 ARRAY [dZ / 'A' BYTE]
+ 558   a542 ARRAY [SIZEOF dB / other BYTE]
              **** ERROR      65
- 603   a587 ARRAY [dZ / 'AB' BYTE]
+ 562   a546 ARRAY [SIZEOF dB / dA BYTE]
              **** ERROR      65
- 604   a588 ARRAY [dZ / K BYTE]
+ 563   a547 ARRAY [SIZEOF dB / dB BYTE]
              **** ERROR      65
- 605   a589 ARRAY [dZ / KN BYTE]
-             **** ERROR      65
- 606   a590 ARRAY [dZ / SIZEOF REC BYTE]
-             **** ERROR      65
- 607   a591 ARRAY [dZ / xdat BYTE]
-             **** ERROR      65
- 608   a592 ARRAY [dZ / other BYTE]
-             **** ERROR      65
- 609   a593 ARRAY [dZ / 33 BYTE]
-             **** ERROR      65
- 610   a594 ARRAY [dZ / 16 BYTE]
-             **** ERROR      65
- 611   a595 ARRAY [dZ / 32 BYTE]
-             **** ERROR      65
- 612   a596 ARRAY [dZ / dA BYTE]
-             **** ERROR      65
- 613   a597 ARRAY [dZ / dB BYTE]
-             **** ERROR      65
- 614   a598 ARRAY [dZ / dZ BYTE]
-             **** ERROR      65
- 615   a599 ARRAY [dZ / SIZEOF dB BYTE]
-             **** ERROR      65
- 632   a616 ARRAY [SIZEOF dB / xdat BYTE]
-             **** ERROR      65
- 633   a617 ARRAY [SIZEOF dB / other BYTE]
-             **** ERROR      65
- 637   a621 ARRAY [SIZEOF dB / dA BYTE]
-             **** ERROR      65
- 638   a622 ARRAY [SIZEOF dB / dB BYTE]
-             **** ERROR      65
- 639   a623 ARRAY [SIZEOF dB / dZ BYTE]
+ 564   a548 ARRAY [SIZEOF dB / dZ BYTE]
              **** ERROR      65
 
- 225 errors
+ 210 errors

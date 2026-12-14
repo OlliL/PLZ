@@ -1,0 +1,14 @@
+   5   ld r5,dv
+             **** ERROR      50
+   7   dv WORD := 1
+             **** ERROR      62
+  10   ld r5,da[1]
+             **** ERROR     103
+  10   ld r5,da[1]
+             **** ERROR      50
+  10   ld r5,da[1]
+             **** ERROR      91
+  13   dw WORD
+             **** ERROR      62
+
+   6 errors

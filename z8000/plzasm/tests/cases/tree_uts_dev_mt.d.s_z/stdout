@@ -1,0 +1,8 @@
+  39 	jp	_unexint
+             **** ERROR      50
+  39 	jp	_unexint
+             **** ERROR      92
+  64 	ldb	_u+%15, #19	!u.u_error = ENODEV!
+             **** ERROR      50
+
+   3 errors

@@ -1,110 +1,62 @@
- 156   c144 := xdat SHL 0
+  92   c080 := xdat SHL 1
              **** ERROR     112
- 157   c145 := xdat SHL 1
+  93   c081 := xdat SHL 5
              **** ERROR     112
- 158   c146 := xdat SHL 5
+  94   c082 := xdat SHL K
              **** ERROR     112
- 159   c147 := xdat SHL 'A'
+  95   c083 := xdat SHL SIZEOF REC
              **** ERROR     112
- 160   c148 := xdat SHL K
+  96   c084 := xdat SHL 16
              **** ERROR     112
- 161   c149 := xdat SHL SIZEOF REC
+  97   c085 := other SHL 1
              **** ERROR     112
- 162   c150 := xdat SHL 33
+  98   c086 := other SHL 5
              **** ERROR     112
- 163   c151 := xdat SHL 16
+  99   c087 := other SHL K
              **** ERROR     112
- 164   c152 := xdat SHL 32
+ 100   c088 := other SHL SIZEOF REC
              **** ERROR     112
- 165   c153 := other SHL 0
+ 101   c089 := other SHL 16
              **** ERROR     112
- 166   c154 := other SHL 1
+ 117   c105 := dA SHL 1
              **** ERROR     112
- 167   c155 := other SHL 5
+ 118   c106 := dA SHL 5
              **** ERROR     112
- 168   c156 := other SHL 'A'
+ 119   c107 := dA SHL K
              **** ERROR     112
- 169   c157 := other SHL K
+ 120   c108 := dA SHL SIZEOF REC
              **** ERROR     112
- 170   c158 := other SHL SIZEOF REC
+ 121   c109 := dA SHL 16
              **** ERROR     112
- 171   c159 := other SHL 33
+ 122   c110 := dB SHL 1
              **** ERROR     112
- 172   c160 := other SHL 16
+ 123   c111 := dB SHL 5
              **** ERROR     112
- 173   c161 := other SHL 32
+ 124   c112 := dB SHL K
              **** ERROR     112
- 201   c189 := dA SHL 0
+ 125   c113 := dB SHL SIZEOF REC
              **** ERROR     112
- 202   c190 := dA SHL 1
+ 126   c114 := dB SHL 16
              **** ERROR     112
- 203   c191 := dA SHL 5
+ 127   c115 := dZ SHL 1
              **** ERROR     112
- 204   c192 := dA SHL 'A'
+ 128   c116 := dZ SHL 5
              **** ERROR     112
- 205   c193 := dA SHL K
+ 129   c117 := dZ SHL K
              **** ERROR     112
- 206   c194 := dA SHL SIZEOF REC
+ 130   c118 := dZ SHL SIZEOF REC
              **** ERROR     112
- 207   c195 := dA SHL 33
+ 131   c119 := dZ SHL 16
              **** ERROR     112
- 208   c196 := dA SHL 16
-             **** ERROR     112
- 209   c197 := dA SHL 32
-             **** ERROR     112
- 210   c198 := dB SHL 0
-             **** ERROR     112
- 211   c199 := dB SHL 1
-             **** ERROR     112
- 212   c200 := dB SHL 5
-             **** ERROR     112
- 213   c201 := dB SHL 'A'
-             **** ERROR     112
- 214   c202 := dB SHL K
-             **** ERROR     112
- 215   c203 := dB SHL SIZEOF REC
-             **** ERROR     112
- 216   c204 := dB SHL 33
-             **** ERROR     112
- 217   c205 := dB SHL 16
-             **** ERROR     112
- 218   c206 := dB SHL 32
-             **** ERROR     112
- 219   c207 := dZ SHL 0
-             **** ERROR     112
- 220   c208 := dZ SHL 1
-             **** ERROR     112
- 221   c209 := dZ SHL 5
-             **** ERROR     112
- 222   c210 := dZ SHL 'A'
-             **** ERROR     112
- 223   c211 := dZ SHL K
-             **** ERROR     112
- 224   c212 := dZ SHL SIZEOF REC
-             **** ERROR     112
- 225   c213 := dZ SHL 33
-             **** ERROR     112
- 226   c214 := dZ SHL 16
-             **** ERROR     112
- 227   c215 := dZ SHL 32
-             **** ERROR     112
- 228   c216 := SIZEOF dB SHL 0
+ 132   c120 := SIZEOF dB SHL 1
              **** ERROR     101
- 229   c217 := SIZEOF dB SHL 1
+ 133   c121 := SIZEOF dB SHL 5
              **** ERROR     101
- 230   c218 := SIZEOF dB SHL 5
+ 134   c122 := SIZEOF dB SHL K
              **** ERROR     101
- 231   c219 := SIZEOF dB SHL 'A'
+ 135   c123 := SIZEOF dB SHL SIZEOF REC
              **** ERROR     101
- 232   c220 := SIZEOF dB SHL K
-             **** ERROR     101
- 233   c221 := SIZEOF dB SHL SIZEOF REC
-             **** ERROR     101
- 234   c222 := SIZEOF dB SHL 33
-             **** ERROR     101
- 235   c223 := SIZEOF dB SHL 16
-             **** ERROR     101
- 236   c224 := SIZEOF dB SHL 32
+ 136   c124 := SIZEOF dB SHL 16
              **** ERROR     101
 
-  54 errors
+  30 errors

@@ -19,13 +19,12 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0000                 14 tproc PROCEDURE
                      15 ENTRY
                      16   IF rr4
-0000 5E0E  001F      17   ret
+0000 EE01            17   ret
              **** ERROR   32
-             **** ERROR   50
-0004 9E08  
+0002 9E08  
              **** ERROR   31
-0006                 18 END tproc
+0004                 18 END tproc
                      19 END t
 
-   3 errors
+   2 errors
 Assembly complete

@@ -1,0 +1,40 @@
+t MODULE
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	fadd f0,ERROR      91/      0
+f1
+ERROR      91/      0
+	fld ERROR      91/      0
+f2,ERROR      91/      0
+@rERROR      91/      0
+3
+ERROR      91/      0
+	fldctl ERROR      91/      0
+fflags,ERROR      91/      0
+r4
+ERROR      91/      0
+	fcp ERROR      91/      0
+f0,ERROR      91/      0
+f1
+ERROR      91/      0
+	fsqr ERROR      91/      0
+f1,ERROR      91/      0
+f2
+ERROR      91/      0
+	ret
+ERROR      91/      0
+END tproc
+END t
+   5 	fadd f0,f1
+             **** ERROR      91
+   6 	fld f2,@r3
+             **** ERROR      91
+   7 	fldctl fflags,r4
+             **** ERROR      91
+   8 	fcp f0,f1
+             **** ERROR      91
+   9 	fsqr f1,f2
+             **** ERROR      91
+
+   5 errors

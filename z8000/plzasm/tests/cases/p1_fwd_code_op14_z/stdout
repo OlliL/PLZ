@@ -1,0 +1,272 @@
+  15   ld r5,#(fwd <= fwd)
+             **** ERROR     110
+  16   ld r5,#(fwd <= fwd2)
+             **** ERROR     110
+  17   ld r5,#(fwd <= (fwd + 2))
+             **** ERROR     110
+  18   ld r5,#(fwd <= (2 + fwd2))
+             **** ERROR     110
+  19   ld r5,#(fwd <= (fwd - 2))
+             **** ERROR     110
+  20   ld r5,#(fwd <= (fwd - fwd2))
+             **** ERROR     110
+  21   ld r5,#(fwd <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+  22   ld r5,#(fwd <= 3)
+             **** ERROR     110
+  23   ld r5,#(fwd <= xdat)
+             **** ERROR     110
+  24   ld r5,#(fwd <= (xdat + 1))
+             **** ERROR     110
+  25   ld r5,#(fwd <= back)
+             **** ERROR     110
+  26   ld r5,#(fwd <= (back + 2))
+             **** ERROR     110
+  27   ld r5,#(fwd2 <= fwd)
+             **** ERROR     110
+  28   ld r5,#(fwd2 <= fwd2)
+             **** ERROR     110
+  29   ld r5,#(fwd2 <= (fwd + 2))
+             **** ERROR     110
+  30   ld r5,#(fwd2 <= (2 + fwd2))
+             **** ERROR     110
+  31   ld r5,#(fwd2 <= (fwd - 2))
+             **** ERROR     110
+  32   ld r5,#(fwd2 <= (fwd - fwd2))
+             **** ERROR     110
+  33   ld r5,#(fwd2 <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+  34   ld r5,#(fwd2 <= 3)
+             **** ERROR     110
+  35   ld r5,#(fwd2 <= xdat)
+             **** ERROR     110
+  36   ld r5,#(fwd2 <= (xdat + 1))
+             **** ERROR     110
+  37   ld r5,#(fwd2 <= back)
+             **** ERROR     110
+  38   ld r5,#(fwd2 <= (back + 2))
+             **** ERROR     110
+  39   ld r5,#((fwd + 2) <= fwd)
+             **** ERROR     110
+  40   ld r5,#((fwd + 2) <= fwd2)
+             **** ERROR     110
+  41   ld r5,#((fwd + 2) <= (fwd + 2))
+             **** ERROR     110
+  42   ld r5,#((fwd + 2) <= (2 + fwd2))
+             **** ERROR     110
+  43   ld r5,#((fwd + 2) <= (fwd - 2))
+             **** ERROR     110
+  44   ld r5,#((fwd + 2) <= (fwd - fwd2))
+             **** ERROR     110
+  45   ld r5,#((fwd + 2) <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+  46   ld r5,#((fwd + 2) <= 3)
+             **** ERROR     110
+  47   ld r5,#((fwd + 2) <= xdat)
+             **** ERROR     110
+  48   ld r5,#((fwd + 2) <= (xdat + 1))
+             **** ERROR     110
+  49   ld r5,#((fwd + 2) <= back)
+             **** ERROR     110
+  50   ld r5,#((fwd + 2) <= (back + 2))
+             **** ERROR     110
+  51   ld r5,#((2 + fwd2) <= fwd)
+             **** ERROR     110
+  52   ld r5,#((2 + fwd2) <= fwd2)
+             **** ERROR     110
+  53   ld r5,#((2 + fwd2) <= (fwd + 2))
+             **** ERROR     110
+  54   ld r5,#((2 + fwd2) <= (2 + fwd2))
+             **** ERROR     110
+  55   ld r5,#((2 + fwd2) <= (fwd - 2))
+             **** ERROR     110
+  56   ld r5,#((2 + fwd2) <= (fwd - fwd2))
+             **** ERROR     110
+  57   ld r5,#((2 + fwd2) <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+  58   ld r5,#((2 + fwd2) <= 3)
+             **** ERROR     110
+  59   ld r5,#((2 + fwd2) <= xdat)
+             **** ERROR     110
+  60   ld r5,#((2 + fwd2) <= (xdat + 1))
+             **** ERROR     110
+  61   ld r5,#((2 + fwd2) <= back)
+             **** ERROR     110
+  62   ld r5,#((2 + fwd2) <= (back + 2))
+             **** ERROR     110
+  63   ld r5,#((fwd - 2) <= fwd)
+             **** ERROR     110
+  64   ld r5,#((fwd - 2) <= fwd2)
+             **** ERROR     110
+  65   ld r5,#((fwd - 2) <= (fwd + 2))
+             **** ERROR     110
+  66   ld r5,#((fwd - 2) <= (2 + fwd2))
+             **** ERROR     110
+  67   ld r5,#((fwd - 2) <= (fwd - 2))
+             **** ERROR     110
+  68   ld r5,#((fwd - 2) <= (fwd - fwd2))
+             **** ERROR     110
+  69   ld r5,#((fwd - 2) <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+  70   ld r5,#((fwd - 2) <= 3)
+             **** ERROR     110
+  71   ld r5,#((fwd - 2) <= xdat)
+             **** ERROR     110
+  72   ld r5,#((fwd - 2) <= (xdat + 1))
+             **** ERROR     110
+  73   ld r5,#((fwd - 2) <= back)
+             **** ERROR     110
+  74   ld r5,#((fwd - 2) <= (back + 2))
+             **** ERROR     110
+  75   ld r5,#((fwd - fwd2) <= fwd)
+             **** ERROR     110
+  76   ld r5,#((fwd - fwd2) <= fwd2)
+             **** ERROR     110
+  77   ld r5,#((fwd - fwd2) <= (fwd + 2))
+             **** ERROR     110
+  78   ld r5,#((fwd - fwd2) <= (2 + fwd2))
+             **** ERROR     110
+  79   ld r5,#((fwd - fwd2) <= (fwd - 2))
+             **** ERROR     110
+  83   ld r5,#((fwd - fwd2) <= xdat)
+             **** ERROR     110
+  84   ld r5,#((fwd - fwd2) <= (xdat + 1))
+             **** ERROR     110
+  85   ld r5,#((fwd - fwd2) <= back)
+             **** ERROR     110
+  86   ld r5,#((fwd - fwd2) <= (back + 2))
+             **** ERROR     110
+  87   ld r5,#((fwd2 + 2 - fwd) <= fwd)
+             **** ERROR     110
+  88   ld r5,#((fwd2 + 2 - fwd) <= fwd2)
+             **** ERROR     110
+  89   ld r5,#((fwd2 + 2 - fwd) <= (fwd + 2))
+             **** ERROR     110
+  90   ld r5,#((fwd2 + 2 - fwd) <= (2 + fwd2))
+             **** ERROR     110
+  91   ld r5,#((fwd2 + 2 - fwd) <= (fwd - 2))
+             **** ERROR     110
+  95   ld r5,#((fwd2 + 2 - fwd) <= xdat)
+             **** ERROR     110
+  96   ld r5,#((fwd2 + 2 - fwd) <= (xdat + 1))
+             **** ERROR     110
+  97   ld r5,#((fwd2 + 2 - fwd) <= back)
+             **** ERROR     110
+  98   ld r5,#((fwd2 + 2 - fwd) <= (back + 2))
+             **** ERROR     110
+  99   ld r5,#(3 <= fwd)
+             **** ERROR     110
+ 100   ld r5,#(3 <= fwd2)
+             **** ERROR     110
+ 101   ld r5,#(3 <= (fwd + 2))
+             **** ERROR     110
+ 102   ld r5,#(3 <= (2 + fwd2))
+             **** ERROR     110
+ 103   ld r5,#(3 <= (fwd - 2))
+             **** ERROR     110
+ 107   ld r5,#(3 <= xdat)
+             **** ERROR     110
+ 108   ld r5,#(3 <= (xdat + 1))
+             **** ERROR     110
+ 109   ld r5,#(3 <= back)
+             **** ERROR     110
+ 110   ld r5,#(3 <= (back + 2))
+             **** ERROR     110
+ 111   ld r5,#(xdat <= fwd)
+             **** ERROR     110
+ 112   ld r5,#(xdat <= fwd2)
+             **** ERROR     110
+ 113   ld r5,#(xdat <= (fwd + 2))
+             **** ERROR     110
+ 114   ld r5,#(xdat <= (2 + fwd2))
+             **** ERROR     110
+ 115   ld r5,#(xdat <= (fwd - 2))
+             **** ERROR     110
+ 116   ld r5,#(xdat <= (fwd - fwd2))
+             **** ERROR     110
+ 117   ld r5,#(xdat <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+ 118   ld r5,#(xdat <= 3)
+             **** ERROR     110
+ 119   ld r5,#(xdat <= xdat)
+             **** ERROR     110
+ 120   ld r5,#(xdat <= (xdat + 1))
+             **** ERROR     110
+ 121   ld r5,#(xdat <= back)
+             **** ERROR     110
+ 122   ld r5,#(xdat <= (back + 2))
+             **** ERROR     110
+ 123   ld r5,#((xdat + 1) <= fwd)
+             **** ERROR     110
+ 124   ld r5,#((xdat + 1) <= fwd2)
+             **** ERROR     110
+ 125   ld r5,#((xdat + 1) <= (fwd + 2))
+             **** ERROR     110
+ 126   ld r5,#((xdat + 1) <= (2 + fwd2))
+             **** ERROR     110
+ 127   ld r5,#((xdat + 1) <= (fwd - 2))
+             **** ERROR     110
+ 128   ld r5,#((xdat + 1) <= (fwd - fwd2))
+             **** ERROR     110
+ 129   ld r5,#((xdat + 1) <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+ 130   ld r5,#((xdat + 1) <= 3)
+             **** ERROR     110
+ 131   ld r5,#((xdat + 1) <= xdat)
+             **** ERROR     110
+ 132   ld r5,#((xdat + 1) <= (xdat + 1))
+             **** ERROR     110
+ 133   ld r5,#((xdat + 1) <= back)
+             **** ERROR     110
+ 134   ld r5,#((xdat + 1) <= (back + 2))
+             **** ERROR     110
+ 135   ld r5,#(back <= fwd)
+             **** ERROR     110
+ 136   ld r5,#(back <= fwd2)
+             **** ERROR     110
+ 137   ld r5,#(back <= (fwd + 2))
+             **** ERROR     110
+ 138   ld r5,#(back <= (2 + fwd2))
+             **** ERROR     110
+ 139   ld r5,#(back <= (fwd - 2))
+             **** ERROR     110
+ 140   ld r5,#(back <= (fwd - fwd2))
+             **** ERROR     110
+ 141   ld r5,#(back <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+ 142   ld r5,#(back <= 3)
+             **** ERROR     110
+ 143   ld r5,#(back <= xdat)
+             **** ERROR     110
+ 144   ld r5,#(back <= (xdat + 1))
+             **** ERROR     110
+ 145   ld r5,#(back <= back)
+             **** ERROR     110
+ 146   ld r5,#(back <= (back + 2))
+             **** ERROR     110
+ 147   ld r5,#((back + 2) <= fwd)
+             **** ERROR     110
+ 148   ld r5,#((back + 2) <= fwd2)
+             **** ERROR     110
+ 149   ld r5,#((back + 2) <= (fwd + 2))
+             **** ERROR     110
+ 150   ld r5,#((back + 2) <= (2 + fwd2))
+             **** ERROR     110
+ 151   ld r5,#((back + 2) <= (fwd - 2))
+             **** ERROR     110
+ 152   ld r5,#((back + 2) <= (fwd - fwd2))
+             **** ERROR     110
+ 153   ld r5,#((back + 2) <= (fwd2 + 2 - fwd))
+             **** ERROR     110
+ 154   ld r5,#((back + 2) <= 3)
+             **** ERROR     110
+ 155   ld r5,#((back + 2) <= xdat)
+             **** ERROR     110
+ 156   ld r5,#((back + 2) <= (xdat + 1))
+             **** ERROR     110
+ 157   ld r5,#((back + 2) <= back)
+             **** ERROR     110
+ 158   ld r5,#((back + 2) <= (back + 2))
+             **** ERROR     110
+
+ 135 errors

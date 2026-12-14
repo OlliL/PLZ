@@ -1,0 +1,16 @@
+   4   TRN RECORD [na BYTE nb TRR nc WORD]
+             **** ERROR      42
+   4   TRN RECORD [na BYTE nb TRR nc WORD]
+             **** ERROR      62
+  13   c5 := nc - nb
+             **** ERROR      62
+  26   ldl rr4,#c5
+             **** ERROR      91
+  26   ldl rr4,#c5
+             **** ERROR      91
+  27   ldl rr4,#c6
+             **** ERROR      50
+  34   ld r5,#SIZEOF fc
+             **** ERROR     101
+
+   7 errors

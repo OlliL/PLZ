@@ -1,0 +1,24 @@
+ 114 	lda	rr2, _u		!User-Struktur + Stackbereich loeschen
+             **** ERROR      50
+ 114 	lda	rr2, _u		!User-Struktur + Stackbereich loeschen
+             **** ERROR      92
+ 121 	lda	rr0, _psa	!PSAP laden (<0> %0000)!
+             **** ERROR      50
+ 121 	lda	rr0, _psa	!PSAP laden (<0> %0000)!
+             **** ERROR      92
+ 124 	call	_main		
+             **** ERROR      50
+ 124 	call	_main		
+             **** ERROR      92
+1294 	ex	r2, _stkseg+%2(sp)
+             **** ERROR      50
+1301 	call	_printfv
+             **** ERROR      50
+1301 	call	_printfv
+             **** ERROR      92
+1314 	call	_printn
+             **** ERROR      50
+1314 	call	_printn
+             **** ERROR      92
+
+  11 errors

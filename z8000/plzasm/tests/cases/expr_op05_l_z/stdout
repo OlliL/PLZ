@@ -1,74 +1,42 @@
- 159   ldl rr4,#(back SHL 0)
+  95   ldl rr4,#(back SHL 1)
              **** ERROR     110
- 160   ldl rr4,#(back SHL 1)
+  96   ldl rr4,#(back SHL 5)
              **** ERROR     110
- 161   ldl rr4,#(back SHL 5)
+  97   ldl rr4,#(back SHL K)
              **** ERROR     110
- 162   ldl rr4,#(back SHL 'A')
+  98   ldl rr4,#(back SHL SIZEOF REC)
              **** ERROR     110
- 163   ldl rr4,#(back SHL K)
+  99   ldl rr4,#(back SHL 16)
              **** ERROR     110
- 164   ldl rr4,#(back SHL SIZEOF REC)
+ 100   ldl rr4,#(fwd SHL 1)
              **** ERROR     110
- 165   ldl rr4,#(back SHL 33)
+ 101   ldl rr4,#(fwd SHL 5)
              **** ERROR     110
- 166   ldl rr4,#(back SHL 16)
+ 102   ldl rr4,#(fwd SHL K)
              **** ERROR     110
- 167   ldl rr4,#(back SHL 32)
+ 103   ldl rr4,#(fwd SHL SIZEOF REC)
              **** ERROR     110
- 168   ldl rr4,#(fwd SHL 0)
+ 104   ldl rr4,#(fwd SHL 16)
              **** ERROR     110
- 169   ldl rr4,#(fwd SHL 1)
+ 105   ldl rr4,#(xdat SHL 1)
              **** ERROR     110
- 170   ldl rr4,#(fwd SHL 5)
+ 106   ldl rr4,#(xdat SHL 5)
              **** ERROR     110
- 171   ldl rr4,#(fwd SHL 'A')
+ 107   ldl rr4,#(xdat SHL K)
              **** ERROR     110
- 172   ldl rr4,#(fwd SHL K)
+ 108   ldl rr4,#(xdat SHL SIZEOF REC)
              **** ERROR     110
- 173   ldl rr4,#(fwd SHL SIZEOF REC)
+ 109   ldl rr4,#(xdat SHL 16)
              **** ERROR     110
- 174   ldl rr4,#(fwd SHL 33)
+ 110   ldl rr4,#(other SHL 1)
              **** ERROR     110
- 175   ldl rr4,#(fwd SHL 16)
+ 111   ldl rr4,#(other SHL 5)
              **** ERROR     110
- 176   ldl rr4,#(fwd SHL 32)
+ 112   ldl rr4,#(other SHL K)
              **** ERROR     110
- 177   ldl rr4,#(xdat SHL 0)
+ 113   ldl rr4,#(other SHL SIZEOF REC)
              **** ERROR     110
- 178   ldl rr4,#(xdat SHL 1)
-             **** ERROR     110
- 179   ldl rr4,#(xdat SHL 5)
-             **** ERROR     110
- 180   ldl rr4,#(xdat SHL 'A')
-             **** ERROR     110
- 181   ldl rr4,#(xdat SHL K)
-             **** ERROR     110
- 182   ldl rr4,#(xdat SHL SIZEOF REC)
-             **** ERROR     110
- 183   ldl rr4,#(xdat SHL 33)
-             **** ERROR     110
- 184   ldl rr4,#(xdat SHL 16)
-             **** ERROR     110
- 185   ldl rr4,#(xdat SHL 32)
-             **** ERROR     110
- 186   ldl rr4,#(other SHL 0)
-             **** ERROR     110
- 187   ldl rr4,#(other SHL 1)
-             **** ERROR     110
- 188   ldl rr4,#(other SHL 5)
-             **** ERROR     110
- 189   ldl rr4,#(other SHL 'A')
-             **** ERROR     110
- 190   ldl rr4,#(other SHL K)
-             **** ERROR     110
- 191   ldl rr4,#(other SHL SIZEOF REC)
-             **** ERROR     110
- 192   ldl rr4,#(other SHL 33)
-             **** ERROR     110
- 193   ldl rr4,#(other SHL 16)
-             **** ERROR     110
- 194   ldl rr4,#(other SHL 32)
+ 114   ldl rr4,#(other SHL 16)
              **** ERROR     110
 
-  36 errors
+  20 errors

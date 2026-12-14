@@ -18,7 +18,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
                      13 GLOBAL
                      14 tproc PROCEDURE
                      15 ENTRY
-0000                 16   $SECTION wv
+0000                 16   $SECTION ext
              **** ERROR   99
              **** ERROR   91
 0000 9E08            17   ret

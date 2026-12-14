@@ -13,7 +13,7 @@ GLOBAL
 GLOBAL
 tproc PROCEDURE
 ENTRY
-  $REL ext
+  fwdl:
   ret
 END tproc
 END t

@@ -1,0 +1,12 @@
+  89   $LISTON 5
+             **** ERROR     185
+  89   $LISTON 5
+             **** ERROR      91
+  97   $LISTOFF $PAGE
+             **** ERROR     185
+ 105   $TTY
+             **** ERROR     255/      0
+ 113   $BEX
+             **** ERROR     255/      0
+
+   5 errors

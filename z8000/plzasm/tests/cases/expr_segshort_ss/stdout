@@ -1,0 +1,86 @@
+  19   ldb rl5,#|SEG back|
+             **** ERROR      93
+  20   ldb rl5,#|OFFSET back|
+             **** ERROR      93
+  22   ldb rl5,#OFFSET back
+             **** ERROR      93
+  23   ldl rr4,#|back|
+             **** ERROR      92
+  26   bval SEG back
+             **** ERROR      93
+  27   ld r5,#|SEG fwd|
+             **** ERROR     255/      0
+  30   ldb rl5,#|SEG fwd|
+             **** ERROR      93
+  31   ldb rl5,#|OFFSET fwd|
+             **** ERROR      93
+  33   ldb rl5,#OFFSET fwd
+             **** ERROR      93
+  34   ldl rr4,#|fwd|
+             **** ERROR      92
+  37   bval SEG fwd
+             **** ERROR      93
+  38   ld r5,#|SEG xdat|
+             **** ERROR     255/      0
+  41   ldb rl5,#|SEG xdat|
+             **** ERROR      93
+  42   ldb rl5,#|OFFSET xdat|
+             **** ERROR      93
+  44   ldb rl5,#OFFSET xdat
+             **** ERROR      93
+  45   ldl rr4,#|xdat|
+             **** ERROR      92
+  48   bval SEG xdat
+             **** ERROR      93
+  49   ld r5,#|SEG other|
+             **** ERROR     255/      0
+  52   ldb rl5,#|SEG other|
+             **** ERROR      93
+  53   ldb rl5,#|OFFSET other|
+             **** ERROR      93
+  55   ldb rl5,#OFFSET other
+             **** ERROR      93
+  56   ldl rr4,#|other|
+             **** ERROR      92
+  59   bval SEG other
+             **** ERROR      93
+  60   ld r5,#|SEG (fwd - back)|
+             **** ERROR     255/      0
+  60   ld r5,#|SEG (fwd - back)|
+             **** ERROR      92
+  61   ld r5,#|OFFSET (fwd - back)|
+             **** ERROR      92
+  65   ld r5,#OFFSET (fwd - back)
+             **** ERROR      92
+  69   wval OFFSET (fwd - back)
+             **** ERROR      92
+  71   ld r5,#|SEG 5|
+             **** ERROR      92
+  72   ld r5,#|OFFSET 5|
+             **** ERROR      92
+  76   ld r5,#OFFSET 5
+             **** ERROR      92
+  78   ldl rr4,#|5|
+             **** ERROR      92
+  80   wval OFFSET 5
+             **** ERROR      92
+  82   ld r5,#|SEG %123456|
+             **** ERROR      92
+  83   ld r5,#|OFFSET %123456|
+             **** ERROR      92
+  85   ldb rl5,#|SEG %123456|
+             **** ERROR     120
+  86   ldb rl5,#|OFFSET %123456|
+             **** ERROR     120
+  87   ld r5,#OFFSET %123456
+             **** ERROR      92
+  88   ldb rl5,#OFFSET %123456
+             **** ERROR     120
+  89   ldl rr4,#|%123456|
+             **** ERROR      92
+  91   wval OFFSET %123456
+             **** ERROR      92
+  92   bval SEG %123456
+             **** ERROR     120
+
+  42 errors

@@ -1,0 +1,212 @@
+ 177 	push	@rr14, #OFFSET _mdint
+             **** ERROR      50
+ 177 	push	@rr14, #OFFSET _mdint
+             **** ERROR      92
+ 178 	push	@rr14, #SEG _mdint
+             **** ERROR      50
+ 178 	push	@rr14, #SEG _mdint
+             **** ERROR      92
+ 181 	push	@rr14, #OFFSET _mtint
+             **** ERROR      50
+ 181 	push	@rr14, #OFFSET _mtint
+             **** ERROR      92
+ 182 	push	@rr14, #SEG _mtint
+             **** ERROR      50
+ 182 	push	@rr14, #SEG _mtint
+             **** ERROR      92
+ 185 	push	@rr14, #OFFSET _kint
+             **** ERROR      50
+ 185 	push	@rr14, #OFFSET _kint
+             **** ERROR      92
+ 186 	push	@rr14, #SEG _kint
+             **** ERROR      50
+ 186 	push	@rr14, #SEG _kint
+             **** ERROR      92
+ 189 	push	@rr14, #OFFSET _nmint
+             **** ERROR      50
+ 189 	push	@rr14, #OFFSET _nmint
+             **** ERROR      92
+ 190 	push	@rr14, #SEG _nmint
+             **** ERROR      50
+ 190 	push	@rr14, #SEG _nmint
+             **** ERROR      92
+ 193 	push	@rr14, #OFFSET _cpu2int
+             **** ERROR      50
+ 193 	push	@rr14, #OFFSET _cpu2int
+             **** ERROR      92
+ 194 	push	@rr14, #SEG _cpu2int
+             **** ERROR      50
+ 194 	push	@rr14, #SEG _cpu2int
+             **** ERROR      92
+ 197 	push	@rr14, #OFFSET _privins
+             **** ERROR      50
+ 197 	push	@rr14, #OFFSET _privins
+             **** ERROR      92
+ 198 	push	@rr14, #SEG _privins
+             **** ERROR      50
+ 198 	push	@rr14, #SEG _privins
+             **** ERROR      92
+ 201 	push	@rr14, #OFFSET _segvio
+             **** ERROR      50
+ 201 	push	@rr14, #OFFSET _segvio
+             **** ERROR      92
+ 202 	push	@rr14, #SEG _segvio
+             **** ERROR      50
+ 202 	push	@rr14, #SEG _segvio
+             **** ERROR      92
+ 205 	push	@rr14, #OFFSET _sioeint
+             **** ERROR      50
+ 205 	push	@rr14, #OFFSET _sioeint
+             **** ERROR      92
+ 206 	push	@rr14, #SEG _sioeint
+             **** ERROR      50
+ 206 	push	@rr14, #SEG _sioeint
+             **** ERROR      92
+ 209 	push	@rr14, #OFFSET _siorint
+             **** ERROR      50
+ 209 	push	@rr14, #OFFSET _siorint
+             **** ERROR      92
+ 210 	push	@rr14, #SEG _siorint
+             **** ERROR      50
+ 210 	push	@rr14, #SEG _siorint
+             **** ERROR      92
+ 213 	push	@rr14, #OFFSET _siosint
+             **** ERROR      50
+ 213 	push	@rr14, #OFFSET _siosint
+             **** ERROR      92
+ 214 	push	@rr14, #SEG _siosint
+             **** ERROR      50
+ 214 	push	@rr14, #SEG _siosint
+             **** ERROR      92
+ 217 	push	@rr14, #OFFSET _sioxint
+             **** ERROR      50
+ 217 	push	@rr14, #OFFSET _sioxint
+             **** ERROR      92
+ 218 	push	@rr14, #SEG _sioxint
+             **** ERROR      50
+ 218 	push	@rr14, #SEG _sioxint
+             **** ERROR      92
+ 221 	push	@rr14, #OFFSET _spurint
+             **** ERROR      50
+ 221 	push	@rr14, #OFFSET _spurint
+             **** ERROR      92
+ 222 	push	@rr14, #SEG _spurint
+             **** ERROR      50
+ 222 	push	@rr14, #SEG _spurint
+             **** ERROR      92
+ 225 	push	@rr14, #OFFSET _stepint
+             **** ERROR      50
+ 225 	push	@rr14, #OFFSET _stepint
+             **** ERROR      92
+ 226 	push	@rr14, #SEG _stepint
+             **** ERROR      50
+ 226 	push	@rr14, #SEG _stepint
+             **** ERROR      92
+ 229 	push	@rr14, #OFFSET _syscall
+             **** ERROR      50
+ 229 	push	@rr14, #OFFSET _syscall
+             **** ERROR      92
+ 230 	push	@rr14, #SEG _syscall
+             **** ERROR      50
+ 230 	push	@rr14, #SEG _syscall
+             **** ERROR      92
+ 233 	push	@rr14, #OFFSET _unexint
+             **** ERROR      50
+ 233 	push	@rr14, #OFFSET _unexint
+             **** ERROR      92
+ 234 	push	@rr14, #SEG _unexint
+             **** ERROR      50
+ 234 	push	@rr14, #SEG _unexint
+             **** ERROR      92
+ 237 	push	@rr14, #OFFSET _unimins
+             **** ERROR      50
+ 237 	push	@rr14, #OFFSET _unimins
+             **** ERROR      92
+ 238 	push	@rr14, #SEG _unimins
+             **** ERROR      50
+ 238 	push	@rr14, #SEG _unimins
+             **** ERROR      92
+ 243 	ex	r8, |_stkseg + %1c|(sp)
+             **** ERROR      50
+ 245 	ex	r9, |_stkseg + %1e|(sp)
+             **** ERROR      50
+ 251 	push	@rr14, #OFFSET _usr1int
+             **** ERROR      50
+ 251 	push	@rr14, #OFFSET _usr1int
+             **** ERROR      92
+ 252 	push	@rr14, #SEG _usr1int
+             **** ERROR      50
+ 252 	push	@rr14, #SEG _usr1int
+             **** ERROR      92
+ 255 	push	@rr14, #OFFSET _usr2int
+             **** ERROR      50
+ 255 	push	@rr14, #OFFSET _usr2int
+             **** ERROR      92
+ 256 	push	@rr14, #SEG _usr2int
+             **** ERROR      50
+ 256 	push	@rr14, #SEG _usr2int
+             **** ERROR      92
+ 259 	push	@rr14, #OFFSET _usr3int
+             **** ERROR      50
+ 259 	push	@rr14, #OFFSET _usr3int
+             **** ERROR      92
+ 260 	push	@rr14, #SEG _usr3int
+             **** ERROR      50
+ 260 	push	@rr14, #SEG _usr3int
+             **** ERROR      92
+ 263 	push	@rr14, #OFFSET _usr4int
+             **** ERROR      50
+ 263 	push	@rr14, #OFFSET _usr4int
+             **** ERROR      92
+ 264 	push	@rr14, #SEG _usr4int
+             **** ERROR      50
+ 264 	push	@rr14, #SEG _usr4int
+             **** ERROR      92
+ 267 	push	@rr14, #OFFSET _usr5int
+             **** ERROR      50
+ 267 	push	@rr14, #OFFSET _usr5int
+             **** ERROR      92
+ 268 	push	@rr14, #SEG _usr5int
+             **** ERROR      50
+ 268 	push	@rr14, #SEG _usr5int
+             **** ERROR      92
+ 271 	push	@rr14, #OFFSET _usr6int
+             **** ERROR      50
+ 271 	push	@rr14, #OFFSET _usr6int
+             **** ERROR      92
+ 272 	push	@rr14, #SEG _usr6int
+             **** ERROR      50
+ 272 	push	@rr14, #SEG _usr6int
+             **** ERROR      92
+ 280 	ex	r8, |_stkseg + %1c|(sp)
+             **** ERROR      50
+ 283 	ex	r9, |_stkseg + %1e|(sp)
+             **** ERROR      50
+ 289 	call	_evntent
+             **** ERROR      50
+ 289 	call	_evntent
+             **** ERROR      92
+ 295 	call	_evntret
+             **** ERROR      50
+ 295 	call	_evntret
+             **** ERROR      92
+ 300 	bit	|_stkseg + %22|(sp), #0
+             **** ERROR      50
+ 305 	ld	r0, |_stkseg + %22|(sp)
+             **** ERROR      50
+ 307 	ld	|_stkseg + %22|(sp), r0
+             **** ERROR      50
+ 319 	ld	r0, |_stkseg + %1c|(sp)
+             **** ERROR      50
+ 321 	ld	r0, |_stkseg + %1e|(sp)
+             **** ERROR      50
+ 338 	call	_clokint
+             **** ERROR      50
+ 338 	call	_clokint
+             **** ERROR      92
+ 339 	jp	_cpu2clk
+             **** ERROR      50
+ 339 	jp	_cpu2clk
+             **** ERROR      92
+
+ 105 errors

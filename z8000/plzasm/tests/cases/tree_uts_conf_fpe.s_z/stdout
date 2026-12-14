@@ -1,0 +1,14 @@
+1622 	callr	gettext
+             **** ERROR      50
+1622 	callr	gettext
+             **** ERROR      92
+1641 	callr	getmem
+             **** ERROR      50
+1641 	callr	getmem
+             **** ERROR      92
+1717 	callr	putmem
+             **** ERROR      50
+1717 	callr	putmem
+             **** ERROR      92
+
+   6 errors

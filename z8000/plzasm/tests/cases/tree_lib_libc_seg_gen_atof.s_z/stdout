@@ -1,0 +1,16 @@
+ 111 	flds	r6,f0
+             **** ERROR      91
+ 119 	fldd	r4,f0
+             **** ERROR      91
+ 183 	flds	f0,r6
+             **** ERROR      91
+ 295 	fldbcd	f1,@rr14
+             **** ERROR      91
+ 299 	fdiv	f1,f0
+             **** ERROR      91
+ 300 	fld	f0,f1
+             **** ERROR      91
+ 303 	fmul	f0,f1
+             **** ERROR      91
+
+   7 errors

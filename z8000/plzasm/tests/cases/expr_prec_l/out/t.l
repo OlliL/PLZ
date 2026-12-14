@@ -664,7 +664,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 078C 1404  00FF     337   ldl rr4,#((7 SHR 3) <> 2)
 0790 00FF  
 0792 1404  0000     338   ldl rr4,#(7 SHR (3 <> 2))
-0796 0007  
+0796 0000  
 0798 1404  00FF     339   ldl rr4,#(7 SHR 3 < 2)
 079C 00FF  
 079E 1404  00FF     340   ldl rr4,#((7 SHR 3) < 2)
@@ -676,7 +676,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 07B0 1404  0000     343   ldl rr4,#((7 SHR 3) > 2)
 07B4 0000  
 07B6 1404  0000     344   ldl rr4,#(7 SHR (3 > 2))
-07BA 0007  
+07BA 0000  
 07BC 1404  00FF     345   ldl rr4,#(7 SHR 3 <= 2)
 07C0 00FF  
 07C2 1404  00FF     346   ldl rr4,#((7 SHR 3) <= 2)
@@ -688,7 +688,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 07D4 1404  0000     349   ldl rr4,#((7 SHR 3) >= 2)
 07D8 0000  
 07DA 1404  0000     350   ldl rr4,#(7 SHR (3 >= 2))
-07DE 0007  
+07DE 0000  
 07E0 1404  0000     351   ldl rr4,#(7 LAND 3 + 2)
 07E4 0005  
 07E6 1404  0000     352   ldl rr4,#((7 LAND 3) + 2)

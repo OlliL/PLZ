@@ -1,92 +1,52 @@
- 160   a144 ARRAY [xdat SHR 0 BYTE]
+  96   a080 ARRAY [xdat SHR 1 BYTE]
              **** ERROR      65
- 161   a145 ARRAY [xdat SHR 1 BYTE]
+  97   a081 ARRAY [xdat SHR 5 BYTE]
              **** ERROR      65
- 162   a146 ARRAY [xdat SHR 5 BYTE]
+  98   a082 ARRAY [xdat SHR K BYTE]
              **** ERROR      65
- 163   a147 ARRAY [xdat SHR 'A' BYTE]
+  99   a083 ARRAY [xdat SHR SIZEOF REC BYTE]
              **** ERROR      65
- 164   a148 ARRAY [xdat SHR K BYTE]
+ 100   a084 ARRAY [xdat SHR 16 BYTE]
              **** ERROR      65
- 165   a149 ARRAY [xdat SHR SIZEOF REC BYTE]
+ 101   a085 ARRAY [other SHR 1 BYTE]
              **** ERROR      65
- 166   a150 ARRAY [xdat SHR 33 BYTE]
+ 102   a086 ARRAY [other SHR 5 BYTE]
              **** ERROR      65
- 167   a151 ARRAY [xdat SHR 16 BYTE]
+ 103   a087 ARRAY [other SHR K BYTE]
              **** ERROR      65
- 168   a152 ARRAY [xdat SHR 32 BYTE]
+ 104   a088 ARRAY [other SHR SIZEOF REC BYTE]
              **** ERROR      65
- 169   a153 ARRAY [other SHR 0 BYTE]
+ 105   a089 ARRAY [other SHR 16 BYTE]
              **** ERROR      65
- 170   a154 ARRAY [other SHR 1 BYTE]
+ 121   a105 ARRAY [dA SHR 1 BYTE]
              **** ERROR      65
- 171   a155 ARRAY [other SHR 5 BYTE]
+ 122   a106 ARRAY [dA SHR 5 BYTE]
              **** ERROR      65
- 172   a156 ARRAY [other SHR 'A' BYTE]
+ 123   a107 ARRAY [dA SHR K BYTE]
              **** ERROR      65
- 173   a157 ARRAY [other SHR K BYTE]
+ 124   a108 ARRAY [dA SHR SIZEOF REC BYTE]
              **** ERROR      65
- 174   a158 ARRAY [other SHR SIZEOF REC BYTE]
+ 125   a109 ARRAY [dA SHR 16 BYTE]
              **** ERROR      65
- 175   a159 ARRAY [other SHR 33 BYTE]
+ 126   a110 ARRAY [dB SHR 1 BYTE]
              **** ERROR      65
- 176   a160 ARRAY [other SHR 16 BYTE]
+ 127   a111 ARRAY [dB SHR 5 BYTE]
              **** ERROR      65
- 177   a161 ARRAY [other SHR 32 BYTE]
+ 128   a112 ARRAY [dB SHR K BYTE]
              **** ERROR      65
- 205   a189 ARRAY [dA SHR 0 BYTE]
+ 129   a113 ARRAY [dB SHR SIZEOF REC BYTE]
              **** ERROR      65
- 206   a190 ARRAY [dA SHR 1 BYTE]
+ 130   a114 ARRAY [dB SHR 16 BYTE]
              **** ERROR      65
- 207   a191 ARRAY [dA SHR 5 BYTE]
+ 131   a115 ARRAY [dZ SHR 1 BYTE]
              **** ERROR      65
- 208   a192 ARRAY [dA SHR 'A' BYTE]
+ 132   a116 ARRAY [dZ SHR 5 BYTE]
              **** ERROR      65
- 209   a193 ARRAY [dA SHR K BYTE]
+ 133   a117 ARRAY [dZ SHR K BYTE]
              **** ERROR      65
- 210   a194 ARRAY [dA SHR SIZEOF REC BYTE]
+ 134   a118 ARRAY [dZ SHR SIZEOF REC BYTE]
              **** ERROR      65
- 211   a195 ARRAY [dA SHR 33 BYTE]
-             **** ERROR      65
- 212   a196 ARRAY [dA SHR 16 BYTE]
-             **** ERROR      65
- 213   a197 ARRAY [dA SHR 32 BYTE]
-             **** ERROR      65
- 214   a198 ARRAY [dB SHR 0 BYTE]
-             **** ERROR      65
- 215   a199 ARRAY [dB SHR 1 BYTE]
-             **** ERROR      65
- 216   a200 ARRAY [dB SHR 5 BYTE]
-             **** ERROR      65
- 217   a201 ARRAY [dB SHR 'A' BYTE]
-             **** ERROR      65
- 218   a202 ARRAY [dB SHR K BYTE]
-             **** ERROR      65
- 219   a203 ARRAY [dB SHR SIZEOF REC BYTE]
-             **** ERROR      65
- 220   a204 ARRAY [dB SHR 33 BYTE]
-             **** ERROR      65
- 221   a205 ARRAY [dB SHR 16 BYTE]
-             **** ERROR      65
- 222   a206 ARRAY [dB SHR 32 BYTE]
-             **** ERROR      65
- 223   a207 ARRAY [dZ SHR 0 BYTE]
-             **** ERROR      65
- 224   a208 ARRAY [dZ SHR 1 BYTE]
-             **** ERROR      65
- 225   a209 ARRAY [dZ SHR 5 BYTE]
-             **** ERROR      65
- 226   a210 ARRAY [dZ SHR 'A' BYTE]
-             **** ERROR      65
- 227   a211 ARRAY [dZ SHR K BYTE]
-             **** ERROR      65
- 228   a212 ARRAY [dZ SHR SIZEOF REC BYTE]
-             **** ERROR      65
- 229   a213 ARRAY [dZ SHR 33 BYTE]
-             **** ERROR      65
- 230   a214 ARRAY [dZ SHR 16 BYTE]
-             **** ERROR      65
- 231   a215 ARRAY [dZ SHR 32 BYTE]
+ 135   a119 ARRAY [dZ SHR 16 BYTE]
              **** ERROR      65
 
-  45 errors
+  25 errors

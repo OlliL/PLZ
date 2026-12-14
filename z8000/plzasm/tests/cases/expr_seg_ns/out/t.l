@@ -20,7 +20,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0000 1404  FFFF      15   ldl rr4,#SEG back
              **** ERROR  170
              **** ERROR   92
-0004 FFFF 
+0004 FFFF  
 0006 2105            16   ld r5,#OFFSET back
              **** ERROR  170
              **** ERROR   92
@@ -44,7 +44,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 001A 1404  FFFF      23   ldl rr4,#SEG fwd
              **** ERROR  170
              **** ERROR   92
-001E FFFF 
+001E FFFF  
 0020 2105            24   ld r5,#OFFSET fwd
              **** ERROR  170
              **** ERROR   92
@@ -68,7 +68,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0034 1404  FFFF      31   ldl rr4,#SEG xdat
              **** ERROR  170
              **** ERROR   92
-0038 FFFF 
+0038 FFFF  
 003A 2105            32   ld r5,#OFFSET xdat
              **** ERROR  170
              **** ERROR   92
@@ -92,7 +92,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 004E 1404  FFFF      39   ldl rr4,#SEG other
              **** ERROR  170
              **** ERROR   92
-0052 FFFF 
+0052 FFFF  
 0054 2105            40   ld r5,#OFFSET other
              **** ERROR  170
              **** ERROR   92
@@ -116,7 +116,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0068 1404  FFFF      47   ldl rr4,#SEG %12345678
              **** ERROR  170
              **** ERROR   92
-006C FFFF 
+006C FFFF  
 006E 2105            48   ld r5,#OFFSET %12345678
              **** ERROR  170
              **** ERROR   92
@@ -140,7 +140,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0082 1404  FFFF      55   ldl rr4,#SEG 5
              **** ERROR  170
              **** ERROR   92
-0086 FFFF 
+0086 FFFF  
 0088 2105            56   ld r5,#OFFSET 5
              **** ERROR  170
              **** ERROR   92

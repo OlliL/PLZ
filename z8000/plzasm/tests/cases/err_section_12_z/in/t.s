@@ -13,7 +13,7 @@ GLOBAL
 GLOBAL
 tproc PROCEDURE
 ENTRY
-  $FI
+  $REL ext
   ret
 END tproc
 END t

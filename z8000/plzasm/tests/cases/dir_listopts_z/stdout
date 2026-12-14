@@ -1,0 +1,38 @@
+  20   ld r99,#1
+             **** ERROR      50
+  28   ld r99,#1
+             **** ERROR      50
+  36   ld r99,#1
+             **** ERROR      50
+  44   ld r99,#1
+             **** ERROR      50
+  52   ld r99,#1
+             **** ERROR      50
+  60   ld r99,#1
+             **** ERROR      50
+  68   ld r99,#1
+             **** ERROR      50
+  76   ld r99,#1
+             **** ERROR      50
+  84   ld r99,#1
+             **** ERROR      50
+  89   $LISTON 5
+             **** ERROR     185
+  89   $LISTON 5
+             **** ERROR      91
+  92   ld r99,#1
+             **** ERROR      50
+  97   $LISTOFF $PAGE
+             **** ERROR     185
+ 100   ld r99,#1
+             **** ERROR      50
+ 105   $TTY
+             **** ERROR     255/      0
+ 108   ld r99,#1
+             **** ERROR      50
+ 113   $BEX
+             **** ERROR     255/      0
+ 116   ld r99,#1
+             **** ERROR      50
+
+  18 errors

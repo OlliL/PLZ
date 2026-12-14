@@ -1,3 +1,6 @@
-errno: 5
-Overlay file: 
-I-space overlay error
+  16   $SECTION wv
+             **** ERROR      99
+  16   $SECTION wv
+             **** ERROR      91
+
+   2 errors

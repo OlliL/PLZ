@@ -1,0 +1,151 @@
+
+
+plzasm    1.6                                  
+LOC    OBJ CODE    STMT SOURCE STATEMENT
+
+                      1 t MODULE
+                      2 CONSTANT
+                      3   K := 7
+                      4 TYPE
+                      5   REC RECORD [a b BYTE w WORD]
+                      6 EXTERNAL
+                      7   ext WORD
+                      8 GLOBAL
+0000                  9   wv WORD
+0002                 10   arr ARRAY [4 WORD]
+000A                 11   arr2 ARRAY [2 3 BYTE]
+0010                 12   rec REC
+                     13 GLOBAL
+                     14 tproc PROCEDURE
+                     15 ENTRY
+0000              $LISTON $TTY
+0000 2105         ld r5,#1
+0002 0001  
+0004 1404         ldl rr4,#%12345678
+0006 1234  
+0008 5678  
+000A 4D05         ld r99,#1
+000C 0000* 
+000E 0001  
+0010 1234         lval %12345678
+0012 5678  
+0014 01           bval 1
+0016 0002         wval 2
+0018 8D07         nop
+                     24   $LISTOFF $TTY
+001A 2105  0001      25   ld r5,#1
+001E 1404  1234      26   ldl rr4,#%12345678
+0022 5678  
+0024 4D05  0000*     27   ld r99,#1
+0028 0001  
+002A 1234  5678      28   lval %12345678
+002E 01              29   bval 1
+0030 0002            30   wval 2
+0032 8D07            31   nop
+                     32   $LISTON $BEX
+0034 2105  0001      33   ld r5,#1
+0038 1404  1234      34   ldl rr4,#%12345678
+003C 5678  
+003E 4D05  0000*     35   ld r99,#1
+0042 0001  
+0044 1234  5678      36   lval %12345678
+0048 01              37   bval 1
+004A 0002            38   wval 2
+004C 8D07            39   nop
+                     40   $LISTOFF $BEX
+004E 2105  0001      41   ld r5,#1
+0052 1404  1234      42   ldl rr4,#%12345678
+0058 4D05  0000*     43   ld r99,#1
+005E 1234  5678      44   lval %12345678
+0062 01              45   bval 1
+0064 0002            46   wval 2
+0066 8D07            47   nop
+                  $LISTON $TTY $BEX
+0068 2105         ld r5,#1
+006A 0001  
+006C 1404         ldl rr4,#%12345678
+006E 1234  
+0070 5678  
+0072 4D05         ld r99,#1
+0074 0000* 
+0076 0001  
+0078 1234         lval %12345678
+007A 5678  
+007C 01           bval 1
+007E 0002         wval 2
+0080 8D07         nop
+                     56   $LISTOFF $BEX $TTY
+0082 2105  0001      57   ld r5,#1
+0086 1404  1234      58   ldl rr4,#%12345678
+008C 4D05  0000*     59   ld r99,#1
+0092 1234  5678      60   lval %12345678
+0096 01              61   bval 1
+0098 0002            62   wval 2
+009A 8D07            63   nop
+                     64   $LISTON
+009C 2105  0001      65   ld r5,#1
+00A0 1404  1234      66   ldl rr4,#%12345678
+00A6 4D05  0000*     67   ld r99,#1
+00AC 1234  5678      68   lval %12345678
+00B0 01              69   bval 1
+00B2 0002            70   wval 2
+00B4 8D07            71   nop
+                     72   $LISTOFF
+00B6 2105  0001      73   ld r5,#1
+00BA 1404  1234      74   ldl rr4,#%12345678
+00C0 4D05  0000*     75   ld r99,#1
+00C6 1234  5678      76   lval %12345678
+00CA 01              77   bval 1
+00CC 0002            78   wval 2
+00CE 8D07            79   nop
+                  $LISTON $TTY $TTY
+00D0 2105         ld r5,#1
+00D4 1404         ldl rr4,#%12345678
+00DA 4D05         ld r99,#1
+00E0 1234         lval %12345678
+00E4 01           bval 1
+00E6 0002         wval 2
+00E8 8D07         nop
+                  $LISTON 5
+             **** ERROR  185
+             **** ERROR   91
+00EA 2105         ld r5,#1
+00EE 1404         ldl rr4,#%12345678
+00F4 4D05         ld r99,#1
+00FA 1234         lval %12345678
+00FE 01           bval 1
+0100 0002         wval 2
+0102 8D07         nop
+    9966      $$LLIISSTTOOFFFF  $$PPAAGGEE
+
+             **** ERROR  185
+0104 2105         ld r5,#1
+0108 1404         ldl rr4,#%12345678
+010E 4D05         ld r99,#1
+0114 1234         lval %12345678
+0118 01           bval 1
+011A 0002         wval 2
+011C 8D07         nop
+                  $TTY
+             **** ERROR  255/0000
+011E 2105         ld r5,#1
+0122 1404         ldl rr4,#%12345678
+0128 4D05         ld r99,#1
+012E 1234         lval %12345678
+0132 01           bval 1
+0134 0002         wval 2
+0136 8D07         nop
+                  $BEX
+             **** ERROR  255/0000
+0138 2105         ld r5,#1
+013C 1404         ldl rr4,#%12345678
+0142 4D05         ld r99,#1
+0148 1234         lval %12345678
+014C 01           bval 1
+014E 0002         wval 2
+0150 8D07         nop
+0152 9E08         ret
+0154            END tproc
+                END t
+
+   5 errors

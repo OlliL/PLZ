@@ -1,0 +1,14 @@
+  27   ld r5,#1
+             **** ERROR      84
+  28   wval 2
+             **** ERROR      84
+  30   ld r5,#1
+             **** ERROR      84
+  31   wval 2
+             **** ERROR      84
+  39   ld r5,#1
+             **** ERROR      84
+  40   wval 2
+             **** ERROR      84
+
+   6 errors

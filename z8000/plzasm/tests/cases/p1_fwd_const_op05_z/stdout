@@ -1,0 +1,46 @@
+  12   x000 := dZ SHL 1
+             **** ERROR     112
+  13   x001 := dZ SHL 5
+             **** ERROR     112
+  14   x002 := dY SHL 1
+             **** ERROR     112
+  15   x003 := dY SHL 5
+             **** ERROR     112
+  16   x004 := (dZ + 2) SHL 1
+             **** ERROR     112
+  17   x005 := (dZ + 2) SHL 5
+             **** ERROR     112
+  18   x006 := (2 + dY) SHL 1
+             **** ERROR     112
+  19   x007 := (2 + dY) SHL 5
+             **** ERROR     112
+  20   x008 := (dZ - 2) SHL 1
+             **** ERROR     112
+  21   x009 := (dZ - 2) SHL 5
+             **** ERROR     112
+  22   x010 := (dZ - dY) SHL 1
+             **** ERROR     112
+  23   x011 := (dZ - dY) SHL 5
+             **** ERROR     112
+  24   x012 := (dY + 2 - dZ) SHL 1
+             **** ERROR     112
+  25   x013 := (dY + 2 - dZ) SHL 5
+             **** ERROR     112
+  28   x016 := xdat SHL 1
+             **** ERROR     112
+  29   x017 := xdat SHL 5
+             **** ERROR     112
+  30   x018 := (xdat + 1) SHL 1
+             **** ERROR     112
+  31   x019 := (xdat + 1) SHL 5
+             **** ERROR     112
+  32   x020 := dA SHL 1
+             **** ERROR     112
+  33   x021 := dA SHL 5
+             **** ERROR     112
+  34   x022 := (dA + 2) SHL 1
+             **** ERROR     112
+  35   x023 := (dA + 2) SHL 5
+             **** ERROR     112
+
+  22 errors
