@@ -1,0 +1,13 @@
+-F
+ihex
+-W
+0:0x1fff
+-Z
+0x1000:2
+-o
+t
+/lib/crt0.o
+a.o
+b.o
+u.o
+-lc
