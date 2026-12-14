@@ -1,0 +1,48 @@
+  50   ldb rl5,#(7 + (3 <> 2))
+             **** ERROR     120
+  56   ldb rl5,#(7 + (3 > 2))
+             **** ERROR     120
+  62   ldb rl5,#(7 + (3 >= 2))
+             **** ERROR     120
+ 146   ldb rl5,#(7 * (3 <> 2))
+             **** ERROR     120
+ 152   ldb rl5,#(7 * (3 > 2))
+             **** ERROR     120
+ 158   ldb rl5,#(7 * (3 >= 2))
+             **** ERROR     120
+ 263   ldb rl5,#(7 SHL (3 * 2))
+             **** ERROR     120
+ 272   ldb rl5,#(7 SHL (3 SHL 2))
+             **** ERROR     120
+ 544   ldb rl5,#((7 <> 3) + 2)
+             **** ERROR     120
+ 550   ldb rl5,#((7 <> 3) * 2)
+             **** ERROR     120
+ 553   ldb rl5,#((7 <> 3) / 2)
+             **** ERROR     120
+ 559   ldb rl5,#((7 <> 3) SHL 2)
+             **** ERROR     120
+ 562   ldb rl5,#((7 <> 3) SHR 2)
+             **** ERROR     120
+ 640   ldb rl5,#((7 > 3) + 2)
+             **** ERROR     120
+ 646   ldb rl5,#((7 > 3) * 2)
+             **** ERROR     120
+ 649   ldb rl5,#((7 > 3) / 2)
+             **** ERROR     120
+ 655   ldb rl5,#((7 > 3) SHL 2)
+             **** ERROR     120
+ 658   ldb rl5,#((7 > 3) SHR 2)
+             **** ERROR     120
+ 736   ldb rl5,#((7 >= 3) + 2)
+             **** ERROR     120
+ 742   ldb rl5,#((7 >= 3) * 2)
+             **** ERROR     120
+ 745   ldb rl5,#((7 >= 3) / 2)
+             **** ERROR     120
+ 751   ldb rl5,#((7 >= 3) SHL 2)
+             **** ERROR     120
+ 754   ldb rl5,#((7 >= 3) SHR 2)
+             **** ERROR     120
+
+  23 errors

@@ -1,0 +1,4 @@
+  16   ld r5,arr(r0)
+             **** ERROR      92
+
+   1 error 

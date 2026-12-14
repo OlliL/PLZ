@@ -1,0 +1,30 @@
+  16   ld r5,#
+             **** ERROR      91
+  17   ld r5,
+             **** ERROR      91
+  18   ld r5
+             **** ERROR      91
+  19   ld r5,@
+             **** ERROR      92
+  19   ld r5,@
+             **** ERROR      91
+  20   ld r5,@r0
+             **** ERROR      92
+  21   ld ,r5
+             **** ERROR      91
+  22   ld r5,r6,r7
+             **** ERROR      91
+  24   ld r5,(r3)
+             **** ERROR      91
+  25   ld r5,arr(r0)
+             **** ERROR      92
+  28   ld r5,rr3
+             **** ERROR      50
+  29   ldl rr3,rr4
+             **** ERROR      50
+  30   ld r16,r5
+             **** ERROR      50
+  31   ld r5,#K K
+             **** ERROR      91
+
+  14 errors

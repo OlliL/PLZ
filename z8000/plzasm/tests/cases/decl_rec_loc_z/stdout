@@ -1,0 +1,12 @@
+  17   var1 RECORD [a b BYTE w WORD l LONG]
+             **** ERROR      99
+  22 END tproc
+             **** ERROR     255/      0
+  22 END tproc
+             **** ERROR     255/      0
+  22 END tproc
+             **** ERROR     255/      0
+  22 END tproc
+             **** ERROR     255/      0
+
+   5 errors

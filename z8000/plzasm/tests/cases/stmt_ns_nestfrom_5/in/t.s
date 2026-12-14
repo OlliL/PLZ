@@ -1,0 +1,18 @@
+t MODULE
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	l0: DO
+	l1: DO
+	l2: DO
+	l3: DO
+	l4: DO
+	EXIT FROM l0
+	REPEAT FROM l2
+	OD
+	OD
+	OD
+	OD
+	OD
+END tproc
+END t

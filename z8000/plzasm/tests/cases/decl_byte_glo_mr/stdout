@@ -1,0 +1,4 @@
+  15   var1 var2 var3 BYTE := [1 ...]
+             **** ERROR      62
+
+   1 error 

@@ -1,0 +1,14 @@
+  25   $IF back - fwd $THEN
+             **** ERROR      91
+  25   $IF back - fwd $THEN
+             **** ERROR     185
+  25   $IF back - fwd $THEN
+             **** ERROR     182
+  31   $IF dA - back $THEN
+             **** ERROR      91
+  31   $IF dA - back $THEN
+             **** ERROR     185
+  31   $IF dA - back $THEN
+             **** ERROR     182
+
+   6 errors

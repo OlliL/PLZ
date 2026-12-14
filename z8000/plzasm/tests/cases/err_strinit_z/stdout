@@ -1,0 +1,12 @@
+  13   s1 ARRAY [3 BYTE] := 'abcdef'
+             **** ERROR      81
+  16   s4 BYTE := 'ab'
+             **** ERROR     120
+  17   s5 ARRAY [2 REC] := 'ab'
+             **** ERROR     120
+  17   s5 ARRAY [2 REC] := 'ab'
+             **** ERROR     120
+  18   s6 LONG := 'abcde'
+             **** ERROR      62
+
+   5 errors

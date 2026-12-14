@@ -1,0 +1,34 @@
+ 399   wval back + back
+             **** ERROR     110
+ 400   wval back + fwd
+             **** ERROR     110
+ 401   wval back + xdat
+             **** ERROR     110
+ 402   wval back + other
+             **** ERROR     110
+ 422   wval fwd + back
+             **** ERROR     110
+ 423   wval fwd + fwd
+             **** ERROR     110
+ 424   wval fwd + xdat
+             **** ERROR     110
+ 425   wval fwd + other
+             **** ERROR     110
+ 445   wval xdat + back
+             **** ERROR     110
+ 446   wval xdat + fwd
+             **** ERROR     110
+ 447   wval xdat + xdat
+             **** ERROR     110
+ 448   wval xdat + other
+             **** ERROR     110
+ 468   wval other + back
+             **** ERROR     110
+ 469   wval other + fwd
+             **** ERROR     110
+ 470   wval other + xdat
+             **** ERROR     110
+ 471   wval other + other
+             **** ERROR     110
+
+  16 errors

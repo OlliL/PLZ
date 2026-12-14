@@ -1,0 +1,6 @@
+  16   ld r5,arr2[1 2 3]
+             **** ERROR     114
+  16   ld r5,arr2[1 2 3]
+             **** ERROR      91
+
+   2 errors

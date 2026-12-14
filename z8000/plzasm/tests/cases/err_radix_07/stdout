@@ -1,0 +1,6 @@
+  16   ld r5,#%()1
+             **** ERROR      13
+  16   ld r5,#%()1
+             **** ERROR      10
+
+   2 errors

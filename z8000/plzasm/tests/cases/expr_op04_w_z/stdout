@@ -1,0 +1,338 @@
+  31   ld r5,#(0 MOD back)
+             **** ERROR     110
+  32   ld r5,#(0 MOD fwd)
+             **** ERROR     110
+  33   ld r5,#(0 MOD xdat)
+             **** ERROR     110
+  34   ld r5,#(0 MOD other)
+             **** ERROR     110
+  54   ld r5,#(1 MOD back)
+             **** ERROR     110
+  55   ld r5,#(1 MOD fwd)
+             **** ERROR     110
+  56   ld r5,#(1 MOD xdat)
+             **** ERROR     110
+  57   ld r5,#(1 MOD other)
+             **** ERROR     110
+  77   ld r5,#(5 MOD back)
+             **** ERROR     110
+  78   ld r5,#(5 MOD fwd)
+             **** ERROR     110
+  79   ld r5,#(5 MOD xdat)
+             **** ERROR     110
+  80   ld r5,#(5 MOD other)
+             **** ERROR     110
+ 100   ld r5,#(-5 MOD back)
+             **** ERROR     110
+ 101   ld r5,#(-5 MOD fwd)
+             **** ERROR     110
+ 102   ld r5,#(-5 MOD xdat)
+             **** ERROR     110
+ 103   ld r5,#(-5 MOD other)
+             **** ERROR     110
+ 123   ld r5,#(%7F MOD back)
+             **** ERROR     110
+ 124   ld r5,#(%7F MOD fwd)
+             **** ERROR     110
+ 125   ld r5,#(%7F MOD xdat)
+             **** ERROR     110
+ 126   ld r5,#(%7F MOD other)
+             **** ERROR     110
+ 146   ld r5,#(%FF MOD back)
+             **** ERROR     110
+ 147   ld r5,#(%FF MOD fwd)
+             **** ERROR     110
+ 148   ld r5,#(%FF MOD xdat)
+             **** ERROR     110
+ 149   ld r5,#(%FF MOD other)
+             **** ERROR     110
+ 169   ld r5,#(%7FFF MOD back)
+             **** ERROR     110
+ 170   ld r5,#(%7FFF MOD fwd)
+             **** ERROR     110
+ 171   ld r5,#(%7FFF MOD xdat)
+             **** ERROR     110
+ 172   ld r5,#(%7FFF MOD other)
+             **** ERROR     110
+ 192   ld r5,#(%FFFF MOD back)
+             **** ERROR     110
+ 193   ld r5,#(%FFFF MOD fwd)
+             **** ERROR     110
+ 194   ld r5,#(%FFFF MOD xdat)
+             **** ERROR     110
+ 195   ld r5,#(%FFFF MOD other)
+             **** ERROR     110
+ 215   ld r5,#(%8000 MOD back)
+             **** ERROR     110
+ 216   ld r5,#(%8000 MOD fwd)
+             **** ERROR     110
+ 217   ld r5,#(%8000 MOD xdat)
+             **** ERROR     110
+ 218   ld r5,#(%8000 MOD other)
+             **** ERROR     110
+ 238   ld r5,#(%12345678 MOD back)
+             **** ERROR     110
+ 239   ld r5,#(%12345678 MOD fwd)
+             **** ERROR     110
+ 240   ld r5,#(%12345678 MOD xdat)
+             **** ERROR     110
+ 241   ld r5,#(%12345678 MOD other)
+             **** ERROR     110
+ 261   ld r5,#(%FFFFFFFF MOD back)
+             **** ERROR     110
+ 262   ld r5,#(%FFFFFFFF MOD fwd)
+             **** ERROR     110
+ 263   ld r5,#(%FFFFFFFF MOD xdat)
+             **** ERROR     110
+ 264   ld r5,#(%FFFFFFFF MOD other)
+             **** ERROR     110
+ 284   ld r5,#('A' MOD back)
+             **** ERROR     110
+ 285   ld r5,#('A' MOD fwd)
+             **** ERROR     110
+ 286   ld r5,#('A' MOD xdat)
+             **** ERROR     110
+ 287   ld r5,#('A' MOD other)
+             **** ERROR     110
+ 307   ld r5,#('AB' MOD back)
+             **** ERROR     110
+ 308   ld r5,#('AB' MOD fwd)
+             **** ERROR     110
+ 309   ld r5,#('AB' MOD xdat)
+             **** ERROR     110
+ 310   ld r5,#('AB' MOD other)
+             **** ERROR     110
+ 330   ld r5,#(K MOD back)
+             **** ERROR     110
+ 331   ld r5,#(K MOD fwd)
+             **** ERROR     110
+ 332   ld r5,#(K MOD xdat)
+             **** ERROR     110
+ 333   ld r5,#(K MOD other)
+             **** ERROR     110
+ 353   ld r5,#(KN MOD back)
+             **** ERROR     110
+ 354   ld r5,#(KN MOD fwd)
+             **** ERROR     110
+ 355   ld r5,#(KN MOD xdat)
+             **** ERROR     110
+ 356   ld r5,#(KN MOD other)
+             **** ERROR     110
+ 376   ld r5,#(SIZEOF REC MOD back)
+             **** ERROR     110
+ 377   ld r5,#(SIZEOF REC MOD fwd)
+             **** ERROR     110
+ 378   ld r5,#(SIZEOF REC MOD xdat)
+             **** ERROR     110
+ 379   ld r5,#(SIZEOF REC MOD other)
+             **** ERROR     110
+ 383   ld r5,#(back MOD 0)
+             **** ERROR     110
+ 384   ld r5,#(back MOD 1)
+             **** ERROR     110
+ 385   ld r5,#(back MOD 5)
+             **** ERROR     110
+ 386   ld r5,#(back MOD -5)
+             **** ERROR     110
+ 387   ld r5,#(back MOD %7F)
+             **** ERROR     110
+ 388   ld r5,#(back MOD %FF)
+             **** ERROR     110
+ 389   ld r5,#(back MOD %7FFF)
+             **** ERROR     110
+ 390   ld r5,#(back MOD %FFFF)
+             **** ERROR     110
+ 391   ld r5,#(back MOD %8000)
+             **** ERROR     110
+ 392   ld r5,#(back MOD %12345678)
+             **** ERROR     110
+ 393   ld r5,#(back MOD %FFFFFFFF)
+             **** ERROR     110
+ 394   ld r5,#(back MOD 'A')
+             **** ERROR     110
+ 395   ld r5,#(back MOD 'AB')
+             **** ERROR     110
+ 396   ld r5,#(back MOD K)
+             **** ERROR     110
+ 397   ld r5,#(back MOD KN)
+             **** ERROR     110
+ 398   ld r5,#(back MOD SIZEOF REC)
+             **** ERROR     110
+ 399   ld r5,#(back MOD back)
+             **** ERROR     110
+ 400   ld r5,#(back MOD fwd)
+             **** ERROR     110
+ 401   ld r5,#(back MOD xdat)
+             **** ERROR     110
+ 402   ld r5,#(back MOD other)
+             **** ERROR     110
+ 403   ld r5,#(back MOD 33)
+             **** ERROR     110
+ 404   ld r5,#(back MOD 16)
+             **** ERROR     110
+ 405   ld r5,#(back MOD 32)
+             **** ERROR     110
+ 406   ld r5,#(fwd MOD 0)
+             **** ERROR     110
+ 407   ld r5,#(fwd MOD 1)
+             **** ERROR     110
+ 408   ld r5,#(fwd MOD 5)
+             **** ERROR     110
+ 409   ld r5,#(fwd MOD -5)
+             **** ERROR     110
+ 410   ld r5,#(fwd MOD %7F)
+             **** ERROR     110
+ 411   ld r5,#(fwd MOD %FF)
+             **** ERROR     110
+ 412   ld r5,#(fwd MOD %7FFF)
+             **** ERROR     110
+ 413   ld r5,#(fwd MOD %FFFF)
+             **** ERROR     110
+ 414   ld r5,#(fwd MOD %8000)
+             **** ERROR     110
+ 415   ld r5,#(fwd MOD %12345678)
+             **** ERROR     110
+ 416   ld r5,#(fwd MOD %FFFFFFFF)
+             **** ERROR     110
+ 417   ld r5,#(fwd MOD 'A')
+             **** ERROR     110
+ 418   ld r5,#(fwd MOD 'AB')
+             **** ERROR     110
+ 419   ld r5,#(fwd MOD K)
+             **** ERROR     110
+ 420   ld r5,#(fwd MOD KN)
+             **** ERROR     110
+ 421   ld r5,#(fwd MOD SIZEOF REC)
+             **** ERROR     110
+ 422   ld r5,#(fwd MOD back)
+             **** ERROR     110
+ 423   ld r5,#(fwd MOD fwd)
+             **** ERROR     110
+ 424   ld r5,#(fwd MOD xdat)
+             **** ERROR     110
+ 425   ld r5,#(fwd MOD other)
+             **** ERROR     110
+ 426   ld r5,#(fwd MOD 33)
+             **** ERROR     110
+ 427   ld r5,#(fwd MOD 16)
+             **** ERROR     110
+ 428   ld r5,#(fwd MOD 32)
+             **** ERROR     110
+ 429   ld r5,#(xdat MOD 0)
+             **** ERROR     110
+ 430   ld r5,#(xdat MOD 1)
+             **** ERROR     110
+ 431   ld r5,#(xdat MOD 5)
+             **** ERROR     110
+ 432   ld r5,#(xdat MOD -5)
+             **** ERROR     110
+ 433   ld r5,#(xdat MOD %7F)
+             **** ERROR     110
+ 434   ld r5,#(xdat MOD %FF)
+             **** ERROR     110
+ 435   ld r5,#(xdat MOD %7FFF)
+             **** ERROR     110
+ 436   ld r5,#(xdat MOD %FFFF)
+             **** ERROR     110
+ 437   ld r5,#(xdat MOD %8000)
+             **** ERROR     110
+ 438   ld r5,#(xdat MOD %12345678)
+             **** ERROR     110
+ 439   ld r5,#(xdat MOD %FFFFFFFF)
+             **** ERROR     110
+ 440   ld r5,#(xdat MOD 'A')
+             **** ERROR     110
+ 441   ld r5,#(xdat MOD 'AB')
+             **** ERROR     110
+ 442   ld r5,#(xdat MOD K)
+             **** ERROR     110
+ 443   ld r5,#(xdat MOD KN)
+             **** ERROR     110
+ 444   ld r5,#(xdat MOD SIZEOF REC)
+             **** ERROR     110
+ 445   ld r5,#(xdat MOD back)
+             **** ERROR     110
+ 446   ld r5,#(xdat MOD fwd)
+             **** ERROR     110
+ 447   ld r5,#(xdat MOD xdat)
+             **** ERROR     110
+ 448   ld r5,#(xdat MOD other)
+             **** ERROR     110
+ 449   ld r5,#(xdat MOD 33)
+             **** ERROR     110
+ 450   ld r5,#(xdat MOD 16)
+             **** ERROR     110
+ 451   ld r5,#(xdat MOD 32)
+             **** ERROR     110
+ 452   ld r5,#(other MOD 0)
+             **** ERROR     110
+ 453   ld r5,#(other MOD 1)
+             **** ERROR     110
+ 454   ld r5,#(other MOD 5)
+             **** ERROR     110
+ 455   ld r5,#(other MOD -5)
+             **** ERROR     110
+ 456   ld r5,#(other MOD %7F)
+             **** ERROR     110
+ 457   ld r5,#(other MOD %FF)
+             **** ERROR     110
+ 458   ld r5,#(other MOD %7FFF)
+             **** ERROR     110
+ 459   ld r5,#(other MOD %FFFF)
+             **** ERROR     110
+ 460   ld r5,#(other MOD %8000)
+             **** ERROR     110
+ 461   ld r5,#(other MOD %12345678)
+             **** ERROR     110
+ 462   ld r5,#(other MOD %FFFFFFFF)
+             **** ERROR     110
+ 463   ld r5,#(other MOD 'A')
+             **** ERROR     110
+ 464   ld r5,#(other MOD 'AB')
+             **** ERROR     110
+ 465   ld r5,#(other MOD K)
+             **** ERROR     110
+ 466   ld r5,#(other MOD KN)
+             **** ERROR     110
+ 467   ld r5,#(other MOD SIZEOF REC)
+             **** ERROR     110
+ 468   ld r5,#(other MOD back)
+             **** ERROR     110
+ 469   ld r5,#(other MOD fwd)
+             **** ERROR     110
+ 470   ld r5,#(other MOD xdat)
+             **** ERROR     110
+ 471   ld r5,#(other MOD other)
+             **** ERROR     110
+ 472   ld r5,#(other MOD 33)
+             **** ERROR     110
+ 473   ld r5,#(other MOD 16)
+             **** ERROR     110
+ 474   ld r5,#(other MOD 32)
+             **** ERROR     110
+ 491   ld r5,#(33 MOD back)
+             **** ERROR     110
+ 492   ld r5,#(33 MOD fwd)
+             **** ERROR     110
+ 493   ld r5,#(33 MOD xdat)
+             **** ERROR     110
+ 494   ld r5,#(33 MOD other)
+             **** ERROR     110
+ 514   ld r5,#(16 MOD back)
+             **** ERROR     110
+ 515   ld r5,#(16 MOD fwd)
+             **** ERROR     110
+ 516   ld r5,#(16 MOD xdat)
+             **** ERROR     110
+ 517   ld r5,#(16 MOD other)
+             **** ERROR     110
+ 537   ld r5,#(32 MOD back)
+             **** ERROR     110
+ 538   ld r5,#(32 MOD fwd)
+             **** ERROR     110
+ 539   ld r5,#(32 MOD xdat)
+             **** ERROR     110
+ 540   ld r5,#(32 MOD other)
+             **** ERROR     110
+
+ 168 errors

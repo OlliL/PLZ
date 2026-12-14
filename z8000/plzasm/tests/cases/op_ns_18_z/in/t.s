@@ -1,0 +1,7 @@
+t MODULE
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	ldb	rl7,#%FF
+END tproc
+END t

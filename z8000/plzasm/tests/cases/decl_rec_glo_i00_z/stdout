@@ -1,0 +1,4 @@
+  15   var1 RECORD [a b BYTE w WORD l LONG] := [1 2 3 4]
+             **** ERROR      99
+
+   1 error 

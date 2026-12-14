@@ -1,0 +1,10 @@
+  16   q PROCEDURE
+             **** ERROR      91
+  17   ENTRY
+             **** ERROR      91
+  18   END q
+             **** ERROR       4
+  19   ret
+             **** ERROR      62
+
+   4 errors

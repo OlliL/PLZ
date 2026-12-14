@@ -1,0 +1,4 @@
+  16   ld r5,arr(r3
+             **** ERROR      40
+
+   1 error 

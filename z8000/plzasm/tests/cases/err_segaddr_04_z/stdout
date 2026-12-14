@@ -1,0 +1,8 @@
+  16   ld r5,#|ext
+             **** ERROR     170
+  17   ret
+             **** ERROR     171
+  17   ret
+             **** ERROR      92
+
+   3 errors

@@ -1,0 +1,6 @@
+  14   T1 WORD := 1
+             **** ERROR      82
+  14   T1 WORD := 1
+             **** ERROR      62
+
+   2 errors

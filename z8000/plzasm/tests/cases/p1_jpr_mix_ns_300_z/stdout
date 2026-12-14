@@ -1,0 +1,94 @@
+ 157   jl006: jpr nolab
+             **** ERROR      50
+ 395   jl013: jpr eq,nolab
+             **** ERROR      50
+ 397   callr nolab
+             **** ERROR      50
+ 587   jl020: jpr nz,nolab
+             **** ERROR      50
+ 792   jl027: jpr ult,nolab
+             **** ERROR      50
+1009   jl034: jpr ov,nolab
+             **** ERROR      50
+1240   jl041: jpr ge,nolab
+             **** ERROR      50
+1483   jl048: jpr nolab
+             **** ERROR      50
+1680   jl055: jpr eq,nolab
+             **** ERROR      50
+1889   jl062: jpr nz,nolab
+             **** ERROR      50
+2112   jl069: jpr ult,nolab
+             **** ERROR      50
+2287   jl076: jpr ov,nolab
+             **** ERROR      50
+2536   jl083: jpr ge,nolab
+             **** ERROR      50
+2737   jl090: jpr nolab
+             **** ERROR      50
+2952   jl097: jpr eq,nolab
+             **** ERROR      50
+3179   jl104: jpr nz,nolab
+             **** ERROR      50
+3188   callr nolab
+             **** ERROR      50
+3420   jl111: jpr ult,nolab
+             **** ERROR      50
+3614   jl118: jpr ov,nolab
+             **** ERROR      50
+3820   jl125: jpr ge,nolab
+             **** ERROR      50
+4040   jl132: jpr nolab
+             **** ERROR      50
+4212   jl139: jpr eq,nolab
+             **** ERROR      50
+4458   jl146: jpr nz,nolab
+             **** ERROR      50
+4656   jl153: jpr ult,nolab
+             **** ERROR      50
+4868   jl160: jpr ov,nolab
+             **** ERROR      50
+5092   jl167: jpr ge,nolab
+             **** ERROR      50
+5330   jl174: jpr nolab
+             **** ERROR      50
+5520   jl181: jpr eq,nolab
+             **** ERROR      50
+5724   jl188: jpr nz,nolab
+             **** ERROR      50
+5940   jl195: jpr ult,nolab
+             **** ERROR      50
+5956   callr nolab
+             **** ERROR      50
+6170   jl202: jpr ov,nolab
+             **** ERROR      50
+6353   jl209: jpr ge,nolab
+             **** ERROR      50
+6608   jl216: jpr nolab
+             **** ERROR      50
+6817   jl223: jpr eq,nolab
+             **** ERROR      50
+7038   jl230: jpr nz,nolab
+             **** ERROR      50
+7273   jl237: jpr ult,nolab
+             **** ERROR      50
+7460   jl244: jpr ov,nolab
+             **** ERROR      50
+7661   jl251: jpr ge,nolab
+             **** ERROR      50
+7874   jl258: jpr nolab
+             **** ERROR      50
+8101   jl265: jpr eq,nolab
+             **** ERROR      50
+8280   jl272: jpr nz,nolab
+             **** ERROR      50
+8533   jl279: jpr ult,nolab
+             **** ERROR      50
+8738   jl286: jpr ov,nolab
+             **** ERROR      50
+8761   callr nolab
+             **** ERROR      50
+8957   jl293: jpr ge,nolab
+             **** ERROR      50
+
+  46 errors

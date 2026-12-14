@@ -1,0 +1,338 @@
+  31   ld r5,#(0 LXOR back)
+             **** ERROR     110
+  32   ld r5,#(0 LXOR fwd)
+             **** ERROR     110
+  33   ld r5,#(0 LXOR xdat)
+             **** ERROR     110
+  34   ld r5,#(0 LXOR other)
+             **** ERROR     110
+  54   ld r5,#(1 LXOR back)
+             **** ERROR     110
+  55   ld r5,#(1 LXOR fwd)
+             **** ERROR     110
+  56   ld r5,#(1 LXOR xdat)
+             **** ERROR     110
+  57   ld r5,#(1 LXOR other)
+             **** ERROR     110
+  77   ld r5,#(5 LXOR back)
+             **** ERROR     110
+  78   ld r5,#(5 LXOR fwd)
+             **** ERROR     110
+  79   ld r5,#(5 LXOR xdat)
+             **** ERROR     110
+  80   ld r5,#(5 LXOR other)
+             **** ERROR     110
+ 100   ld r5,#(-5 LXOR back)
+             **** ERROR     110
+ 101   ld r5,#(-5 LXOR fwd)
+             **** ERROR     110
+ 102   ld r5,#(-5 LXOR xdat)
+             **** ERROR     110
+ 103   ld r5,#(-5 LXOR other)
+             **** ERROR     110
+ 123   ld r5,#(%7F LXOR back)
+             **** ERROR     110
+ 124   ld r5,#(%7F LXOR fwd)
+             **** ERROR     110
+ 125   ld r5,#(%7F LXOR xdat)
+             **** ERROR     110
+ 126   ld r5,#(%7F LXOR other)
+             **** ERROR     110
+ 146   ld r5,#(%FF LXOR back)
+             **** ERROR     110
+ 147   ld r5,#(%FF LXOR fwd)
+             **** ERROR     110
+ 148   ld r5,#(%FF LXOR xdat)
+             **** ERROR     110
+ 149   ld r5,#(%FF LXOR other)
+             **** ERROR     110
+ 169   ld r5,#(%7FFF LXOR back)
+             **** ERROR     110
+ 170   ld r5,#(%7FFF LXOR fwd)
+             **** ERROR     110
+ 171   ld r5,#(%7FFF LXOR xdat)
+             **** ERROR     110
+ 172   ld r5,#(%7FFF LXOR other)
+             **** ERROR     110
+ 192   ld r5,#(%FFFF LXOR back)
+             **** ERROR     110
+ 193   ld r5,#(%FFFF LXOR fwd)
+             **** ERROR     110
+ 194   ld r5,#(%FFFF LXOR xdat)
+             **** ERROR     110
+ 195   ld r5,#(%FFFF LXOR other)
+             **** ERROR     110
+ 215   ld r5,#(%8000 LXOR back)
+             **** ERROR     110
+ 216   ld r5,#(%8000 LXOR fwd)
+             **** ERROR     110
+ 217   ld r5,#(%8000 LXOR xdat)
+             **** ERROR     110
+ 218   ld r5,#(%8000 LXOR other)
+             **** ERROR     110
+ 238   ld r5,#(%12345678 LXOR back)
+             **** ERROR     110
+ 239   ld r5,#(%12345678 LXOR fwd)
+             **** ERROR     110
+ 240   ld r5,#(%12345678 LXOR xdat)
+             **** ERROR     110
+ 241   ld r5,#(%12345678 LXOR other)
+             **** ERROR     110
+ 261   ld r5,#(%FFFFFFFF LXOR back)
+             **** ERROR     110
+ 262   ld r5,#(%FFFFFFFF LXOR fwd)
+             **** ERROR     110
+ 263   ld r5,#(%FFFFFFFF LXOR xdat)
+             **** ERROR     110
+ 264   ld r5,#(%FFFFFFFF LXOR other)
+             **** ERROR     110
+ 284   ld r5,#('A' LXOR back)
+             **** ERROR     110
+ 285   ld r5,#('A' LXOR fwd)
+             **** ERROR     110
+ 286   ld r5,#('A' LXOR xdat)
+             **** ERROR     110
+ 287   ld r5,#('A' LXOR other)
+             **** ERROR     110
+ 307   ld r5,#('AB' LXOR back)
+             **** ERROR     110
+ 308   ld r5,#('AB' LXOR fwd)
+             **** ERROR     110
+ 309   ld r5,#('AB' LXOR xdat)
+             **** ERROR     110
+ 310   ld r5,#('AB' LXOR other)
+             **** ERROR     110
+ 330   ld r5,#(K LXOR back)
+             **** ERROR     110
+ 331   ld r5,#(K LXOR fwd)
+             **** ERROR     110
+ 332   ld r5,#(K LXOR xdat)
+             **** ERROR     110
+ 333   ld r5,#(K LXOR other)
+             **** ERROR     110
+ 353   ld r5,#(KN LXOR back)
+             **** ERROR     110
+ 354   ld r5,#(KN LXOR fwd)
+             **** ERROR     110
+ 355   ld r5,#(KN LXOR xdat)
+             **** ERROR     110
+ 356   ld r5,#(KN LXOR other)
+             **** ERROR     110
+ 376   ld r5,#(SIZEOF REC LXOR back)
+             **** ERROR     110
+ 377   ld r5,#(SIZEOF REC LXOR fwd)
+             **** ERROR     110
+ 378   ld r5,#(SIZEOF REC LXOR xdat)
+             **** ERROR     110
+ 379   ld r5,#(SIZEOF REC LXOR other)
+             **** ERROR     110
+ 383   ld r5,#(back LXOR 0)
+             **** ERROR     110
+ 384   ld r5,#(back LXOR 1)
+             **** ERROR     110
+ 385   ld r5,#(back LXOR 5)
+             **** ERROR     110
+ 386   ld r5,#(back LXOR -5)
+             **** ERROR     110
+ 387   ld r5,#(back LXOR %7F)
+             **** ERROR     110
+ 388   ld r5,#(back LXOR %FF)
+             **** ERROR     110
+ 389   ld r5,#(back LXOR %7FFF)
+             **** ERROR     110
+ 390   ld r5,#(back LXOR %FFFF)
+             **** ERROR     110
+ 391   ld r5,#(back LXOR %8000)
+             **** ERROR     110
+ 392   ld r5,#(back LXOR %12345678)
+             **** ERROR     110
+ 393   ld r5,#(back LXOR %FFFFFFFF)
+             **** ERROR     110
+ 394   ld r5,#(back LXOR 'A')
+             **** ERROR     110
+ 395   ld r5,#(back LXOR 'AB')
+             **** ERROR     110
+ 396   ld r5,#(back LXOR K)
+             **** ERROR     110
+ 397   ld r5,#(back LXOR KN)
+             **** ERROR     110
+ 398   ld r5,#(back LXOR SIZEOF REC)
+             **** ERROR     110
+ 399   ld r5,#(back LXOR back)
+             **** ERROR     110
+ 400   ld r5,#(back LXOR fwd)
+             **** ERROR     110
+ 401   ld r5,#(back LXOR xdat)
+             **** ERROR     110
+ 402   ld r5,#(back LXOR other)
+             **** ERROR     110
+ 403   ld r5,#(back LXOR 33)
+             **** ERROR     110
+ 404   ld r5,#(back LXOR 16)
+             **** ERROR     110
+ 405   ld r5,#(back LXOR 32)
+             **** ERROR     110
+ 406   ld r5,#(fwd LXOR 0)
+             **** ERROR     110
+ 407   ld r5,#(fwd LXOR 1)
+             **** ERROR     110
+ 408   ld r5,#(fwd LXOR 5)
+             **** ERROR     110
+ 409   ld r5,#(fwd LXOR -5)
+             **** ERROR     110
+ 410   ld r5,#(fwd LXOR %7F)
+             **** ERROR     110
+ 411   ld r5,#(fwd LXOR %FF)
+             **** ERROR     110
+ 412   ld r5,#(fwd LXOR %7FFF)
+             **** ERROR     110
+ 413   ld r5,#(fwd LXOR %FFFF)
+             **** ERROR     110
+ 414   ld r5,#(fwd LXOR %8000)
+             **** ERROR     110
+ 415   ld r5,#(fwd LXOR %12345678)
+             **** ERROR     110
+ 416   ld r5,#(fwd LXOR %FFFFFFFF)
+             **** ERROR     110
+ 417   ld r5,#(fwd LXOR 'A')
+             **** ERROR     110
+ 418   ld r5,#(fwd LXOR 'AB')
+             **** ERROR     110
+ 419   ld r5,#(fwd LXOR K)
+             **** ERROR     110
+ 420   ld r5,#(fwd LXOR KN)
+             **** ERROR     110
+ 421   ld r5,#(fwd LXOR SIZEOF REC)
+             **** ERROR     110
+ 422   ld r5,#(fwd LXOR back)
+             **** ERROR     110
+ 423   ld r5,#(fwd LXOR fwd)
+             **** ERROR     110
+ 424   ld r5,#(fwd LXOR xdat)
+             **** ERROR     110
+ 425   ld r5,#(fwd LXOR other)
+             **** ERROR     110
+ 426   ld r5,#(fwd LXOR 33)
+             **** ERROR     110
+ 427   ld r5,#(fwd LXOR 16)
+             **** ERROR     110
+ 428   ld r5,#(fwd LXOR 32)
+             **** ERROR     110
+ 429   ld r5,#(xdat LXOR 0)
+             **** ERROR     110
+ 430   ld r5,#(xdat LXOR 1)
+             **** ERROR     110
+ 431   ld r5,#(xdat LXOR 5)
+             **** ERROR     110
+ 432   ld r5,#(xdat LXOR -5)
+             **** ERROR     110
+ 433   ld r5,#(xdat LXOR %7F)
+             **** ERROR     110
+ 434   ld r5,#(xdat LXOR %FF)
+             **** ERROR     110
+ 435   ld r5,#(xdat LXOR %7FFF)
+             **** ERROR     110
+ 436   ld r5,#(xdat LXOR %FFFF)
+             **** ERROR     110
+ 437   ld r5,#(xdat LXOR %8000)
+             **** ERROR     110
+ 438   ld r5,#(xdat LXOR %12345678)
+             **** ERROR     110
+ 439   ld r5,#(xdat LXOR %FFFFFFFF)
+             **** ERROR     110
+ 440   ld r5,#(xdat LXOR 'A')
+             **** ERROR     110
+ 441   ld r5,#(xdat LXOR 'AB')
+             **** ERROR     110
+ 442   ld r5,#(xdat LXOR K)
+             **** ERROR     110
+ 443   ld r5,#(xdat LXOR KN)
+             **** ERROR     110
+ 444   ld r5,#(xdat LXOR SIZEOF REC)
+             **** ERROR     110
+ 445   ld r5,#(xdat LXOR back)
+             **** ERROR     110
+ 446   ld r5,#(xdat LXOR fwd)
+             **** ERROR     110
+ 447   ld r5,#(xdat LXOR xdat)
+             **** ERROR     110
+ 448   ld r5,#(xdat LXOR other)
+             **** ERROR     110
+ 449   ld r5,#(xdat LXOR 33)
+             **** ERROR     110
+ 450   ld r5,#(xdat LXOR 16)
+             **** ERROR     110
+ 451   ld r5,#(xdat LXOR 32)
+             **** ERROR     110
+ 452   ld r5,#(other LXOR 0)
+             **** ERROR     110
+ 453   ld r5,#(other LXOR 1)
+             **** ERROR     110
+ 454   ld r5,#(other LXOR 5)
+             **** ERROR     110
+ 455   ld r5,#(other LXOR -5)
+             **** ERROR     110
+ 456   ld r5,#(other LXOR %7F)
+             **** ERROR     110
+ 457   ld r5,#(other LXOR %FF)
+             **** ERROR     110
+ 458   ld r5,#(other LXOR %7FFF)
+             **** ERROR     110
+ 459   ld r5,#(other LXOR %FFFF)
+             **** ERROR     110
+ 460   ld r5,#(other LXOR %8000)
+             **** ERROR     110
+ 461   ld r5,#(other LXOR %12345678)
+             **** ERROR     110
+ 462   ld r5,#(other LXOR %FFFFFFFF)
+             **** ERROR     110
+ 463   ld r5,#(other LXOR 'A')
+             **** ERROR     110
+ 464   ld r5,#(other LXOR 'AB')
+             **** ERROR     110
+ 465   ld r5,#(other LXOR K)
+             **** ERROR     110
+ 466   ld r5,#(other LXOR KN)
+             **** ERROR     110
+ 467   ld r5,#(other LXOR SIZEOF REC)
+             **** ERROR     110
+ 468   ld r5,#(other LXOR back)
+             **** ERROR     110
+ 469   ld r5,#(other LXOR fwd)
+             **** ERROR     110
+ 470   ld r5,#(other LXOR xdat)
+             **** ERROR     110
+ 471   ld r5,#(other LXOR other)
+             **** ERROR     110
+ 472   ld r5,#(other LXOR 33)
+             **** ERROR     110
+ 473   ld r5,#(other LXOR 16)
+             **** ERROR     110
+ 474   ld r5,#(other LXOR 32)
+             **** ERROR     110
+ 491   ld r5,#(33 LXOR back)
+             **** ERROR     110
+ 492   ld r5,#(33 LXOR fwd)
+             **** ERROR     110
+ 493   ld r5,#(33 LXOR xdat)
+             **** ERROR     110
+ 494   ld r5,#(33 LXOR other)
+             **** ERROR     110
+ 514   ld r5,#(16 LXOR back)
+             **** ERROR     110
+ 515   ld r5,#(16 LXOR fwd)
+             **** ERROR     110
+ 516   ld r5,#(16 LXOR xdat)
+             **** ERROR     110
+ 517   ld r5,#(16 LXOR other)
+             **** ERROR     110
+ 537   ld r5,#(32 LXOR back)
+             **** ERROR     110
+ 538   ld r5,#(32 LXOR fwd)
+             **** ERROR     110
+ 539   ld r5,#(32 LXOR xdat)
+             **** ERROR     110
+ 540   ld r5,#(32 LXOR other)
+             **** ERROR     110
+
+ 168 errors

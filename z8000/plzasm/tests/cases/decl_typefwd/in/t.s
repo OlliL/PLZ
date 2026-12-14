@@ -1,0 +1,7 @@
+t MODULE
+TYPE
+  A1 ARRAY [2 B1]
+  B1 WORD
+GLOBAL
+  var1 A1
+END t

@@ -1,0 +1,42 @@
+  16   ld r5,#(3+4
+             **** ERROR      40
+  17   ld r5,arr(r3
+             **** ERROR      40
+  18   ld r5,#((1)
+             **** ERROR      40
+  19   ld r5,#)
+             **** ERROR      91
+  19   ld r5,#)
+             **** ERROR      91
+  20   ld r5,arr[1
+             **** ERROR     114
+  21   ld r5,arr[
+             **** ERROR      91
+  22   ld r5,#arr[]
+             **** ERROR     114
+  23   ld r5,rec.
+             **** ERROR     102
+  24   ld r5,rec.zz
+             **** ERROR     102
+  24   ld r5,rec.zz
+             **** ERROR      91
+  25   ld r5,wv[1]
+             **** ERROR     103
+  25   ld r5,wv[1]
+             **** ERROR      91
+  26   ld r5,arr[1 2]
+             **** ERROR     114
+  26   ld r5,arr[1 2]
+             **** ERROR      91
+  27   ld r5,arr2[1]
+             **** ERROR     114
+  28   ld r5,arr2[1 2 3]
+             **** ERROR     114
+  28   ld r5,arr2[1 2 3]
+             **** ERROR      91
+  29   ld r5,rec[1]
+             **** ERROR     103
+  29   ld r5,rec[1]
+             **** ERROR      91
+
+  20 errors

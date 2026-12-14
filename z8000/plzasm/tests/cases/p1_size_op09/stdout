@@ -1,0 +1,452 @@
+  32   a016 ARRAY [0 LXOR xdat BYTE]
+             **** ERROR      65
+  33   a017 ARRAY [0 LXOR other BYTE]
+             **** ERROR      65
+  37   a021 ARRAY [0 LXOR dA BYTE]
+             **** ERROR      65
+  38   a022 ARRAY [0 LXOR dB BYTE]
+             **** ERROR      65
+  39   a023 ARRAY [0 LXOR dZ BYTE]
+             **** ERROR      65
+  57   a041 ARRAY [1 LXOR xdat BYTE]
+             **** ERROR      65
+  58   a042 ARRAY [1 LXOR other BYTE]
+             **** ERROR      65
+  62   a046 ARRAY [1 LXOR dA BYTE]
+             **** ERROR      65
+  63   a047 ARRAY [1 LXOR dB BYTE]
+             **** ERROR      65
+  64   a048 ARRAY [1 LXOR dZ BYTE]
+             **** ERROR      65
+  82   a066 ARRAY [5 LXOR xdat BYTE]
+             **** ERROR      65
+  83   a067 ARRAY [5 LXOR other BYTE]
+             **** ERROR      65
+  87   a071 ARRAY [5 LXOR dA BYTE]
+             **** ERROR      65
+  88   a072 ARRAY [5 LXOR dB BYTE]
+             **** ERROR      65
+  89   a073 ARRAY [5 LXOR dZ BYTE]
+             **** ERROR      65
+ 107   a091 ARRAY [-5 LXOR xdat BYTE]
+             **** ERROR      65
+ 108   a092 ARRAY [-5 LXOR other BYTE]
+             **** ERROR      65
+ 112   a096 ARRAY [-5 LXOR dA BYTE]
+             **** ERROR      65
+ 113   a097 ARRAY [-5 LXOR dB BYTE]
+             **** ERROR      65
+ 114   a098 ARRAY [-5 LXOR dZ BYTE]
+             **** ERROR      65
+ 132   a116 ARRAY [%7F LXOR xdat BYTE]
+             **** ERROR      65
+ 133   a117 ARRAY [%7F LXOR other BYTE]
+             **** ERROR      65
+ 137   a121 ARRAY [%7F LXOR dA BYTE]
+             **** ERROR      65
+ 138   a122 ARRAY [%7F LXOR dB BYTE]
+             **** ERROR      65
+ 139   a123 ARRAY [%7F LXOR dZ BYTE]
+             **** ERROR      65
+ 157   a141 ARRAY [%FF LXOR xdat BYTE]
+             **** ERROR      65
+ 158   a142 ARRAY [%FF LXOR other BYTE]
+             **** ERROR      65
+ 162   a146 ARRAY [%FF LXOR dA BYTE]
+             **** ERROR      65
+ 163   a147 ARRAY [%FF LXOR dB BYTE]
+             **** ERROR      65
+ 164   a148 ARRAY [%FF LXOR dZ BYTE]
+             **** ERROR      65
+ 182   a166 ARRAY [%7FFF LXOR xdat BYTE]
+             **** ERROR      65
+ 183   a167 ARRAY [%7FFF LXOR other BYTE]
+             **** ERROR      65
+ 187   a171 ARRAY [%7FFF LXOR dA BYTE]
+             **** ERROR      65
+ 188   a172 ARRAY [%7FFF LXOR dB BYTE]
+             **** ERROR      65
+ 189   a173 ARRAY [%7FFF LXOR dZ BYTE]
+             **** ERROR      65
+ 207   a191 ARRAY [%FFFF LXOR xdat BYTE]
+             **** ERROR      65
+ 208   a192 ARRAY [%FFFF LXOR other BYTE]
+             **** ERROR      65
+ 212   a196 ARRAY [%FFFF LXOR dA BYTE]
+             **** ERROR      65
+ 213   a197 ARRAY [%FFFF LXOR dB BYTE]
+             **** ERROR      65
+ 214   a198 ARRAY [%FFFF LXOR dZ BYTE]
+             **** ERROR      65
+ 232   a216 ARRAY [%8000 LXOR xdat BYTE]
+             **** ERROR      65
+ 233   a217 ARRAY [%8000 LXOR other BYTE]
+             **** ERROR      65
+ 237   a221 ARRAY [%8000 LXOR dA BYTE]
+             **** ERROR      65
+ 238   a222 ARRAY [%8000 LXOR dB BYTE]
+             **** ERROR      65
+ 239   a223 ARRAY [%8000 LXOR dZ BYTE]
+             **** ERROR      65
+ 257   a241 ARRAY [%12345678 LXOR xdat BYTE]
+             **** ERROR      65
+ 258   a242 ARRAY [%12345678 LXOR other BYTE]
+             **** ERROR      65
+ 262   a246 ARRAY [%12345678 LXOR dA BYTE]
+             **** ERROR      65
+ 263   a247 ARRAY [%12345678 LXOR dB BYTE]
+             **** ERROR      65
+ 264   a248 ARRAY [%12345678 LXOR dZ BYTE]
+             **** ERROR      65
+ 282   a266 ARRAY [%FFFFFFFF LXOR xdat BYTE]
+             **** ERROR      65
+ 283   a267 ARRAY [%FFFFFFFF LXOR other BYTE]
+             **** ERROR      65
+ 287   a271 ARRAY [%FFFFFFFF LXOR dA BYTE]
+             **** ERROR      65
+ 288   a272 ARRAY [%FFFFFFFF LXOR dB BYTE]
+             **** ERROR      65
+ 289   a273 ARRAY [%FFFFFFFF LXOR dZ BYTE]
+             **** ERROR      65
+ 307   a291 ARRAY ['A' LXOR xdat BYTE]
+             **** ERROR      65
+ 308   a292 ARRAY ['A' LXOR other BYTE]
+             **** ERROR      65
+ 312   a296 ARRAY ['A' LXOR dA BYTE]
+             **** ERROR      65
+ 313   a297 ARRAY ['A' LXOR dB BYTE]
+             **** ERROR      65
+ 314   a298 ARRAY ['A' LXOR dZ BYTE]
+             **** ERROR      65
+ 332   a316 ARRAY ['AB' LXOR xdat BYTE]
+             **** ERROR      65
+ 333   a317 ARRAY ['AB' LXOR other BYTE]
+             **** ERROR      65
+ 337   a321 ARRAY ['AB' LXOR dA BYTE]
+             **** ERROR      65
+ 338   a322 ARRAY ['AB' LXOR dB BYTE]
+             **** ERROR      65
+ 339   a323 ARRAY ['AB' LXOR dZ BYTE]
+             **** ERROR      65
+ 357   a341 ARRAY [K LXOR xdat BYTE]
+             **** ERROR      65
+ 358   a342 ARRAY [K LXOR other BYTE]
+             **** ERROR      65
+ 362   a346 ARRAY [K LXOR dA BYTE]
+             **** ERROR      65
+ 363   a347 ARRAY [K LXOR dB BYTE]
+             **** ERROR      65
+ 364   a348 ARRAY [K LXOR dZ BYTE]
+             **** ERROR      65
+ 382   a366 ARRAY [KN LXOR xdat BYTE]
+             **** ERROR      65
+ 383   a367 ARRAY [KN LXOR other BYTE]
+             **** ERROR      65
+ 387   a371 ARRAY [KN LXOR dA BYTE]
+             **** ERROR      65
+ 388   a372 ARRAY [KN LXOR dB BYTE]
+             **** ERROR      65
+ 389   a373 ARRAY [KN LXOR dZ BYTE]
+             **** ERROR      65
+ 407   a391 ARRAY [SIZEOF REC LXOR xdat BYTE]
+             **** ERROR      65
+ 408   a392 ARRAY [SIZEOF REC LXOR other BYTE]
+             **** ERROR      65
+ 412   a396 ARRAY [SIZEOF REC LXOR dA BYTE]
+             **** ERROR      65
+ 413   a397 ARRAY [SIZEOF REC LXOR dB BYTE]
+             **** ERROR      65
+ 414   a398 ARRAY [SIZEOF REC LXOR dZ BYTE]
+             **** ERROR      65
+ 416   a400 ARRAY [xdat LXOR 0 BYTE]
+             **** ERROR      65
+ 417   a401 ARRAY [xdat LXOR 1 BYTE]
+             **** ERROR      65
+ 418   a402 ARRAY [xdat LXOR 5 BYTE]
+             **** ERROR      65
+ 419   a403 ARRAY [xdat LXOR -5 BYTE]
+             **** ERROR      65
+ 420   a404 ARRAY [xdat LXOR %7F BYTE]
+             **** ERROR      65
+ 421   a405 ARRAY [xdat LXOR %FF BYTE]
+             **** ERROR      65
+ 422   a406 ARRAY [xdat LXOR %7FFF BYTE]
+             **** ERROR      65
+ 423   a407 ARRAY [xdat LXOR %FFFF BYTE]
+             **** ERROR      65
+ 424   a408 ARRAY [xdat LXOR %8000 BYTE]
+             **** ERROR      65
+ 425   a409 ARRAY [xdat LXOR %12345678 BYTE]
+             **** ERROR      65
+ 426   a410 ARRAY [xdat LXOR %FFFFFFFF BYTE]
+             **** ERROR      65
+ 427   a411 ARRAY [xdat LXOR 'A' BYTE]
+             **** ERROR      65
+ 428   a412 ARRAY [xdat LXOR 'AB' BYTE]
+             **** ERROR      65
+ 429   a413 ARRAY [xdat LXOR K BYTE]
+             **** ERROR      65
+ 430   a414 ARRAY [xdat LXOR KN BYTE]
+             **** ERROR      65
+ 431   a415 ARRAY [xdat LXOR SIZEOF REC BYTE]
+             **** ERROR      65
+ 432   a416 ARRAY [xdat LXOR xdat BYTE]
+             **** ERROR      65
+ 433   a417 ARRAY [xdat LXOR other BYTE]
+             **** ERROR      65
+ 434   a418 ARRAY [xdat LXOR 33 BYTE]
+             **** ERROR      65
+ 435   a419 ARRAY [xdat LXOR 16 BYTE]
+             **** ERROR      65
+ 436   a420 ARRAY [xdat LXOR 32 BYTE]
+             **** ERROR      65
+ 437   a421 ARRAY [xdat LXOR dA BYTE]
+             **** ERROR      65
+ 438   a422 ARRAY [xdat LXOR dB BYTE]
+             **** ERROR      65
+ 439   a423 ARRAY [xdat LXOR dZ BYTE]
+             **** ERROR      65
+ 440   a424 ARRAY [xdat LXOR SIZEOF dB BYTE]
+             **** ERROR      65
+ 441   a425 ARRAY [other LXOR 0 BYTE]
+             **** ERROR      65
+ 442   a426 ARRAY [other LXOR 1 BYTE]
+             **** ERROR      65
+ 443   a427 ARRAY [other LXOR 5 BYTE]
+             **** ERROR      65
+ 444   a428 ARRAY [other LXOR -5 BYTE]
+             **** ERROR      65
+ 445   a429 ARRAY [other LXOR %7F BYTE]
+             **** ERROR      65
+ 446   a430 ARRAY [other LXOR %FF BYTE]
+             **** ERROR      65
+ 447   a431 ARRAY [other LXOR %7FFF BYTE]
+             **** ERROR      65
+ 448   a432 ARRAY [other LXOR %FFFF BYTE]
+             **** ERROR      65
+ 449   a433 ARRAY [other LXOR %8000 BYTE]
+             **** ERROR      65
+ 450   a434 ARRAY [other LXOR %12345678 BYTE]
+             **** ERROR      65
+ 451   a435 ARRAY [other LXOR %FFFFFFFF BYTE]
+             **** ERROR      65
+ 452   a436 ARRAY [other LXOR 'A' BYTE]
+             **** ERROR      65
+ 453   a437 ARRAY [other LXOR 'AB' BYTE]
+             **** ERROR      65
+ 454   a438 ARRAY [other LXOR K BYTE]
+             **** ERROR      65
+ 455   a439 ARRAY [other LXOR KN BYTE]
+             **** ERROR      65
+ 456   a440 ARRAY [other LXOR SIZEOF REC BYTE]
+             **** ERROR      65
+ 457   a441 ARRAY [other LXOR xdat BYTE]
+             **** ERROR      65
+ 458   a442 ARRAY [other LXOR other BYTE]
+             **** ERROR      65
+ 459   a443 ARRAY [other LXOR 33 BYTE]
+             **** ERROR      65
+ 460   a444 ARRAY [other LXOR 16 BYTE]
+             **** ERROR      65
+ 461   a445 ARRAY [other LXOR 32 BYTE]
+             **** ERROR      65
+ 462   a446 ARRAY [other LXOR dA BYTE]
+             **** ERROR      65
+ 463   a447 ARRAY [other LXOR dB BYTE]
+             **** ERROR      65
+ 464   a448 ARRAY [other LXOR dZ BYTE]
+             **** ERROR      65
+ 465   a449 ARRAY [other LXOR SIZEOF dB BYTE]
+             **** ERROR      65
+ 482   a466 ARRAY [33 LXOR xdat BYTE]
+             **** ERROR      65
+ 483   a467 ARRAY [33 LXOR other BYTE]
+             **** ERROR      65
+ 487   a471 ARRAY [33 LXOR dA BYTE]
+             **** ERROR      65
+ 488   a472 ARRAY [33 LXOR dB BYTE]
+             **** ERROR      65
+ 489   a473 ARRAY [33 LXOR dZ BYTE]
+             **** ERROR      65
+ 507   a491 ARRAY [16 LXOR xdat BYTE]
+             **** ERROR      65
+ 508   a492 ARRAY [16 LXOR other BYTE]
+             **** ERROR      65
+ 512   a496 ARRAY [16 LXOR dA BYTE]
+             **** ERROR      65
+ 513   a497 ARRAY [16 LXOR dB BYTE]
+             **** ERROR      65
+ 514   a498 ARRAY [16 LXOR dZ BYTE]
+             **** ERROR      65
+ 532   a516 ARRAY [32 LXOR xdat BYTE]
+             **** ERROR      65
+ 533   a517 ARRAY [32 LXOR other BYTE]
+             **** ERROR      65
+ 537   a521 ARRAY [32 LXOR dA BYTE]
+             **** ERROR      65
+ 538   a522 ARRAY [32 LXOR dB BYTE]
+             **** ERROR      65
+ 539   a523 ARRAY [32 LXOR dZ BYTE]
+             **** ERROR      65
+ 541   a525 ARRAY [dA LXOR 0 BYTE]
+             **** ERROR      65
+ 542   a526 ARRAY [dA LXOR 1 BYTE]
+             **** ERROR      65
+ 543   a527 ARRAY [dA LXOR 5 BYTE]
+             **** ERROR      65
+ 544   a528 ARRAY [dA LXOR -5 BYTE]
+             **** ERROR      65
+ 545   a529 ARRAY [dA LXOR %7F BYTE]
+             **** ERROR      65
+ 546   a530 ARRAY [dA LXOR %FF BYTE]
+             **** ERROR      65
+ 547   a531 ARRAY [dA LXOR %7FFF BYTE]
+             **** ERROR      65
+ 548   a532 ARRAY [dA LXOR %FFFF BYTE]
+             **** ERROR      65
+ 549   a533 ARRAY [dA LXOR %8000 BYTE]
+             **** ERROR      65
+ 550   a534 ARRAY [dA LXOR %12345678 BYTE]
+             **** ERROR      65
+ 551   a535 ARRAY [dA LXOR %FFFFFFFF BYTE]
+             **** ERROR      65
+ 552   a536 ARRAY [dA LXOR 'A' BYTE]
+             **** ERROR      65
+ 553   a537 ARRAY [dA LXOR 'AB' BYTE]
+             **** ERROR      65
+ 554   a538 ARRAY [dA LXOR K BYTE]
+             **** ERROR      65
+ 555   a539 ARRAY [dA LXOR KN BYTE]
+             **** ERROR      65
+ 556   a540 ARRAY [dA LXOR SIZEOF REC BYTE]
+             **** ERROR      65
+ 557   a541 ARRAY [dA LXOR xdat BYTE]
+             **** ERROR      65
+ 558   a542 ARRAY [dA LXOR other BYTE]
+             **** ERROR      65
+ 559   a543 ARRAY [dA LXOR 33 BYTE]
+             **** ERROR      65
+ 560   a544 ARRAY [dA LXOR 16 BYTE]
+             **** ERROR      65
+ 561   a545 ARRAY [dA LXOR 32 BYTE]
+             **** ERROR      65
+ 562   a546 ARRAY [dA LXOR dA BYTE]
+             **** ERROR      65
+ 563   a547 ARRAY [dA LXOR dB BYTE]
+             **** ERROR      65
+ 564   a548 ARRAY [dA LXOR dZ BYTE]
+             **** ERROR      65
+ 565   a549 ARRAY [dA LXOR SIZEOF dB BYTE]
+             **** ERROR      65
+ 566   a550 ARRAY [dB LXOR 0 BYTE]
+             **** ERROR      65
+ 567   a551 ARRAY [dB LXOR 1 BYTE]
+             **** ERROR      65
+ 568   a552 ARRAY [dB LXOR 5 BYTE]
+             **** ERROR      65
+ 569   a553 ARRAY [dB LXOR -5 BYTE]
+             **** ERROR      65
+ 570   a554 ARRAY [dB LXOR %7F BYTE]
+             **** ERROR      65
+ 571   a555 ARRAY [dB LXOR %FF BYTE]
+             **** ERROR      65
+ 572   a556 ARRAY [dB LXOR %7FFF BYTE]
+             **** ERROR      65
+ 573   a557 ARRAY [dB LXOR %FFFF BYTE]
+             **** ERROR      65
+ 574   a558 ARRAY [dB LXOR %8000 BYTE]
+             **** ERROR      65
+ 575   a559 ARRAY [dB LXOR %12345678 BYTE]
+             **** ERROR      65
+ 576   a560 ARRAY [dB LXOR %FFFFFFFF BYTE]
+             **** ERROR      65
+ 577   a561 ARRAY [dB LXOR 'A' BYTE]
+             **** ERROR      65
+ 578   a562 ARRAY [dB LXOR 'AB' BYTE]
+             **** ERROR      65
+ 579   a563 ARRAY [dB LXOR K BYTE]
+             **** ERROR      65
+ 580   a564 ARRAY [dB LXOR KN BYTE]
+             **** ERROR      65
+ 581   a565 ARRAY [dB LXOR SIZEOF REC BYTE]
+             **** ERROR      65
+ 582   a566 ARRAY [dB LXOR xdat BYTE]
+             **** ERROR      65
+ 583   a567 ARRAY [dB LXOR other BYTE]
+             **** ERROR      65
+ 584   a568 ARRAY [dB LXOR 33 BYTE]
+             **** ERROR      65
+ 585   a569 ARRAY [dB LXOR 16 BYTE]
+             **** ERROR      65
+ 586   a570 ARRAY [dB LXOR 32 BYTE]
+             **** ERROR      65
+ 587   a571 ARRAY [dB LXOR dA BYTE]
+             **** ERROR      65
+ 588   a572 ARRAY [dB LXOR dB BYTE]
+             **** ERROR      65
+ 589   a573 ARRAY [dB LXOR dZ BYTE]
+             **** ERROR      65
+ 590   a574 ARRAY [dB LXOR SIZEOF dB BYTE]
+             **** ERROR      65
+ 591   a575 ARRAY [dZ LXOR 0 BYTE]
+             **** ERROR      65
+ 592   a576 ARRAY [dZ LXOR 1 BYTE]
+             **** ERROR      65
+ 593   a577 ARRAY [dZ LXOR 5 BYTE]
+             **** ERROR      65
+ 594   a578 ARRAY [dZ LXOR -5 BYTE]
+             **** ERROR      65
+ 595   a579 ARRAY [dZ LXOR %7F BYTE]
+             **** ERROR      65
+ 596   a580 ARRAY [dZ LXOR %FF BYTE]
+             **** ERROR      65
+ 597   a581 ARRAY [dZ LXOR %7FFF BYTE]
+             **** ERROR      65
+ 598   a582 ARRAY [dZ LXOR %FFFF BYTE]
+             **** ERROR      65
+ 599   a583 ARRAY [dZ LXOR %8000 BYTE]
+             **** ERROR      65
+ 600   a584 ARRAY [dZ LXOR %12345678 BYTE]
+             **** ERROR      65
+ 601   a585 ARRAY [dZ LXOR %FFFFFFFF BYTE]
+             **** ERROR      65
+ 602   a586 ARRAY [dZ LXOR 'A' BYTE]
+             **** ERROR      65
+ 603   a587 ARRAY [dZ LXOR 'AB' BYTE]
+             **** ERROR      65
+ 604   a588 ARRAY [dZ LXOR K BYTE]
+             **** ERROR      65
+ 605   a589 ARRAY [dZ LXOR KN BYTE]
+             **** ERROR      65
+ 606   a590 ARRAY [dZ LXOR SIZEOF REC BYTE]
+             **** ERROR      65
+ 607   a591 ARRAY [dZ LXOR xdat BYTE]
+             **** ERROR      65
+ 608   a592 ARRAY [dZ LXOR other BYTE]
+             **** ERROR      65
+ 609   a593 ARRAY [dZ LXOR 33 BYTE]
+             **** ERROR      65
+ 610   a594 ARRAY [dZ LXOR 16 BYTE]
+             **** ERROR      65
+ 611   a595 ARRAY [dZ LXOR 32 BYTE]
+             **** ERROR      65
+ 612   a596 ARRAY [dZ LXOR dA BYTE]
+             **** ERROR      65
+ 613   a597 ARRAY [dZ LXOR dB BYTE]
+             **** ERROR      65
+ 614   a598 ARRAY [dZ LXOR dZ BYTE]
+             **** ERROR      65
+ 615   a599 ARRAY [dZ LXOR SIZEOF dB BYTE]
+             **** ERROR      65
+ 632   a616 ARRAY [SIZEOF dB LXOR xdat BYTE]
+             **** ERROR      65
+ 633   a617 ARRAY [SIZEOF dB LXOR other BYTE]
+             **** ERROR      65
+ 637   a621 ARRAY [SIZEOF dB LXOR dA BYTE]
+             **** ERROR      65
+ 638   a622 ARRAY [SIZEOF dB LXOR dB BYTE]
+             **** ERROR      65
+ 639   a623 ARRAY [SIZEOF dB LXOR dZ BYTE]
+             **** ERROR      65
+
+ 225 errors

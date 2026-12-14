@@ -1,0 +1,14 @@
+  19 	$IF K = 7 $THEN
+             **** ERROR      91
+  19 	$IF K = 7 $THEN
+             **** ERROR     185
+  19 	$IF K = 7 $THEN
+             **** ERROR     182
+  20 	$IF K > 8 $THEN
+             **** ERROR      91
+  20 	$IF K > 8 $THEN
+             **** ERROR     185
+  20 	$IF K > 8 $THEN
+             **** ERROR     182
+
+   6 errors

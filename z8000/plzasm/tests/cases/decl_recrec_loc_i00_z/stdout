@@ -1,0 +1,8 @@
+  17   var1 RECORD [r REC z BYTE] := [[1 2 3 4] 5]
+             **** ERROR      42
+  17   var1 RECORD [r REC z BYTE] := [[1 2 3 4] 5]
+             **** ERROR      70
+  20   ld r5,var1.r.w
+             **** ERROR      62
+
+   3 errors

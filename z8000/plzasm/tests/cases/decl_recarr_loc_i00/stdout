@@ -1,0 +1,6 @@
+  17   var1 RECORD [x WORD y ARRAY [2 WORD]] := [1 [2 3]]
+             **** ERROR     255/      0
+  17   var1 RECORD [x WORD y ARRAY [2 WORD]] := [1 [2 3]]
+             **** ERROR     255/      0
+
+   2 errors

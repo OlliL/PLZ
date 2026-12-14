@@ -1,0 +1,14 @@
+  13   a1 ARRAY 4 WORD
+             **** ERROR      43
+  13   a1 ARRAY 4 WORD
+             **** ERROR      65
+  14   a2 ARRAY (4 WORD)
+             **** ERROR      43
+  14   a2 ARRAY (4 WORD)
+             **** ERROR      42
+  15   r1 RECORD a WORD
+             **** ERROR      42
+  15   r1 RECORD a WORD
+             **** ERROR      43
+
+   6 errors

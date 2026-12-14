@@ -1,0 +1,4 @@
+  15   var1 BYTE := %7FFF
+             **** ERROR     120
+
+   1 error 

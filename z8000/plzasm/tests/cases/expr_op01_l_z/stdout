@@ -1,0 +1,162 @@
+  31   ldl rr4,#(0 - back)
+             **** ERROR     110
+  32   ldl rr4,#(0 - fwd)
+             **** ERROR     110
+  33   ldl rr4,#(0 - xdat)
+             **** ERROR     110
+  34   ldl rr4,#(0 - other)
+             **** ERROR     110
+  54   ldl rr4,#(1 - back)
+             **** ERROR     110
+  55   ldl rr4,#(1 - fwd)
+             **** ERROR     110
+  56   ldl rr4,#(1 - xdat)
+             **** ERROR     110
+  57   ldl rr4,#(1 - other)
+             **** ERROR     110
+  77   ldl rr4,#(5 - back)
+             **** ERROR     110
+  78   ldl rr4,#(5 - fwd)
+             **** ERROR     110
+  79   ldl rr4,#(5 - xdat)
+             **** ERROR     110
+  80   ldl rr4,#(5 - other)
+             **** ERROR     110
+ 100   ldl rr4,#(-5 - back)
+             **** ERROR     110
+ 101   ldl rr4,#(-5 - fwd)
+             **** ERROR     110
+ 102   ldl rr4,#(-5 - xdat)
+             **** ERROR     110
+ 103   ldl rr4,#(-5 - other)
+             **** ERROR     110
+ 123   ldl rr4,#(%7F - back)
+             **** ERROR     110
+ 124   ldl rr4,#(%7F - fwd)
+             **** ERROR     110
+ 125   ldl rr4,#(%7F - xdat)
+             **** ERROR     110
+ 126   ldl rr4,#(%7F - other)
+             **** ERROR     110
+ 146   ldl rr4,#(%FF - back)
+             **** ERROR     110
+ 147   ldl rr4,#(%FF - fwd)
+             **** ERROR     110
+ 148   ldl rr4,#(%FF - xdat)
+             **** ERROR     110
+ 149   ldl rr4,#(%FF - other)
+             **** ERROR     110
+ 169   ldl rr4,#(%7FFF - back)
+             **** ERROR     110
+ 170   ldl rr4,#(%7FFF - fwd)
+             **** ERROR     110
+ 171   ldl rr4,#(%7FFF - xdat)
+             **** ERROR     110
+ 172   ldl rr4,#(%7FFF - other)
+             **** ERROR     110
+ 192   ldl rr4,#(%FFFF - back)
+             **** ERROR     110
+ 193   ldl rr4,#(%FFFF - fwd)
+             **** ERROR     110
+ 194   ldl rr4,#(%FFFF - xdat)
+             **** ERROR     110
+ 195   ldl rr4,#(%FFFF - other)
+             **** ERROR     110
+ 215   ldl rr4,#(%8000 - back)
+             **** ERROR     110
+ 216   ldl rr4,#(%8000 - fwd)
+             **** ERROR     110
+ 217   ldl rr4,#(%8000 - xdat)
+             **** ERROR     110
+ 218   ldl rr4,#(%8000 - other)
+             **** ERROR     110
+ 238   ldl rr4,#(%12345678 - back)
+             **** ERROR     110
+ 239   ldl rr4,#(%12345678 - fwd)
+             **** ERROR     110
+ 240   ldl rr4,#(%12345678 - xdat)
+             **** ERROR     110
+ 241   ldl rr4,#(%12345678 - other)
+             **** ERROR     110
+ 261   ldl rr4,#(%FFFFFFFF - back)
+             **** ERROR     110
+ 262   ldl rr4,#(%FFFFFFFF - fwd)
+             **** ERROR     110
+ 263   ldl rr4,#(%FFFFFFFF - xdat)
+             **** ERROR     110
+ 264   ldl rr4,#(%FFFFFFFF - other)
+             **** ERROR     110
+ 284   ldl rr4,#('A' - back)
+             **** ERROR     110
+ 285   ldl rr4,#('A' - fwd)
+             **** ERROR     110
+ 286   ldl rr4,#('A' - xdat)
+             **** ERROR     110
+ 287   ldl rr4,#('A' - other)
+             **** ERROR     110
+ 307   ldl rr4,#('AB' - back)
+             **** ERROR     110
+ 308   ldl rr4,#('AB' - fwd)
+             **** ERROR     110
+ 309   ldl rr4,#('AB' - xdat)
+             **** ERROR     110
+ 310   ldl rr4,#('AB' - other)
+             **** ERROR     110
+ 330   ldl rr4,#(K - back)
+             **** ERROR     110
+ 331   ldl rr4,#(K - fwd)
+             **** ERROR     110
+ 332   ldl rr4,#(K - xdat)
+             **** ERROR     110
+ 333   ldl rr4,#(K - other)
+             **** ERROR     110
+ 353   ldl rr4,#(KN - back)
+             **** ERROR     110
+ 354   ldl rr4,#(KN - fwd)
+             **** ERROR     110
+ 355   ldl rr4,#(KN - xdat)
+             **** ERROR     110
+ 356   ldl rr4,#(KN - other)
+             **** ERROR     110
+ 376   ldl rr4,#(SIZEOF REC - back)
+             **** ERROR     110
+ 377   ldl rr4,#(SIZEOF REC - fwd)
+             **** ERROR     110
+ 378   ldl rr4,#(SIZEOF REC - xdat)
+             **** ERROR     110
+ 379   ldl rr4,#(SIZEOF REC - other)
+             **** ERROR     110
+ 445   ldl rr4,#(xdat - back)
+             **** ERROR     110
+ 446   ldl rr4,#(xdat - fwd)
+             **** ERROR     110
+ 447   ldl rr4,#(xdat - xdat)
+             **** ERROR     110
+ 448   ldl rr4,#(xdat - other)
+             **** ERROR     110
+ 491   ldl rr4,#(33 - back)
+             **** ERROR     110
+ 492   ldl rr4,#(33 - fwd)
+             **** ERROR     110
+ 493   ldl rr4,#(33 - xdat)
+             **** ERROR     110
+ 494   ldl rr4,#(33 - other)
+             **** ERROR     110
+ 514   ldl rr4,#(16 - back)
+             **** ERROR     110
+ 515   ldl rr4,#(16 - fwd)
+             **** ERROR     110
+ 516   ldl rr4,#(16 - xdat)
+             **** ERROR     110
+ 517   ldl rr4,#(16 - other)
+             **** ERROR     110
+ 537   ldl rr4,#(32 - back)
+             **** ERROR     110
+ 538   ldl rr4,#(32 - fwd)
+             **** ERROR     110
+ 539   ldl rr4,#(32 - xdat)
+             **** ERROR     110
+ 540   ldl rr4,#(32 - other)
+             **** ERROR     110
+
+  80 errors

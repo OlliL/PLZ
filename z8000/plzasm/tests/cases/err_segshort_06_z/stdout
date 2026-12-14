@@ -1,0 +1,6 @@
+  16   ldl rr4,|ext+%100|
+             **** ERROR     170
+  16   ldl rr4,|ext+%100|
+             **** ERROR      92
+
+   2 errors

@@ -1,0 +1,8 @@
+   5   C := B * B SHL 2
+             **** ERROR      62
+  10   var1 ARRAY [6 WORD] := [A B C D E F]
+             **** ERROR      42
+  10   var1 ARRAY [6 WORD] := [A B C D E F]
+             **** ERROR      62
+
+   3 errors

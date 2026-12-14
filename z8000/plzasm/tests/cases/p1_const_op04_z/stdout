@@ -1,0 +1,550 @@
+  28   c016 := 0 MOD xdat
+             **** ERROR     112
+  29   c017 := 0 MOD other
+             **** ERROR     112
+  33   c021 := 0 MOD dA
+             **** ERROR     112
+  34   c022 := 0 MOD dB
+             **** ERROR     112
+  35   c023 := 0 MOD dZ
+             **** ERROR     112
+  36   c024 := 0 MOD SIZEOF dB
+             **** ERROR     101
+  53   c041 := 1 MOD xdat
+             **** ERROR     112
+  54   c042 := 1 MOD other
+             **** ERROR     112
+  58   c046 := 1 MOD dA
+             **** ERROR     112
+  59   c047 := 1 MOD dB
+             **** ERROR     112
+  60   c048 := 1 MOD dZ
+             **** ERROR     112
+  61   c049 := 1 MOD SIZEOF dB
+             **** ERROR     101
+  78   c066 := 5 MOD xdat
+             **** ERROR     112
+  79   c067 := 5 MOD other
+             **** ERROR     112
+  83   c071 := 5 MOD dA
+             **** ERROR     112
+  84   c072 := 5 MOD dB
+             **** ERROR     112
+  85   c073 := 5 MOD dZ
+             **** ERROR     112
+  86   c074 := 5 MOD SIZEOF dB
+             **** ERROR     101
+ 103   c091 := -5 MOD xdat
+             **** ERROR     112
+ 104   c092 := -5 MOD other
+             **** ERROR     112
+ 108   c096 := -5 MOD dA
+             **** ERROR     112
+ 109   c097 := -5 MOD dB
+             **** ERROR     112
+ 110   c098 := -5 MOD dZ
+             **** ERROR     112
+ 111   c099 := -5 MOD SIZEOF dB
+             **** ERROR     101
+ 128   c116 := %7F MOD xdat
+             **** ERROR     112
+ 129   c117 := %7F MOD other
+             **** ERROR     112
+ 133   c121 := %7F MOD dA
+             **** ERROR     112
+ 134   c122 := %7F MOD dB
+             **** ERROR     112
+ 135   c123 := %7F MOD dZ
+             **** ERROR     112
+ 136   c124 := %7F MOD SIZEOF dB
+             **** ERROR     101
+ 153   c141 := %FF MOD xdat
+             **** ERROR     112
+ 154   c142 := %FF MOD other
+             **** ERROR     112
+ 158   c146 := %FF MOD dA
+             **** ERROR     112
+ 159   c147 := %FF MOD dB
+             **** ERROR     112
+ 160   c148 := %FF MOD dZ
+             **** ERROR     112
+ 161   c149 := %FF MOD SIZEOF dB
+             **** ERROR     101
+ 178   c166 := %7FFF MOD xdat
+             **** ERROR     112
+ 179   c167 := %7FFF MOD other
+             **** ERROR     112
+ 183   c171 := %7FFF MOD dA
+             **** ERROR     112
+ 184   c172 := %7FFF MOD dB
+             **** ERROR     112
+ 185   c173 := %7FFF MOD dZ
+             **** ERROR     112
+ 186   c174 := %7FFF MOD SIZEOF dB
+             **** ERROR     101
+ 203   c191 := %FFFF MOD xdat
+             **** ERROR     112
+ 204   c192 := %FFFF MOD other
+             **** ERROR     112
+ 208   c196 := %FFFF MOD dA
+             **** ERROR     112
+ 209   c197 := %FFFF MOD dB
+             **** ERROR     112
+ 210   c198 := %FFFF MOD dZ
+             **** ERROR     112
+ 211   c199 := %FFFF MOD SIZEOF dB
+             **** ERROR     101
+ 228   c216 := %8000 MOD xdat
+             **** ERROR     112
+ 229   c217 := %8000 MOD other
+             **** ERROR     112
+ 233   c221 := %8000 MOD dA
+             **** ERROR     112
+ 234   c222 := %8000 MOD dB
+             **** ERROR     112
+ 235   c223 := %8000 MOD dZ
+             **** ERROR     112
+ 236   c224 := %8000 MOD SIZEOF dB
+             **** ERROR     101
+ 253   c241 := %12345678 MOD xdat
+             **** ERROR     112
+ 254   c242 := %12345678 MOD other
+             **** ERROR     112
+ 258   c246 := %12345678 MOD dA
+             **** ERROR     112
+ 259   c247 := %12345678 MOD dB
+             **** ERROR     112
+ 260   c248 := %12345678 MOD dZ
+             **** ERROR     112
+ 261   c249 := %12345678 MOD SIZEOF dB
+             **** ERROR     101
+ 278   c266 := %FFFFFFFF MOD xdat
+             **** ERROR     112
+ 279   c267 := %FFFFFFFF MOD other
+             **** ERROR     112
+ 283   c271 := %FFFFFFFF MOD dA
+             **** ERROR     112
+ 284   c272 := %FFFFFFFF MOD dB
+             **** ERROR     112
+ 285   c273 := %FFFFFFFF MOD dZ
+             **** ERROR     112
+ 286   c274 := %FFFFFFFF MOD SIZEOF dB
+             **** ERROR     101
+ 303   c291 := 'A' MOD xdat
+             **** ERROR     112
+ 304   c292 := 'A' MOD other
+             **** ERROR     112
+ 308   c296 := 'A' MOD dA
+             **** ERROR     112
+ 309   c297 := 'A' MOD dB
+             **** ERROR     112
+ 310   c298 := 'A' MOD dZ
+             **** ERROR     112
+ 311   c299 := 'A' MOD SIZEOF dB
+             **** ERROR     101
+ 328   c316 := 'AB' MOD xdat
+             **** ERROR     112
+ 329   c317 := 'AB' MOD other
+             **** ERROR     112
+ 333   c321 := 'AB' MOD dA
+             **** ERROR     112
+ 334   c322 := 'AB' MOD dB
+             **** ERROR     112
+ 335   c323 := 'AB' MOD dZ
+             **** ERROR     112
+ 336   c324 := 'AB' MOD SIZEOF dB
+             **** ERROR     101
+ 353   c341 := K MOD xdat
+             **** ERROR     112
+ 354   c342 := K MOD other
+             **** ERROR     112
+ 358   c346 := K MOD dA
+             **** ERROR     112
+ 359   c347 := K MOD dB
+             **** ERROR     112
+ 360   c348 := K MOD dZ
+             **** ERROR     112
+ 361   c349 := K MOD SIZEOF dB
+             **** ERROR     101
+ 378   c366 := KN MOD xdat
+             **** ERROR     112
+ 379   c367 := KN MOD other
+             **** ERROR     112
+ 383   c371 := KN MOD dA
+             **** ERROR     112
+ 384   c372 := KN MOD dB
+             **** ERROR     112
+ 385   c373 := KN MOD dZ
+             **** ERROR     112
+ 386   c374 := KN MOD SIZEOF dB
+             **** ERROR     101
+ 403   c391 := SIZEOF REC MOD xdat
+             **** ERROR     112
+ 404   c392 := SIZEOF REC MOD other
+             **** ERROR     112
+ 408   c396 := SIZEOF REC MOD dA
+             **** ERROR     112
+ 409   c397 := SIZEOF REC MOD dB
+             **** ERROR     112
+ 410   c398 := SIZEOF REC MOD dZ
+             **** ERROR     112
+ 411   c399 := SIZEOF REC MOD SIZEOF dB
+             **** ERROR     101
+ 412   c400 := xdat MOD 0
+             **** ERROR     112
+ 413   c401 := xdat MOD 1
+             **** ERROR     112
+ 414   c402 := xdat MOD 5
+             **** ERROR     112
+ 415   c403 := xdat MOD -5
+             **** ERROR     112
+ 416   c404 := xdat MOD %7F
+             **** ERROR     112
+ 417   c405 := xdat MOD %FF
+             **** ERROR     112
+ 418   c406 := xdat MOD %7FFF
+             **** ERROR     112
+ 419   c407 := xdat MOD %FFFF
+             **** ERROR     112
+ 420   c408 := xdat MOD %8000
+             **** ERROR     112
+ 421   c409 := xdat MOD %12345678
+             **** ERROR     112
+ 422   c410 := xdat MOD %FFFFFFFF
+             **** ERROR     112
+ 423   c411 := xdat MOD 'A'
+             **** ERROR     112
+ 424   c412 := xdat MOD 'AB'
+             **** ERROR     112
+ 425   c413 := xdat MOD K
+             **** ERROR     112
+ 426   c414 := xdat MOD KN
+             **** ERROR     112
+ 427   c415 := xdat MOD SIZEOF REC
+             **** ERROR     112
+ 428   c416 := xdat MOD xdat
+             **** ERROR     112
+ 429   c417 := xdat MOD other
+             **** ERROR     112
+ 430   c418 := xdat MOD 33
+             **** ERROR     112
+ 431   c419 := xdat MOD 16
+             **** ERROR     112
+ 432   c420 := xdat MOD 32
+             **** ERROR     112
+ 433   c421 := xdat MOD dA
+             **** ERROR     112
+ 434   c422 := xdat MOD dB
+             **** ERROR     112
+ 435   c423 := xdat MOD dZ
+             **** ERROR     112
+ 436   c424 := xdat MOD SIZEOF dB
+             **** ERROR     101
+ 436   c424 := xdat MOD SIZEOF dB
+             **** ERROR     112
+ 437   c425 := other MOD 0
+             **** ERROR     112
+ 438   c426 := other MOD 1
+             **** ERROR     112
+ 439   c427 := other MOD 5
+             **** ERROR     112
+ 440   c428 := other MOD -5
+             **** ERROR     112
+ 441   c429 := other MOD %7F
+             **** ERROR     112
+ 442   c430 := other MOD %FF
+             **** ERROR     112
+ 443   c431 := other MOD %7FFF
+             **** ERROR     112
+ 444   c432 := other MOD %FFFF
+             **** ERROR     112
+ 445   c433 := other MOD %8000
+             **** ERROR     112
+ 446   c434 := other MOD %12345678
+             **** ERROR     112
+ 447   c435 := other MOD %FFFFFFFF
+             **** ERROR     112
+ 448   c436 := other MOD 'A'
+             **** ERROR     112
+ 449   c437 := other MOD 'AB'
+             **** ERROR     112
+ 450   c438 := other MOD K
+             **** ERROR     112
+ 451   c439 := other MOD KN
+             **** ERROR     112
+ 452   c440 := other MOD SIZEOF REC
+             **** ERROR     112
+ 453   c441 := other MOD xdat
+             **** ERROR     112
+ 454   c442 := other MOD other
+             **** ERROR     112
+ 455   c443 := other MOD 33
+             **** ERROR     112
+ 456   c444 := other MOD 16
+             **** ERROR     112
+ 457   c445 := other MOD 32
+             **** ERROR     112
+ 458   c446 := other MOD dA
+             **** ERROR     112
+ 459   c447 := other MOD dB
+             **** ERROR     112
+ 460   c448 := other MOD dZ
+             **** ERROR     112
+ 461   c449 := other MOD SIZEOF dB
+             **** ERROR     101
+ 461   c449 := other MOD SIZEOF dB
+             **** ERROR     112
+ 478   c466 := 33 MOD xdat
+             **** ERROR     112
+ 479   c467 := 33 MOD other
+             **** ERROR     112
+ 483   c471 := 33 MOD dA
+             **** ERROR     112
+ 484   c472 := 33 MOD dB
+             **** ERROR     112
+ 485   c473 := 33 MOD dZ
+             **** ERROR     112
+ 486   c474 := 33 MOD SIZEOF dB
+             **** ERROR     101
+ 503   c491 := 16 MOD xdat
+             **** ERROR     112
+ 504   c492 := 16 MOD other
+             **** ERROR     112
+ 508   c496 := 16 MOD dA
+             **** ERROR     112
+ 509   c497 := 16 MOD dB
+             **** ERROR     112
+ 510   c498 := 16 MOD dZ
+             **** ERROR     112
+ 511   c499 := 16 MOD SIZEOF dB
+             **** ERROR     101
+ 528   c516 := 32 MOD xdat
+             **** ERROR     112
+ 529   c517 := 32 MOD other
+             **** ERROR     112
+ 533   c521 := 32 MOD dA
+             **** ERROR     112
+ 534   c522 := 32 MOD dB
+             **** ERROR     112
+ 535   c523 := 32 MOD dZ
+             **** ERROR     112
+ 536   c524 := 32 MOD SIZEOF dB
+             **** ERROR     101
+ 537   c525 := dA MOD 0
+             **** ERROR     112
+ 538   c526 := dA MOD 1
+             **** ERROR     112
+ 539   c527 := dA MOD 5
+             **** ERROR     112
+ 540   c528 := dA MOD -5
+             **** ERROR     112
+ 541   c529 := dA MOD %7F
+             **** ERROR     112
+ 542   c530 := dA MOD %FF
+             **** ERROR     112
+ 543   c531 := dA MOD %7FFF
+             **** ERROR     112
+ 544   c532 := dA MOD %FFFF
+             **** ERROR     112
+ 545   c533 := dA MOD %8000
+             **** ERROR     112
+ 546   c534 := dA MOD %12345678
+             **** ERROR     112
+ 547   c535 := dA MOD %FFFFFFFF
+             **** ERROR     112
+ 548   c536 := dA MOD 'A'
+             **** ERROR     112
+ 549   c537 := dA MOD 'AB'
+             **** ERROR     112
+ 550   c538 := dA MOD K
+             **** ERROR     112
+ 551   c539 := dA MOD KN
+             **** ERROR     112
+ 552   c540 := dA MOD SIZEOF REC
+             **** ERROR     112
+ 553   c541 := dA MOD xdat
+             **** ERROR     112
+ 554   c542 := dA MOD other
+             **** ERROR     112
+ 555   c543 := dA MOD 33
+             **** ERROR     112
+ 556   c544 := dA MOD 16
+             **** ERROR     112
+ 557   c545 := dA MOD 32
+             **** ERROR     112
+ 558   c546 := dA MOD dA
+             **** ERROR     112
+ 559   c547 := dA MOD dB
+             **** ERROR     112
+ 560   c548 := dA MOD dZ
+             **** ERROR     112
+ 561   c549 := dA MOD SIZEOF dB
+             **** ERROR     101
+ 561   c549 := dA MOD SIZEOF dB
+             **** ERROR     112
+ 562   c550 := dB MOD 0
+             **** ERROR     112
+ 563   c551 := dB MOD 1
+             **** ERROR     112
+ 564   c552 := dB MOD 5
+             **** ERROR     112
+ 565   c553 := dB MOD -5
+             **** ERROR     112
+ 566   c554 := dB MOD %7F
+             **** ERROR     112
+ 567   c555 := dB MOD %FF
+             **** ERROR     112
+ 568   c556 := dB MOD %7FFF
+             **** ERROR     112
+ 569   c557 := dB MOD %FFFF
+             **** ERROR     112
+ 570   c558 := dB MOD %8000
+             **** ERROR     112
+ 571   c559 := dB MOD %12345678
+             **** ERROR     112
+ 572   c560 := dB MOD %FFFFFFFF
+             **** ERROR     112
+ 573   c561 := dB MOD 'A'
+             **** ERROR     112
+ 574   c562 := dB MOD 'AB'
+             **** ERROR     112
+ 575   c563 := dB MOD K
+             **** ERROR     112
+ 576   c564 := dB MOD KN
+             **** ERROR     112
+ 577   c565 := dB MOD SIZEOF REC
+             **** ERROR     112
+ 578   c566 := dB MOD xdat
+             **** ERROR     112
+ 579   c567 := dB MOD other
+             **** ERROR     112
+ 580   c568 := dB MOD 33
+             **** ERROR     112
+ 581   c569 := dB MOD 16
+             **** ERROR     112
+ 582   c570 := dB MOD 32
+             **** ERROR     112
+ 583   c571 := dB MOD dA
+             **** ERROR     112
+ 584   c572 := dB MOD dB
+             **** ERROR     112
+ 585   c573 := dB MOD dZ
+             **** ERROR     112
+ 586   c574 := dB MOD SIZEOF dB
+             **** ERROR     101
+ 586   c574 := dB MOD SIZEOF dB
+             **** ERROR     112
+ 587   c575 := dZ MOD 0
+             **** ERROR     112
+ 588   c576 := dZ MOD 1
+             **** ERROR     112
+ 589   c577 := dZ MOD 5
+             **** ERROR     112
+ 590   c578 := dZ MOD -5
+             **** ERROR     112
+ 591   c579 := dZ MOD %7F
+             **** ERROR     112
+ 592   c580 := dZ MOD %FF
+             **** ERROR     112
+ 593   c581 := dZ MOD %7FFF
+             **** ERROR     112
+ 594   c582 := dZ MOD %FFFF
+             **** ERROR     112
+ 595   c583 := dZ MOD %8000
+             **** ERROR     112
+ 596   c584 := dZ MOD %12345678
+             **** ERROR     112
+ 597   c585 := dZ MOD %FFFFFFFF
+             **** ERROR     112
+ 598   c586 := dZ MOD 'A'
+             **** ERROR     112
+ 599   c587 := dZ MOD 'AB'
+             **** ERROR     112
+ 600   c588 := dZ MOD K
+             **** ERROR     112
+ 601   c589 := dZ MOD KN
+             **** ERROR     112
+ 602   c590 := dZ MOD SIZEOF REC
+             **** ERROR     112
+ 603   c591 := dZ MOD xdat
+             **** ERROR     112
+ 604   c592 := dZ MOD other
+             **** ERROR     112
+ 605   c593 := dZ MOD 33
+             **** ERROR     112
+ 606   c594 := dZ MOD 16
+             **** ERROR     112
+ 607   c595 := dZ MOD 32
+             **** ERROR     112
+ 608   c596 := dZ MOD dA
+             **** ERROR     112
+ 609   c597 := dZ MOD dB
+             **** ERROR     112
+ 610   c598 := dZ MOD dZ
+             **** ERROR     112
+ 611   c599 := dZ MOD SIZEOF dB
+             **** ERROR     101
+ 611   c599 := dZ MOD SIZEOF dB
+             **** ERROR     112
+ 612   c600 := SIZEOF dB MOD 0
+             **** ERROR     101
+ 613   c601 := SIZEOF dB MOD 1
+             **** ERROR     101
+ 614   c602 := SIZEOF dB MOD 5
+             **** ERROR     101
+ 615   c603 := SIZEOF dB MOD -5
+             **** ERROR     101
+ 616   c604 := SIZEOF dB MOD %7F
+             **** ERROR     101
+ 617   c605 := SIZEOF dB MOD %FF
+             **** ERROR     101
+ 618   c606 := SIZEOF dB MOD %7FFF
+             **** ERROR     101
+ 619   c607 := SIZEOF dB MOD %FFFF
+             **** ERROR     101
+ 620   c608 := SIZEOF dB MOD %8000
+             **** ERROR     101
+ 621   c609 := SIZEOF dB MOD %12345678
+             **** ERROR     101
+ 622   c610 := SIZEOF dB MOD %FFFFFFFF
+             **** ERROR     101
+ 623   c611 := SIZEOF dB MOD 'A'
+             **** ERROR     101
+ 624   c612 := SIZEOF dB MOD 'AB'
+             **** ERROR     101
+ 625   c613 := SIZEOF dB MOD K
+             **** ERROR     101
+ 626   c614 := SIZEOF dB MOD KN
+             **** ERROR     101
+ 627   c615 := SIZEOF dB MOD SIZEOF REC
+             **** ERROR     101
+ 628   c616 := SIZEOF dB MOD xdat
+             **** ERROR     101
+ 628   c616 := SIZEOF dB MOD xdat
+             **** ERROR     112
+ 629   c617 := SIZEOF dB MOD other
+             **** ERROR     101
+ 629   c617 := SIZEOF dB MOD other
+             **** ERROR     112
+ 630   c618 := SIZEOF dB MOD 33
+             **** ERROR     101
+ 631   c619 := SIZEOF dB MOD 16
+             **** ERROR     101
+ 632   c620 := SIZEOF dB MOD 32
+             **** ERROR     101
+ 633   c621 := SIZEOF dB MOD dA
+             **** ERROR     101
+ 633   c621 := SIZEOF dB MOD dA
+             **** ERROR     112
+ 634   c622 := SIZEOF dB MOD dB
+             **** ERROR     101
+ 634   c622 := SIZEOF dB MOD dB
+             **** ERROR     112
+ 635   c623 := SIZEOF dB MOD dZ
+             **** ERROR     101
+ 635   c623 := SIZEOF dB MOD dZ
+             **** ERROR     112
+ 636   c624 := SIZEOF dB MOD SIZEOF dB
+             **** ERROR     101
+
+ 274 errors

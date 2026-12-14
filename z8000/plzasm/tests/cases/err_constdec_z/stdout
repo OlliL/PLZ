@@ -1,0 +1,10 @@
+  14   c1 := ext
+             **** ERROR     112
+  15   c2 := fwdl
+             **** ERROR     112
+  16   c3 WORD
+             **** ERROR      44
+  16   c3 WORD
+             **** ERROR      62
+
+   4 errors

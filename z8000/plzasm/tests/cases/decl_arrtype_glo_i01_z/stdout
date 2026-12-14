@@ -1,0 +1,6 @@
+  15   var1 ARR := [1 2 ...]
+             **** ERROR      42
+  15   var1 ARR := [1 2 ...]
+             **** ERROR      62
+
+   2 errors

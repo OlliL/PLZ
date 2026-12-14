@@ -1,0 +1,14 @@
+t MODULE
+CONSTANT
+K := 7
+EXTERNAL
+ext WORD
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	$DATA
+	nop
+	$CODE
+	nop
+END tproc
+END t

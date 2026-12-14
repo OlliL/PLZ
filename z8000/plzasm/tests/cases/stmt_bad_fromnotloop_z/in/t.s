@@ -1,0 +1,10 @@
+t MODULE
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	lab:
+	DO
+	EXIT FROM lab
+	OD
+END tproc
+END t

@@ -1,0 +1,158 @@
+t MODULE
+CONSTANT
+  K := 7
+  KN := -3
+TYPE
+  REC RECORD [a b BYTE w WORD l LONG]
+EXTERNAL
+  xdat WORD
+GLOBAL
+  other WORD
+GLOBAL
+tproc PROCEDURE
+ENTRY
+back:
+  ld r5,back
+  ld r5,back(r3)
+  ld r5,#back
+  jp back
+  lda r5,back
+  ld r5,back+2
+  ld r5,back+2(r3)
+  ld r5,#back+2
+  jp back+2
+  lda r5,back+2
+  ld r5,back-2
+  ld r5,back-2(r3)
+  ld r5,#back-2
+  jp back-2
+  lda r5,back-2
+  ld r5,back+fwd-back
+  ld r5,back+fwd-back(r3)
+  ld r5,#back+fwd-back
+  jp back+fwd-back
+  lda r5,back+fwd-back
+  ld r5,back-back+fwd
+  ld r5,back-back+fwd(r3)
+  ld r5,#back-back+fwd
+  jp back-back+fwd
+  lda r5,back-back+fwd
+  ld r5,back*2
+  ld r5,back*2(r3)
+  ld r5,#back*2
+  jp back*2
+  lda r5,back*2
+  ld r5,back+%10000
+  ld r5,back+%10000(r3)
+  ld r5,#back+%10000
+  jp back+%10000
+  lda r5,back+%10000
+  ld r5,fwd
+  ld r5,fwd(r3)
+  ld r5,#fwd
+  jp fwd
+  lda r5,fwd
+  ld r5,fwd+2
+  ld r5,fwd+2(r3)
+  ld r5,#fwd+2
+  jp fwd+2
+  lda r5,fwd+2
+  ld r5,fwd-2
+  ld r5,fwd-2(r3)
+  ld r5,#fwd-2
+  jp fwd-2
+  lda r5,fwd-2
+  ld r5,fwd+fwd-back
+  ld r5,fwd+fwd-back(r3)
+  ld r5,#fwd+fwd-back
+  jp fwd+fwd-back
+  lda r5,fwd+fwd-back
+  ld r5,fwd-back+fwd
+  ld r5,fwd-back+fwd(r3)
+  ld r5,#fwd-back+fwd
+  jp fwd-back+fwd
+  lda r5,fwd-back+fwd
+  ld r5,fwd*2
+  ld r5,fwd*2(r3)
+  ld r5,#fwd*2
+  jp fwd*2
+  lda r5,fwd*2
+  ld r5,fwd+%10000
+  ld r5,fwd+%10000(r3)
+  ld r5,#fwd+%10000
+  jp fwd+%10000
+  lda r5,fwd+%10000
+  ld r5,xdat
+  ld r5,xdat(r3)
+  ld r5,#xdat
+  jp xdat
+  lda r5,xdat
+  ld r5,xdat+2
+  ld r5,xdat+2(r3)
+  ld r5,#xdat+2
+  jp xdat+2
+  lda r5,xdat+2
+  ld r5,xdat-2
+  ld r5,xdat-2(r3)
+  ld r5,#xdat-2
+  jp xdat-2
+  lda r5,xdat-2
+  ld r5,xdat+fwd-back
+  ld r5,xdat+fwd-back(r3)
+  ld r5,#xdat+fwd-back
+  jp xdat+fwd-back
+  lda r5,xdat+fwd-back
+  ld r5,xdat-back+fwd
+  ld r5,xdat-back+fwd(r3)
+  ld r5,#xdat-back+fwd
+  jp xdat-back+fwd
+  lda r5,xdat-back+fwd
+  ld r5,xdat*2
+  ld r5,xdat*2(r3)
+  ld r5,#xdat*2
+  jp xdat*2
+  lda r5,xdat*2
+  ld r5,xdat+%10000
+  ld r5,xdat+%10000(r3)
+  ld r5,#xdat+%10000
+  jp xdat+%10000
+  lda r5,xdat+%10000
+  ld r5,other
+  ld r5,other(r3)
+  ld r5,#other
+  jp other
+  lda r5,other
+  ld r5,other+2
+  ld r5,other+2(r3)
+  ld r5,#other+2
+  jp other+2
+  lda r5,other+2
+  ld r5,other-2
+  ld r5,other-2(r3)
+  ld r5,#other-2
+  jp other-2
+  lda r5,other-2
+  ld r5,other+fwd-back
+  ld r5,other+fwd-back(r3)
+  ld r5,#other+fwd-back
+  jp other+fwd-back
+  lda r5,other+fwd-back
+  ld r5,other-back+fwd
+  ld r5,other-back+fwd(r3)
+  ld r5,#other-back+fwd
+  jp other-back+fwd
+  lda r5,other-back+fwd
+  ld r5,other*2
+  ld r5,other*2(r3)
+  ld r5,#other*2
+  jp other*2
+  lda r5,other*2
+  ld r5,other+%10000
+  ld r5,other+%10000(r3)
+  ld r5,#other+%10000
+  jp other+%10000
+  lda r5,other+%10000
+fwd:
+  ret
+END tproc
+END t

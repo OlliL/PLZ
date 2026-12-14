@@ -1,0 +1,162 @@
+  31   ld r5,#(0 - back)
+             **** ERROR     110
+  32   ld r5,#(0 - fwd)
+             **** ERROR     110
+  33   ld r5,#(0 - xdat)
+             **** ERROR     110
+  34   ld r5,#(0 - other)
+             **** ERROR     110
+  54   ld r5,#(1 - back)
+             **** ERROR     110
+  55   ld r5,#(1 - fwd)
+             **** ERROR     110
+  56   ld r5,#(1 - xdat)
+             **** ERROR     110
+  57   ld r5,#(1 - other)
+             **** ERROR     110
+  77   ld r5,#(5 - back)
+             **** ERROR     110
+  78   ld r5,#(5 - fwd)
+             **** ERROR     110
+  79   ld r5,#(5 - xdat)
+             **** ERROR     110
+  80   ld r5,#(5 - other)
+             **** ERROR     110
+ 100   ld r5,#(-5 - back)
+             **** ERROR     110
+ 101   ld r5,#(-5 - fwd)
+             **** ERROR     110
+ 102   ld r5,#(-5 - xdat)
+             **** ERROR     110
+ 103   ld r5,#(-5 - other)
+             **** ERROR     110
+ 123   ld r5,#(%7F - back)
+             **** ERROR     110
+ 124   ld r5,#(%7F - fwd)
+             **** ERROR     110
+ 125   ld r5,#(%7F - xdat)
+             **** ERROR     110
+ 126   ld r5,#(%7F - other)
+             **** ERROR     110
+ 146   ld r5,#(%FF - back)
+             **** ERROR     110
+ 147   ld r5,#(%FF - fwd)
+             **** ERROR     110
+ 148   ld r5,#(%FF - xdat)
+             **** ERROR     110
+ 149   ld r5,#(%FF - other)
+             **** ERROR     110
+ 169   ld r5,#(%7FFF - back)
+             **** ERROR     110
+ 170   ld r5,#(%7FFF - fwd)
+             **** ERROR     110
+ 171   ld r5,#(%7FFF - xdat)
+             **** ERROR     110
+ 172   ld r5,#(%7FFF - other)
+             **** ERROR     110
+ 192   ld r5,#(%FFFF - back)
+             **** ERROR     110
+ 193   ld r5,#(%FFFF - fwd)
+             **** ERROR     110
+ 194   ld r5,#(%FFFF - xdat)
+             **** ERROR     110
+ 195   ld r5,#(%FFFF - other)
+             **** ERROR     110
+ 215   ld r5,#(%8000 - back)
+             **** ERROR     110
+ 216   ld r5,#(%8000 - fwd)
+             **** ERROR     110
+ 217   ld r5,#(%8000 - xdat)
+             **** ERROR     110
+ 218   ld r5,#(%8000 - other)
+             **** ERROR     110
+ 238   ld r5,#(%12345678 - back)
+             **** ERROR     110
+ 239   ld r5,#(%12345678 - fwd)
+             **** ERROR     110
+ 240   ld r5,#(%12345678 - xdat)
+             **** ERROR     110
+ 241   ld r5,#(%12345678 - other)
+             **** ERROR     110
+ 261   ld r5,#(%FFFFFFFF - back)
+             **** ERROR     110
+ 262   ld r5,#(%FFFFFFFF - fwd)
+             **** ERROR     110
+ 263   ld r5,#(%FFFFFFFF - xdat)
+             **** ERROR     110
+ 264   ld r5,#(%FFFFFFFF - other)
+             **** ERROR     110
+ 284   ld r5,#('A' - back)
+             **** ERROR     110
+ 285   ld r5,#('A' - fwd)
+             **** ERROR     110
+ 286   ld r5,#('A' - xdat)
+             **** ERROR     110
+ 287   ld r5,#('A' - other)
+             **** ERROR     110
+ 307   ld r5,#('AB' - back)
+             **** ERROR     110
+ 308   ld r5,#('AB' - fwd)
+             **** ERROR     110
+ 309   ld r5,#('AB' - xdat)
+             **** ERROR     110
+ 310   ld r5,#('AB' - other)
+             **** ERROR     110
+ 330   ld r5,#(K - back)
+             **** ERROR     110
+ 331   ld r5,#(K - fwd)
+             **** ERROR     110
+ 332   ld r5,#(K - xdat)
+             **** ERROR     110
+ 333   ld r5,#(K - other)
+             **** ERROR     110
+ 353   ld r5,#(KN - back)
+             **** ERROR     110
+ 354   ld r5,#(KN - fwd)
+             **** ERROR     110
+ 355   ld r5,#(KN - xdat)
+             **** ERROR     110
+ 356   ld r5,#(KN - other)
+             **** ERROR     110
+ 376   ld r5,#(SIZEOF REC - back)
+             **** ERROR     110
+ 377   ld r5,#(SIZEOF REC - fwd)
+             **** ERROR     110
+ 378   ld r5,#(SIZEOF REC - xdat)
+             **** ERROR     110
+ 379   ld r5,#(SIZEOF REC - other)
+             **** ERROR     110
+ 445   ld r5,#(xdat - back)
+             **** ERROR     110
+ 446   ld r5,#(xdat - fwd)
+             **** ERROR     110
+ 447   ld r5,#(xdat - xdat)
+             **** ERROR     110
+ 448   ld r5,#(xdat - other)
+             **** ERROR     110
+ 491   ld r5,#(33 - back)
+             **** ERROR     110
+ 492   ld r5,#(33 - fwd)
+             **** ERROR     110
+ 493   ld r5,#(33 - xdat)
+             **** ERROR     110
+ 494   ld r5,#(33 - other)
+             **** ERROR     110
+ 514   ld r5,#(16 - back)
+             **** ERROR     110
+ 515   ld r5,#(16 - fwd)
+             **** ERROR     110
+ 516   ld r5,#(16 - xdat)
+             **** ERROR     110
+ 517   ld r5,#(16 - other)
+             **** ERROR     110
+ 537   ld r5,#(32 - back)
+             **** ERROR     110
+ 538   ld r5,#(32 - fwd)
+             **** ERROR     110
+ 539   ld r5,#(32 - xdat)
+             **** ERROR     110
+ 540   ld r5,#(32 - other)
+             **** ERROR     110
+
+  80 errors

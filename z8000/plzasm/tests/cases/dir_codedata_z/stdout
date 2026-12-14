@@ -1,0 +1,8 @@
+  10 	nop
+             **** ERROR      62
+  14 END t
+             **** ERROR       4
+  14 END t
+             **** ERROR       5
+
+   3 errors

@@ -1,0 +1,62 @@
+  28   u016 := -xdat
+             **** ERROR     112
+  29   u017 := -other
+             **** ERROR     112
+  33   u021 := -dA
+             **** ERROR     112
+  34   u022 := -dB
+             **** ERROR     112
+  35   u023 := -dZ
+             **** ERROR     112
+  36   u024 := -SIZEOF dB
+             **** ERROR     101
+  53   u041 := +xdat
+             **** ERROR     112
+  54   u042 := +other
+             **** ERROR     112
+  58   u046 := +dA
+             **** ERROR     112
+  59   u047 := +dB
+             **** ERROR     112
+  60   u048 := +dZ
+             **** ERROR     112
+  61   u049 := +SIZEOF dB
+             **** ERROR     101
+  78   u066 := LNOT xdat
+             **** ERROR     112
+  79   u067 := LNOT other
+             **** ERROR     112
+  83   u071 := LNOT dA
+             **** ERROR     112
+  84   u072 := LNOT dB
+             **** ERROR     112
+  85   u073 := LNOT dZ
+             **** ERROR     112
+  86   u074 := LNOT SIZEOF dB
+             **** ERROR     101
+ 103   u091 := - -xdat
+             **** ERROR     112
+ 104   u092 := - -other
+             **** ERROR     112
+ 108   u096 := - -dA
+             **** ERROR     112
+ 109   u097 := - -dB
+             **** ERROR     112
+ 110   u098 := - -dZ
+             **** ERROR     112
+ 111   u099 := - -SIZEOF dB
+             **** ERROR     101
+ 128   u116 := LNOT LNOT xdat
+             **** ERROR     112
+ 129   u117 := LNOT LNOT other
+             **** ERROR     112
+ 133   u121 := LNOT LNOT dA
+             **** ERROR     112
+ 134   u122 := LNOT LNOT dB
+             **** ERROR     112
+ 135   u123 := LNOT LNOT dZ
+             **** ERROR     112
+ 136   u124 := LNOT LNOT SIZEOF dB
+             **** ERROR     101
+
+  30 errors

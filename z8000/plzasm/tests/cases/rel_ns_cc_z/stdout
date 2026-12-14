@@ -1,0 +1,22 @@
+   6 	jr f,lab
+             **** ERROR      91
+  17 	jr t,lab
+             **** ERROR      91
+  28 	jpr f,lab
+             **** ERROR      50
+  28 	jpr f,lab
+             **** ERROR      91
+  39 	jpr t,lab
+             **** ERROR      50
+  39 	jpr t,lab
+             **** ERROR      91
+  50 	jp f,lab
+             **** ERROR      91
+  61 	jp t,lab
+             **** ERROR      91
+  72 	jp f,@r4
+             **** ERROR      91
+  83 	jp t,@r4
+             **** ERROR      91
+
+  10 errors

@@ -1,0 +1,98 @@
+  21   ldb rl5,#(-%7FFF)
+             **** ERROR     120
+  23   ldb rl5,#(-%8000)
+             **** ERROR     120
+  24   ldb rl5,#(-%12345678)
+             **** ERROR     120
+  27   ldb rl5,#(-'AB')
+             **** ERROR     120
+  31   ldb rl5,#(-back)
+             **** ERROR     110
+  32   ldb rl5,#(-fwd)
+             **** ERROR     110
+  33   ldb rl5,#(-xdat)
+             **** ERROR     110
+  34   ldb rl5,#(-other)
+             **** ERROR     110
+  44   ldb rl5,#(+%7FFF)
+             **** ERROR     120
+  46   ldb rl5,#(+%8000)
+             **** ERROR     120
+  47   ldb rl5,#(+%12345678)
+             **** ERROR     120
+  50   ldb rl5,#(+'AB')
+             **** ERROR     120
+  54   ldb rl5,#(+back)
+             **** ERROR      93
+  55   ldb rl5,#(+fwd)
+             **** ERROR      93
+  56   ldb rl5,#(+xdat)
+             **** ERROR      93
+  57   ldb rl5,#(+other)
+             **** ERROR      93
+  67   ldb rl5,#(LNOT %7FFF)
+             **** ERROR     120
+  69   ldb rl5,#(LNOT %8000)
+             **** ERROR     120
+  70   ldb rl5,#(LNOT %12345678)
+             **** ERROR     120
+  73   ldb rl5,#(LNOT 'AB')
+             **** ERROR     120
+  77   ldb rl5,#(LNOT back)
+             **** ERROR     110
+  78   ldb rl5,#(LNOT fwd)
+             **** ERROR     110
+  79   ldb rl5,#(LNOT xdat)
+             **** ERROR     110
+  80   ldb rl5,#(LNOT other)
+             **** ERROR     110
+  90   ldb rl5,#(- -%7FFF)
+             **** ERROR     120
+  92   ldb rl5,#(- -%8000)
+             **** ERROR     120
+  93   ldb rl5,#(- -%12345678)
+             **** ERROR     120
+  96   ldb rl5,#(- -'AB')
+             **** ERROR     120
+ 100   ldb rl5,#(- -back)
+             **** ERROR     110
+ 101   ldb rl5,#(- -fwd)
+             **** ERROR     110
+ 102   ldb rl5,#(- -xdat)
+             **** ERROR     110
+ 103   ldb rl5,#(- -other)
+             **** ERROR     110
+ 113   ldb rl5,#(LNOT LNOT %7FFF)
+             **** ERROR     120
+ 115   ldb rl5,#(LNOT LNOT %8000)
+             **** ERROR     120
+ 116   ldb rl5,#(LNOT LNOT %12345678)
+             **** ERROR     120
+ 119   ldb rl5,#(LNOT LNOT 'AB')
+             **** ERROR     120
+ 123   ldb rl5,#(LNOT LNOT back)
+             **** ERROR     110
+ 124   ldb rl5,#(LNOT LNOT fwd)
+             **** ERROR     110
+ 125   ldb rl5,#(LNOT LNOT xdat)
+             **** ERROR     110
+ 126   ldb rl5,#(LNOT LNOT other)
+             **** ERROR     110
+ 136   ldb rl5,#(-(%7FFF))
+             **** ERROR     120
+ 138   ldb rl5,#(-(%8000))
+             **** ERROR     120
+ 139   ldb rl5,#(-(%12345678))
+             **** ERROR     120
+ 142   ldb rl5,#(-('AB'))
+             **** ERROR     120
+ 146   ldb rl5,#(-(back))
+             **** ERROR     110
+ 147   ldb rl5,#(-(fwd))
+             **** ERROR     110
+ 148   ldb rl5,#(-(xdat))
+             **** ERROR     110
+ 149   ldb rl5,#(-(other))
+             **** ERROR     110
+
+  48 errors

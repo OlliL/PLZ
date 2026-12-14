@@ -1,0 +1,510 @@
+  31   ldb rl5,#(0 / back)
+             **** ERROR     110
+  32   ldb rl5,#(0 / fwd)
+             **** ERROR     110
+  33   ldb rl5,#(0 / xdat)
+             **** ERROR     110
+  34   ldb rl5,#(0 / other)
+             **** ERROR     110
+  54   ldb rl5,#(1 / back)
+             **** ERROR     110
+  55   ldb rl5,#(1 / fwd)
+             **** ERROR     110
+  56   ldb rl5,#(1 / xdat)
+             **** ERROR     110
+  57   ldb rl5,#(1 / other)
+             **** ERROR     110
+  77   ldb rl5,#(5 / back)
+             **** ERROR     110
+  78   ldb rl5,#(5 / fwd)
+             **** ERROR     110
+  79   ldb rl5,#(5 / xdat)
+             **** ERROR     110
+  80   ldb rl5,#(5 / other)
+             **** ERROR     110
+  86   ldb rl5,#(-5 / 5)
+             **** ERROR     120
+  88   ldb rl5,#(-5 / %7F)
+             **** ERROR     120
+  89   ldb rl5,#(-5 / %FF)
+             **** ERROR     120
+  95   ldb rl5,#(-5 / 'A')
+             **** ERROR     120
+  96   ldb rl5,#(-5 / 'AB')
+             **** ERROR     120
+  97   ldb rl5,#(-5 / K)
+             **** ERROR     120
+ 100   ldb rl5,#(-5 / back)
+             **** ERROR     110
+ 101   ldb rl5,#(-5 / fwd)
+             **** ERROR     110
+ 102   ldb rl5,#(-5 / xdat)
+             **** ERROR     110
+ 103   ldb rl5,#(-5 / other)
+             **** ERROR     110
+ 104   ldb rl5,#(-5 / 33)
+             **** ERROR     120
+ 123   ldb rl5,#(%7F / back)
+             **** ERROR     110
+ 124   ldb rl5,#(%7F / fwd)
+             **** ERROR     110
+ 125   ldb rl5,#(%7F / xdat)
+             **** ERROR     110
+ 126   ldb rl5,#(%7F / other)
+             **** ERROR     110
+ 146   ldb rl5,#(%FF / back)
+             **** ERROR     110
+ 147   ldb rl5,#(%FF / fwd)
+             **** ERROR     110
+ 148   ldb rl5,#(%FF / xdat)
+             **** ERROR     110
+ 149   ldb rl5,#(%FF / other)
+             **** ERROR     110
+ 153   ldb rl5,#(%7FFF / 0)
+             **** ERROR     120
+ 154   ldb rl5,#(%7FFF / 1)
+             **** ERROR     120
+ 155   ldb rl5,#(%7FFF / 5)
+             **** ERROR     120
+ 156   ldb rl5,#(%7FFF / -5)
+             **** ERROR     120
+ 157   ldb rl5,#(%7FFF / %7F)
+             **** ERROR     120
+ 163   ldb rl5,#(%7FFF / %FFFFFFFF)
+             **** ERROR     120
+ 164   ldb rl5,#(%7FFF / 'A')
+             **** ERROR     120
+ 166   ldb rl5,#(%7FFF / K)
+             **** ERROR     120
+ 167   ldb rl5,#(%7FFF / KN)
+             **** ERROR     120
+ 168   ldb rl5,#(%7FFF / SIZEOF REC)
+             **** ERROR     120
+ 169   ldb rl5,#(%7FFF / back)
+             **** ERROR     110
+ 170   ldb rl5,#(%7FFF / fwd)
+             **** ERROR     110
+ 171   ldb rl5,#(%7FFF / xdat)
+             **** ERROR     110
+ 172   ldb rl5,#(%7FFF / other)
+             **** ERROR     110
+ 173   ldb rl5,#(%7FFF / 33)
+             **** ERROR     120
+ 174   ldb rl5,#(%7FFF / 16)
+             **** ERROR     120
+ 175   ldb rl5,#(%7FFF / 32)
+             **** ERROR     120
+ 178   ldb rl5,#(%FFFF / 5)
+             **** ERROR     120
+ 180   ldb rl5,#(%FFFF / %7F)
+             **** ERROR     120
+ 181   ldb rl5,#(%FFFF / %FF)
+             **** ERROR     120
+ 187   ldb rl5,#(%FFFF / 'A')
+             **** ERROR     120
+ 189   ldb rl5,#(%FFFF / K)
+             **** ERROR     120
+ 191   ldb rl5,#(%FFFF / SIZEOF REC)
+             **** ERROR     120
+ 192   ldb rl5,#(%FFFF / back)
+             **** ERROR     110
+ 193   ldb rl5,#(%FFFF / fwd)
+             **** ERROR     110
+ 194   ldb rl5,#(%FFFF / xdat)
+             **** ERROR     110
+ 195   ldb rl5,#(%FFFF / other)
+             **** ERROR     110
+ 196   ldb rl5,#(%FFFF / 33)
+             **** ERROR     120
+ 197   ldb rl5,#(%FFFF / 16)
+             **** ERROR     120
+ 198   ldb rl5,#(%FFFF / 32)
+             **** ERROR     120
+ 199   ldb rl5,#(%8000 / 0)
+             **** ERROR     120
+ 200   ldb rl5,#(%8000 / 1)
+             **** ERROR     120
+ 201   ldb rl5,#(%8000 / 5)
+             **** ERROR     120
+ 202   ldb rl5,#(%8000 / -5)
+             **** ERROR     120
+ 203   ldb rl5,#(%8000 / %7F)
+             **** ERROR     120
+ 209   ldb rl5,#(%8000 / %FFFFFFFF)
+             **** ERROR     120
+ 210   ldb rl5,#(%8000 / 'A')
+             **** ERROR     120
+ 212   ldb rl5,#(%8000 / K)
+             **** ERROR     120
+ 213   ldb rl5,#(%8000 / KN)
+             **** ERROR     120
+ 214   ldb rl5,#(%8000 / SIZEOF REC)
+             **** ERROR     120
+ 215   ldb rl5,#(%8000 / back)
+             **** ERROR     110
+ 216   ldb rl5,#(%8000 / fwd)
+             **** ERROR     110
+ 217   ldb rl5,#(%8000 / xdat)
+             **** ERROR     110
+ 218   ldb rl5,#(%8000 / other)
+             **** ERROR     110
+ 219   ldb rl5,#(%8000 / 33)
+             **** ERROR     120
+ 220   ldb rl5,#(%8000 / 16)
+             **** ERROR     120
+ 221   ldb rl5,#(%8000 / 32)
+             **** ERROR     120
+ 222   ldb rl5,#(%12345678 / 0)
+             **** ERROR     120
+ 223   ldb rl5,#(%12345678 / 1)
+             **** ERROR     120
+ 224   ldb rl5,#(%12345678 / 5)
+             **** ERROR     120
+ 225   ldb rl5,#(%12345678 / -5)
+             **** ERROR     120
+ 226   ldb rl5,#(%12345678 / %7F)
+             **** ERROR     120
+ 227   ldb rl5,#(%12345678 / %FF)
+             **** ERROR     120
+ 228   ldb rl5,#(%12345678 / %7FFF)
+             **** ERROR     120
+ 229   ldb rl5,#(%12345678 / %FFFF)
+             **** ERROR     120
+ 230   ldb rl5,#(%12345678 / %8000)
+             **** ERROR     120
+ 232   ldb rl5,#(%12345678 / %FFFFFFFF)
+             **** ERROR     120
+ 233   ldb rl5,#(%12345678 / 'A')
+             **** ERROR     120
+ 234   ldb rl5,#(%12345678 / 'AB')
+             **** ERROR     120
+ 235   ldb rl5,#(%12345678 / K)
+             **** ERROR     120
+ 236   ldb rl5,#(%12345678 / KN)
+             **** ERROR     120
+ 237   ldb rl5,#(%12345678 / SIZEOF REC)
+             **** ERROR     120
+ 238   ldb rl5,#(%12345678 / back)
+             **** ERROR     110
+ 239   ldb rl5,#(%12345678 / fwd)
+             **** ERROR     110
+ 240   ldb rl5,#(%12345678 / xdat)
+             **** ERROR     110
+ 241   ldb rl5,#(%12345678 / other)
+             **** ERROR     110
+ 242   ldb rl5,#(%12345678 / 33)
+             **** ERROR     120
+ 243   ldb rl5,#(%12345678 / 16)
+             **** ERROR     120
+ 244   ldb rl5,#(%12345678 / 32)
+             **** ERROR     120
+ 247   ldb rl5,#(%FFFFFFFF / 5)
+             **** ERROR     120
+ 249   ldb rl5,#(%FFFFFFFF / %7F)
+             **** ERROR     120
+ 250   ldb rl5,#(%FFFFFFFF / %FF)
+             **** ERROR     120
+ 256   ldb rl5,#(%FFFFFFFF / 'A')
+             **** ERROR     120
+ 257   ldb rl5,#(%FFFFFFFF / 'AB')
+             **** ERROR     120
+ 258   ldb rl5,#(%FFFFFFFF / K)
+             **** ERROR     120
+ 261   ldb rl5,#(%FFFFFFFF / back)
+             **** ERROR     110
+ 262   ldb rl5,#(%FFFFFFFF / fwd)
+             **** ERROR     110
+ 263   ldb rl5,#(%FFFFFFFF / xdat)
+             **** ERROR     110
+ 264   ldb rl5,#(%FFFFFFFF / other)
+             **** ERROR     110
+ 265   ldb rl5,#(%FFFFFFFF / 33)
+             **** ERROR     120
+ 284   ldb rl5,#('A' / back)
+             **** ERROR     110
+ 285   ldb rl5,#('A' / fwd)
+             **** ERROR     110
+ 286   ldb rl5,#('A' / xdat)
+             **** ERROR     110
+ 287   ldb rl5,#('A' / other)
+             **** ERROR     110
+ 291   ldb rl5,#('AB' / 0)
+             **** ERROR     120
+ 292   ldb rl5,#('AB' / 1)
+             **** ERROR     120
+ 293   ldb rl5,#('AB' / 5)
+             **** ERROR     120
+ 294   ldb rl5,#('AB' / -5)
+             **** ERROR     120
+ 301   ldb rl5,#('AB' / %FFFFFFFF)
+             **** ERROR     120
+ 302   ldb rl5,#('AB' / 'A')
+             **** ERROR     120
+ 304   ldb rl5,#('AB' / K)
+             **** ERROR     120
+ 305   ldb rl5,#('AB' / KN)
+             **** ERROR     120
+ 306   ldb rl5,#('AB' / SIZEOF REC)
+             **** ERROR     120
+ 307   ldb rl5,#('AB' / back)
+             **** ERROR     110
+ 308   ldb rl5,#('AB' / fwd)
+             **** ERROR     110
+ 309   ldb rl5,#('AB' / xdat)
+             **** ERROR     110
+ 310   ldb rl5,#('AB' / other)
+             **** ERROR     110
+ 311   ldb rl5,#('AB' / 33)
+             **** ERROR     120
+ 312   ldb rl5,#('AB' / 16)
+             **** ERROR     120
+ 313   ldb rl5,#('AB' / 32)
+             **** ERROR     120
+ 330   ldb rl5,#(K / back)
+             **** ERROR     110
+ 331   ldb rl5,#(K / fwd)
+             **** ERROR     110
+ 332   ldb rl5,#(K / xdat)
+             **** ERROR     110
+ 333   ldb rl5,#(K / other)
+             **** ERROR     110
+ 339   ldb rl5,#(KN / 5)
+             **** ERROR     120
+ 341   ldb rl5,#(KN / %7F)
+             **** ERROR     120
+ 342   ldb rl5,#(KN / %FF)
+             **** ERROR     120
+ 348   ldb rl5,#(KN / 'A')
+             **** ERROR     120
+ 349   ldb rl5,#(KN / 'AB')
+             **** ERROR     120
+ 350   ldb rl5,#(KN / K)
+             **** ERROR     120
+ 353   ldb rl5,#(KN / back)
+             **** ERROR     110
+ 354   ldb rl5,#(KN / fwd)
+             **** ERROR     110
+ 355   ldb rl5,#(KN / xdat)
+             **** ERROR     110
+ 356   ldb rl5,#(KN / other)
+             **** ERROR     110
+ 357   ldb rl5,#(KN / 33)
+             **** ERROR     120
+ 376   ldb rl5,#(SIZEOF REC / back)
+             **** ERROR     110
+ 377   ldb rl5,#(SIZEOF REC / fwd)
+             **** ERROR     110
+ 378   ldb rl5,#(SIZEOF REC / xdat)
+             **** ERROR     110
+ 379   ldb rl5,#(SIZEOF REC / other)
+             **** ERROR     110
+ 383   ldb rl5,#(back / 0)
+             **** ERROR     110
+ 384   ldb rl5,#(back / 1)
+             **** ERROR     110
+ 385   ldb rl5,#(back / 5)
+             **** ERROR     110
+ 386   ldb rl5,#(back / -5)
+             **** ERROR     110
+ 387   ldb rl5,#(back / %7F)
+             **** ERROR     110
+ 388   ldb rl5,#(back / %FF)
+             **** ERROR     110
+ 389   ldb rl5,#(back / %7FFF)
+             **** ERROR     110
+ 390   ldb rl5,#(back / %FFFF)
+             **** ERROR     110
+ 391   ldb rl5,#(back / %8000)
+             **** ERROR     110
+ 392   ldb rl5,#(back / %12345678)
+             **** ERROR     110
+ 393   ldb rl5,#(back / %FFFFFFFF)
+             **** ERROR     110
+ 394   ldb rl5,#(back / 'A')
+             **** ERROR     110
+ 395   ldb rl5,#(back / 'AB')
+             **** ERROR     110
+ 396   ldb rl5,#(back / K)
+             **** ERROR     110
+ 397   ldb rl5,#(back / KN)
+             **** ERROR     110
+ 398   ldb rl5,#(back / SIZEOF REC)
+             **** ERROR     110
+ 399   ldb rl5,#(back / back)
+             **** ERROR     110
+ 400   ldb rl5,#(back / fwd)
+             **** ERROR     110
+ 401   ldb rl5,#(back / xdat)
+             **** ERROR     110
+ 402   ldb rl5,#(back / other)
+             **** ERROR     110
+ 403   ldb rl5,#(back / 33)
+             **** ERROR     110
+ 404   ldb rl5,#(back / 16)
+             **** ERROR     110
+ 405   ldb rl5,#(back / 32)
+             **** ERROR     110
+ 406   ldb rl5,#(fwd / 0)
+             **** ERROR     110
+ 407   ldb rl5,#(fwd / 1)
+             **** ERROR     110
+ 408   ldb rl5,#(fwd / 5)
+             **** ERROR     110
+ 409   ldb rl5,#(fwd / -5)
+             **** ERROR     110
+ 410   ldb rl5,#(fwd / %7F)
+             **** ERROR     110
+ 411   ldb rl5,#(fwd / %FF)
+             **** ERROR     110
+ 412   ldb rl5,#(fwd / %7FFF)
+             **** ERROR     110
+ 413   ldb rl5,#(fwd / %FFFF)
+             **** ERROR     110
+ 414   ldb rl5,#(fwd / %8000)
+             **** ERROR     110
+ 415   ldb rl5,#(fwd / %12345678)
+             **** ERROR     110
+ 416   ldb rl5,#(fwd / %FFFFFFFF)
+             **** ERROR     110
+ 417   ldb rl5,#(fwd / 'A')
+             **** ERROR     110
+ 418   ldb rl5,#(fwd / 'AB')
+             **** ERROR     110
+ 419   ldb rl5,#(fwd / K)
+             **** ERROR     110
+ 420   ldb rl5,#(fwd / KN)
+             **** ERROR     110
+ 421   ldb rl5,#(fwd / SIZEOF REC)
+             **** ERROR     110
+ 422   ldb rl5,#(fwd / back)
+             **** ERROR     110
+ 423   ldb rl5,#(fwd / fwd)
+             **** ERROR     110
+ 424   ldb rl5,#(fwd / xdat)
+             **** ERROR     110
+ 425   ldb rl5,#(fwd / other)
+             **** ERROR     110
+ 426   ldb rl5,#(fwd / 33)
+             **** ERROR     110
+ 427   ldb rl5,#(fwd / 16)
+             **** ERROR     110
+ 428   ldb rl5,#(fwd / 32)
+             **** ERROR     110
+ 429   ldb rl5,#(xdat / 0)
+             **** ERROR     110
+ 430   ldb rl5,#(xdat / 1)
+             **** ERROR     110
+ 431   ldb rl5,#(xdat / 5)
+             **** ERROR     110
+ 432   ldb rl5,#(xdat / -5)
+             **** ERROR     110
+ 433   ldb rl5,#(xdat / %7F)
+             **** ERROR     110
+ 434   ldb rl5,#(xdat / %FF)
+             **** ERROR     110
+ 435   ldb rl5,#(xdat / %7FFF)
+             **** ERROR     110
+ 436   ldb rl5,#(xdat / %FFFF)
+             **** ERROR     110
+ 437   ldb rl5,#(xdat / %8000)
+             **** ERROR     110
+ 438   ldb rl5,#(xdat / %12345678)
+             **** ERROR     110
+ 439   ldb rl5,#(xdat / %FFFFFFFF)
+             **** ERROR     110
+ 440   ldb rl5,#(xdat / 'A')
+             **** ERROR     110
+ 441   ldb rl5,#(xdat / 'AB')
+             **** ERROR     110
+ 442   ldb rl5,#(xdat / K)
+             **** ERROR     110
+ 443   ldb rl5,#(xdat / KN)
+             **** ERROR     110
+ 444   ldb rl5,#(xdat / SIZEOF REC)
+             **** ERROR     110
+ 445   ldb rl5,#(xdat / back)
+             **** ERROR     110
+ 446   ldb rl5,#(xdat / fwd)
+             **** ERROR     110
+ 447   ldb rl5,#(xdat / xdat)
+             **** ERROR     110
+ 448   ldb rl5,#(xdat / other)
+             **** ERROR     110
+ 449   ldb rl5,#(xdat / 33)
+             **** ERROR     110
+ 450   ldb rl5,#(xdat / 16)
+             **** ERROR     110
+ 451   ldb rl5,#(xdat / 32)
+             **** ERROR     110
+ 452   ldb rl5,#(other / 0)
+             **** ERROR     110
+ 453   ldb rl5,#(other / 1)
+             **** ERROR     110
+ 454   ldb rl5,#(other / 5)
+             **** ERROR     110
+ 455   ldb rl5,#(other / -5)
+             **** ERROR     110
+ 456   ldb rl5,#(other / %7F)
+             **** ERROR     110
+ 457   ldb rl5,#(other / %FF)
+             **** ERROR     110
+ 458   ldb rl5,#(other / %7FFF)
+             **** ERROR     110
+ 459   ldb rl5,#(other / %FFFF)
+             **** ERROR     110
+ 460   ldb rl5,#(other / %8000)
+             **** ERROR     110
+ 461   ldb rl5,#(other / %12345678)
+             **** ERROR     110
+ 462   ldb rl5,#(other / %FFFFFFFF)
+             **** ERROR     110
+ 463   ldb rl5,#(other / 'A')
+             **** ERROR     110
+ 464   ldb rl5,#(other / 'AB')
+             **** ERROR     110
+ 465   ldb rl5,#(other / K)
+             **** ERROR     110
+ 466   ldb rl5,#(other / KN)
+             **** ERROR     110
+ 467   ldb rl5,#(other / SIZEOF REC)
+             **** ERROR     110
+ 468   ldb rl5,#(other / back)
+             **** ERROR     110
+ 469   ldb rl5,#(other / fwd)
+             **** ERROR     110
+ 470   ldb rl5,#(other / xdat)
+             **** ERROR     110
+ 471   ldb rl5,#(other / other)
+             **** ERROR     110
+ 472   ldb rl5,#(other / 33)
+             **** ERROR     110
+ 473   ldb rl5,#(other / 16)
+             **** ERROR     110
+ 474   ldb rl5,#(other / 32)
+             **** ERROR     110
+ 491   ldb rl5,#(33 / back)
+             **** ERROR     110
+ 492   ldb rl5,#(33 / fwd)
+             **** ERROR     110
+ 493   ldb rl5,#(33 / xdat)
+             **** ERROR     110
+ 494   ldb rl5,#(33 / other)
+             **** ERROR     110
+ 514   ldb rl5,#(16 / back)
+             **** ERROR     110
+ 515   ldb rl5,#(16 / fwd)
+             **** ERROR     110
+ 516   ldb rl5,#(16 / xdat)
+             **** ERROR     110
+ 517   ldb rl5,#(16 / other)
+             **** ERROR     110
+ 537   ldb rl5,#(32 / back)
+             **** ERROR     110
+ 538   ldb rl5,#(32 / fwd)
+             **** ERROR     110
+ 539   ldb rl5,#(32 / xdat)
+             **** ERROR     110
+ 540   ldb rl5,#(32 / other)
+             **** ERROR     110
+
+ 254 errors

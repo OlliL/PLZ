@@ -1,0 +1,338 @@
+  31   wval 0 * back
+             **** ERROR     110
+  32   wval 0 * fwd
+             **** ERROR     110
+  33   wval 0 * xdat
+             **** ERROR     110
+  34   wval 0 * other
+             **** ERROR     110
+  54   wval 1 * back
+             **** ERROR     110
+  55   wval 1 * fwd
+             **** ERROR     110
+  56   wval 1 * xdat
+             **** ERROR     110
+  57   wval 1 * other
+             **** ERROR     110
+  77   wval 5 * back
+             **** ERROR     110
+  78   wval 5 * fwd
+             **** ERROR     110
+  79   wval 5 * xdat
+             **** ERROR     110
+  80   wval 5 * other
+             **** ERROR     110
+ 100   wval -5 * back
+             **** ERROR     110
+ 101   wval -5 * fwd
+             **** ERROR     110
+ 102   wval -5 * xdat
+             **** ERROR     110
+ 103   wval -5 * other
+             **** ERROR     110
+ 123   wval %7F * back
+             **** ERROR     110
+ 124   wval %7F * fwd
+             **** ERROR     110
+ 125   wval %7F * xdat
+             **** ERROR     110
+ 126   wval %7F * other
+             **** ERROR     110
+ 146   wval %FF * back
+             **** ERROR     110
+ 147   wval %FF * fwd
+             **** ERROR     110
+ 148   wval %FF * xdat
+             **** ERROR     110
+ 149   wval %FF * other
+             **** ERROR     110
+ 169   wval %7FFF * back
+             **** ERROR     110
+ 170   wval %7FFF * fwd
+             **** ERROR     110
+ 171   wval %7FFF * xdat
+             **** ERROR     110
+ 172   wval %7FFF * other
+             **** ERROR     110
+ 192   wval %FFFF * back
+             **** ERROR     110
+ 193   wval %FFFF * fwd
+             **** ERROR     110
+ 194   wval %FFFF * xdat
+             **** ERROR     110
+ 195   wval %FFFF * other
+             **** ERROR     110
+ 215   wval %8000 * back
+             **** ERROR     110
+ 216   wval %8000 * fwd
+             **** ERROR     110
+ 217   wval %8000 * xdat
+             **** ERROR     110
+ 218   wval %8000 * other
+             **** ERROR     110
+ 238   wval %12345678 * back
+             **** ERROR     110
+ 239   wval %12345678 * fwd
+             **** ERROR     110
+ 240   wval %12345678 * xdat
+             **** ERROR     110
+ 241   wval %12345678 * other
+             **** ERROR     110
+ 261   wval %FFFFFFFF * back
+             **** ERROR     110
+ 262   wval %FFFFFFFF * fwd
+             **** ERROR     110
+ 263   wval %FFFFFFFF * xdat
+             **** ERROR     110
+ 264   wval %FFFFFFFF * other
+             **** ERROR     110
+ 284   wval 'A' * back
+             **** ERROR     110
+ 285   wval 'A' * fwd
+             **** ERROR     110
+ 286   wval 'A' * xdat
+             **** ERROR     110
+ 287   wval 'A' * other
+             **** ERROR     110
+ 307   wval 'AB' * back
+             **** ERROR     110
+ 308   wval 'AB' * fwd
+             **** ERROR     110
+ 309   wval 'AB' * xdat
+             **** ERROR     110
+ 310   wval 'AB' * other
+             **** ERROR     110
+ 330   wval K * back
+             **** ERROR     110
+ 331   wval K * fwd
+             **** ERROR     110
+ 332   wval K * xdat
+             **** ERROR     110
+ 333   wval K * other
+             **** ERROR     110
+ 353   wval KN * back
+             **** ERROR     110
+ 354   wval KN * fwd
+             **** ERROR     110
+ 355   wval KN * xdat
+             **** ERROR     110
+ 356   wval KN * other
+             **** ERROR     110
+ 376   wval SIZEOF REC * back
+             **** ERROR     110
+ 377   wval SIZEOF REC * fwd
+             **** ERROR     110
+ 378   wval SIZEOF REC * xdat
+             **** ERROR     110
+ 379   wval SIZEOF REC * other
+             **** ERROR     110
+ 383   wval back * 0
+             **** ERROR     110
+ 384   wval back * 1
+             **** ERROR     110
+ 385   wval back * 5
+             **** ERROR     110
+ 386   wval back * -5
+             **** ERROR     110
+ 387   wval back * %7F
+             **** ERROR     110
+ 388   wval back * %FF
+             **** ERROR     110
+ 389   wval back * %7FFF
+             **** ERROR     110
+ 390   wval back * %FFFF
+             **** ERROR     110
+ 391   wval back * %8000
+             **** ERROR     110
+ 392   wval back * %12345678
+             **** ERROR     110
+ 393   wval back * %FFFFFFFF
+             **** ERROR     110
+ 394   wval back * 'A'
+             **** ERROR     110
+ 395   wval back * 'AB'
+             **** ERROR     110
+ 396   wval back * K
+             **** ERROR     110
+ 397   wval back * KN
+             **** ERROR     110
+ 398   wval back * SIZEOF REC
+             **** ERROR     110
+ 399   wval back * back
+             **** ERROR     110
+ 400   wval back * fwd
+             **** ERROR     110
+ 401   wval back * xdat
+             **** ERROR     110
+ 402   wval back * other
+             **** ERROR     110
+ 403   wval back * 33
+             **** ERROR     110
+ 404   wval back * 16
+             **** ERROR     110
+ 405   wval back * 32
+             **** ERROR     110
+ 406   wval fwd * 0
+             **** ERROR     110
+ 407   wval fwd * 1
+             **** ERROR     110
+ 408   wval fwd * 5
+             **** ERROR     110
+ 409   wval fwd * -5
+             **** ERROR     110
+ 410   wval fwd * %7F
+             **** ERROR     110
+ 411   wval fwd * %FF
+             **** ERROR     110
+ 412   wval fwd * %7FFF
+             **** ERROR     110
+ 413   wval fwd * %FFFF
+             **** ERROR     110
+ 414   wval fwd * %8000
+             **** ERROR     110
+ 415   wval fwd * %12345678
+             **** ERROR     110
+ 416   wval fwd * %FFFFFFFF
+             **** ERROR     110
+ 417   wval fwd * 'A'
+             **** ERROR     110
+ 418   wval fwd * 'AB'
+             **** ERROR     110
+ 419   wval fwd * K
+             **** ERROR     110
+ 420   wval fwd * KN
+             **** ERROR     110
+ 421   wval fwd * SIZEOF REC
+             **** ERROR     110
+ 422   wval fwd * back
+             **** ERROR     110
+ 423   wval fwd * fwd
+             **** ERROR     110
+ 424   wval fwd * xdat
+             **** ERROR     110
+ 425   wval fwd * other
+             **** ERROR     110
+ 426   wval fwd * 33
+             **** ERROR     110
+ 427   wval fwd * 16
+             **** ERROR     110
+ 428   wval fwd * 32
+             **** ERROR     110
+ 429   wval xdat * 0
+             **** ERROR     110
+ 430   wval xdat * 1
+             **** ERROR     110
+ 431   wval xdat * 5
+             **** ERROR     110
+ 432   wval xdat * -5
+             **** ERROR     110
+ 433   wval xdat * %7F
+             **** ERROR     110
+ 434   wval xdat * %FF
+             **** ERROR     110
+ 435   wval xdat * %7FFF
+             **** ERROR     110
+ 436   wval xdat * %FFFF
+             **** ERROR     110
+ 437   wval xdat * %8000
+             **** ERROR     110
+ 438   wval xdat * %12345678
+             **** ERROR     110
+ 439   wval xdat * %FFFFFFFF
+             **** ERROR     110
+ 440   wval xdat * 'A'
+             **** ERROR     110
+ 441   wval xdat * 'AB'
+             **** ERROR     110
+ 442   wval xdat * K
+             **** ERROR     110
+ 443   wval xdat * KN
+             **** ERROR     110
+ 444   wval xdat * SIZEOF REC
+             **** ERROR     110
+ 445   wval xdat * back
+             **** ERROR     110
+ 446   wval xdat * fwd
+             **** ERROR     110
+ 447   wval xdat * xdat
+             **** ERROR     110
+ 448   wval xdat * other
+             **** ERROR     110
+ 449   wval xdat * 33
+             **** ERROR     110
+ 450   wval xdat * 16
+             **** ERROR     110
+ 451   wval xdat * 32
+             **** ERROR     110
+ 452   wval other * 0
+             **** ERROR     110
+ 453   wval other * 1
+             **** ERROR     110
+ 454   wval other * 5
+             **** ERROR     110
+ 455   wval other * -5
+             **** ERROR     110
+ 456   wval other * %7F
+             **** ERROR     110
+ 457   wval other * %FF
+             **** ERROR     110
+ 458   wval other * %7FFF
+             **** ERROR     110
+ 459   wval other * %FFFF
+             **** ERROR     110
+ 460   wval other * %8000
+             **** ERROR     110
+ 461   wval other * %12345678
+             **** ERROR     110
+ 462   wval other * %FFFFFFFF
+             **** ERROR     110
+ 463   wval other * 'A'
+             **** ERROR     110
+ 464   wval other * 'AB'
+             **** ERROR     110
+ 465   wval other * K
+             **** ERROR     110
+ 466   wval other * KN
+             **** ERROR     110
+ 467   wval other * SIZEOF REC
+             **** ERROR     110
+ 468   wval other * back
+             **** ERROR     110
+ 469   wval other * fwd
+             **** ERROR     110
+ 470   wval other * xdat
+             **** ERROR     110
+ 471   wval other * other
+             **** ERROR     110
+ 472   wval other * 33
+             **** ERROR     110
+ 473   wval other * 16
+             **** ERROR     110
+ 474   wval other * 32
+             **** ERROR     110
+ 491   wval 33 * back
+             **** ERROR     110
+ 492   wval 33 * fwd
+             **** ERROR     110
+ 493   wval 33 * xdat
+             **** ERROR     110
+ 494   wval 33 * other
+             **** ERROR     110
+ 514   wval 16 * back
+             **** ERROR     110
+ 515   wval 16 * fwd
+             **** ERROR     110
+ 516   wval 16 * xdat
+             **** ERROR     110
+ 517   wval 16 * other
+             **** ERROR     110
+ 537   wval 32 * back
+             **** ERROR     110
+ 538   wval 32 * fwd
+             **** ERROR     110
+ 539   wval 32 * xdat
+             **** ERROR     110
+ 540   wval 32 * other
+             **** ERROR     110
+
+ 168 errors

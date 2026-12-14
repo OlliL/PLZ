@@ -1,0 +1,12 @@
+  16   ld r5,#1 @@
+             **** ERROR      91
+  17   ld r5,#1 `
+             **** ERROR      15
+  19   ld r5,#1 
+             **** ERROR      15
+  20   ld r5,#1 
+             **** ERROR      90
+  20   ld r5,#1 
+             **** ERROR       5
+
+   5 errors

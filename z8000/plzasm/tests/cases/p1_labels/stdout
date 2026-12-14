@@ -1,0 +1,34 @@
+  12   l00 := dB - dA
+             **** ERROR     112
+  13   l01 := dA - dB
+             **** ERROR     112
+  14   l02 := dZ - dA
+             **** ERROR     112
+  15   l03 := dA + 2
+             **** ERROR     112
+  16   l04 := dB - 2
+             **** ERROR     112
+  17   l05 := dA - xdat
+             **** ERROR     112
+  18   l06 := xdat - dA
+             **** ERROR     112
+  20   l08 := dA + dB
+             **** ERROR     112
+  21   l09 := dA * 2
+             **** ERROR     112
+  22   l10 := dA - other
+             **** ERROR     112
+  23   l11 := other - dA
+             **** ERROR     112
+  24   l12 := dZ - dB + 1
+             **** ERROR     112
+  25   l13 := (dB - dA) * 3
+             **** ERROR     112
+  26   l14 := dA = dA
+             **** ERROR     112
+  27   l15 := dA < dB
+             **** ERROR     112
+  28   l16 := SIZEOF dB - 2
+             **** ERROR     101
+
+  16 errors

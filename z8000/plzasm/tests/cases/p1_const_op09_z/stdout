@@ -1,0 +1,550 @@
+  28   c016 := 0 LXOR xdat
+             **** ERROR     112
+  29   c017 := 0 LXOR other
+             **** ERROR     112
+  33   c021 := 0 LXOR dA
+             **** ERROR     112
+  34   c022 := 0 LXOR dB
+             **** ERROR     112
+  35   c023 := 0 LXOR dZ
+             **** ERROR     112
+  36   c024 := 0 LXOR SIZEOF dB
+             **** ERROR     101
+  53   c041 := 1 LXOR xdat
+             **** ERROR     112
+  54   c042 := 1 LXOR other
+             **** ERROR     112
+  58   c046 := 1 LXOR dA
+             **** ERROR     112
+  59   c047 := 1 LXOR dB
+             **** ERROR     112
+  60   c048 := 1 LXOR dZ
+             **** ERROR     112
+  61   c049 := 1 LXOR SIZEOF dB
+             **** ERROR     101
+  78   c066 := 5 LXOR xdat
+             **** ERROR     112
+  79   c067 := 5 LXOR other
+             **** ERROR     112
+  83   c071 := 5 LXOR dA
+             **** ERROR     112
+  84   c072 := 5 LXOR dB
+             **** ERROR     112
+  85   c073 := 5 LXOR dZ
+             **** ERROR     112
+  86   c074 := 5 LXOR SIZEOF dB
+             **** ERROR     101
+ 103   c091 := -5 LXOR xdat
+             **** ERROR     112
+ 104   c092 := -5 LXOR other
+             **** ERROR     112
+ 108   c096 := -5 LXOR dA
+             **** ERROR     112
+ 109   c097 := -5 LXOR dB
+             **** ERROR     112
+ 110   c098 := -5 LXOR dZ
+             **** ERROR     112
+ 111   c099 := -5 LXOR SIZEOF dB
+             **** ERROR     101
+ 128   c116 := %7F LXOR xdat
+             **** ERROR     112
+ 129   c117 := %7F LXOR other
+             **** ERROR     112
+ 133   c121 := %7F LXOR dA
+             **** ERROR     112
+ 134   c122 := %7F LXOR dB
+             **** ERROR     112
+ 135   c123 := %7F LXOR dZ
+             **** ERROR     112
+ 136   c124 := %7F LXOR SIZEOF dB
+             **** ERROR     101
+ 153   c141 := %FF LXOR xdat
+             **** ERROR     112
+ 154   c142 := %FF LXOR other
+             **** ERROR     112
+ 158   c146 := %FF LXOR dA
+             **** ERROR     112
+ 159   c147 := %FF LXOR dB
+             **** ERROR     112
+ 160   c148 := %FF LXOR dZ
+             **** ERROR     112
+ 161   c149 := %FF LXOR SIZEOF dB
+             **** ERROR     101
+ 178   c166 := %7FFF LXOR xdat
+             **** ERROR     112
+ 179   c167 := %7FFF LXOR other
+             **** ERROR     112
+ 183   c171 := %7FFF LXOR dA
+             **** ERROR     112
+ 184   c172 := %7FFF LXOR dB
+             **** ERROR     112
+ 185   c173 := %7FFF LXOR dZ
+             **** ERROR     112
+ 186   c174 := %7FFF LXOR SIZEOF dB
+             **** ERROR     101
+ 203   c191 := %FFFF LXOR xdat
+             **** ERROR     112
+ 204   c192 := %FFFF LXOR other
+             **** ERROR     112
+ 208   c196 := %FFFF LXOR dA
+             **** ERROR     112
+ 209   c197 := %FFFF LXOR dB
+             **** ERROR     112
+ 210   c198 := %FFFF LXOR dZ
+             **** ERROR     112
+ 211   c199 := %FFFF LXOR SIZEOF dB
+             **** ERROR     101
+ 228   c216 := %8000 LXOR xdat
+             **** ERROR     112
+ 229   c217 := %8000 LXOR other
+             **** ERROR     112
+ 233   c221 := %8000 LXOR dA
+             **** ERROR     112
+ 234   c222 := %8000 LXOR dB
+             **** ERROR     112
+ 235   c223 := %8000 LXOR dZ
+             **** ERROR     112
+ 236   c224 := %8000 LXOR SIZEOF dB
+             **** ERROR     101
+ 253   c241 := %12345678 LXOR xdat
+             **** ERROR     112
+ 254   c242 := %12345678 LXOR other
+             **** ERROR     112
+ 258   c246 := %12345678 LXOR dA
+             **** ERROR     112
+ 259   c247 := %12345678 LXOR dB
+             **** ERROR     112
+ 260   c248 := %12345678 LXOR dZ
+             **** ERROR     112
+ 261   c249 := %12345678 LXOR SIZEOF dB
+             **** ERROR     101
+ 278   c266 := %FFFFFFFF LXOR xdat
+             **** ERROR     112
+ 279   c267 := %FFFFFFFF LXOR other
+             **** ERROR     112
+ 283   c271 := %FFFFFFFF LXOR dA
+             **** ERROR     112
+ 284   c272 := %FFFFFFFF LXOR dB
+             **** ERROR     112
+ 285   c273 := %FFFFFFFF LXOR dZ
+             **** ERROR     112
+ 286   c274 := %FFFFFFFF LXOR SIZEOF dB
+             **** ERROR     101
+ 303   c291 := 'A' LXOR xdat
+             **** ERROR     112
+ 304   c292 := 'A' LXOR other
+             **** ERROR     112
+ 308   c296 := 'A' LXOR dA
+             **** ERROR     112
+ 309   c297 := 'A' LXOR dB
+             **** ERROR     112
+ 310   c298 := 'A' LXOR dZ
+             **** ERROR     112
+ 311   c299 := 'A' LXOR SIZEOF dB
+             **** ERROR     101
+ 328   c316 := 'AB' LXOR xdat
+             **** ERROR     112
+ 329   c317 := 'AB' LXOR other
+             **** ERROR     112
+ 333   c321 := 'AB' LXOR dA
+             **** ERROR     112
+ 334   c322 := 'AB' LXOR dB
+             **** ERROR     112
+ 335   c323 := 'AB' LXOR dZ
+             **** ERROR     112
+ 336   c324 := 'AB' LXOR SIZEOF dB
+             **** ERROR     101
+ 353   c341 := K LXOR xdat
+             **** ERROR     112
+ 354   c342 := K LXOR other
+             **** ERROR     112
+ 358   c346 := K LXOR dA
+             **** ERROR     112
+ 359   c347 := K LXOR dB
+             **** ERROR     112
+ 360   c348 := K LXOR dZ
+             **** ERROR     112
+ 361   c349 := K LXOR SIZEOF dB
+             **** ERROR     101
+ 378   c366 := KN LXOR xdat
+             **** ERROR     112
+ 379   c367 := KN LXOR other
+             **** ERROR     112
+ 383   c371 := KN LXOR dA
+             **** ERROR     112
+ 384   c372 := KN LXOR dB
+             **** ERROR     112
+ 385   c373 := KN LXOR dZ
+             **** ERROR     112
+ 386   c374 := KN LXOR SIZEOF dB
+             **** ERROR     101
+ 403   c391 := SIZEOF REC LXOR xdat
+             **** ERROR     112
+ 404   c392 := SIZEOF REC LXOR other
+             **** ERROR     112
+ 408   c396 := SIZEOF REC LXOR dA
+             **** ERROR     112
+ 409   c397 := SIZEOF REC LXOR dB
+             **** ERROR     112
+ 410   c398 := SIZEOF REC LXOR dZ
+             **** ERROR     112
+ 411   c399 := SIZEOF REC LXOR SIZEOF dB
+             **** ERROR     101
+ 412   c400 := xdat LXOR 0
+             **** ERROR     112
+ 413   c401 := xdat LXOR 1
+             **** ERROR     112
+ 414   c402 := xdat LXOR 5
+             **** ERROR     112
+ 415   c403 := xdat LXOR -5
+             **** ERROR     112
+ 416   c404 := xdat LXOR %7F
+             **** ERROR     112
+ 417   c405 := xdat LXOR %FF
+             **** ERROR     112
+ 418   c406 := xdat LXOR %7FFF
+             **** ERROR     112
+ 419   c407 := xdat LXOR %FFFF
+             **** ERROR     112
+ 420   c408 := xdat LXOR %8000
+             **** ERROR     112
+ 421   c409 := xdat LXOR %12345678
+             **** ERROR     112
+ 422   c410 := xdat LXOR %FFFFFFFF
+             **** ERROR     112
+ 423   c411 := xdat LXOR 'A'
+             **** ERROR     112
+ 424   c412 := xdat LXOR 'AB'
+             **** ERROR     112
+ 425   c413 := xdat LXOR K
+             **** ERROR     112
+ 426   c414 := xdat LXOR KN
+             **** ERROR     112
+ 427   c415 := xdat LXOR SIZEOF REC
+             **** ERROR     112
+ 428   c416 := xdat LXOR xdat
+             **** ERROR     112
+ 429   c417 := xdat LXOR other
+             **** ERROR     112
+ 430   c418 := xdat LXOR 33
+             **** ERROR     112
+ 431   c419 := xdat LXOR 16
+             **** ERROR     112
+ 432   c420 := xdat LXOR 32
+             **** ERROR     112
+ 433   c421 := xdat LXOR dA
+             **** ERROR     112
+ 434   c422 := xdat LXOR dB
+             **** ERROR     112
+ 435   c423 := xdat LXOR dZ
+             **** ERROR     112
+ 436   c424 := xdat LXOR SIZEOF dB
+             **** ERROR     101
+ 436   c424 := xdat LXOR SIZEOF dB
+             **** ERROR     112
+ 437   c425 := other LXOR 0
+             **** ERROR     112
+ 438   c426 := other LXOR 1
+             **** ERROR     112
+ 439   c427 := other LXOR 5
+             **** ERROR     112
+ 440   c428 := other LXOR -5
+             **** ERROR     112
+ 441   c429 := other LXOR %7F
+             **** ERROR     112
+ 442   c430 := other LXOR %FF
+             **** ERROR     112
+ 443   c431 := other LXOR %7FFF
+             **** ERROR     112
+ 444   c432 := other LXOR %FFFF
+             **** ERROR     112
+ 445   c433 := other LXOR %8000
+             **** ERROR     112
+ 446   c434 := other LXOR %12345678
+             **** ERROR     112
+ 447   c435 := other LXOR %FFFFFFFF
+             **** ERROR     112
+ 448   c436 := other LXOR 'A'
+             **** ERROR     112
+ 449   c437 := other LXOR 'AB'
+             **** ERROR     112
+ 450   c438 := other LXOR K
+             **** ERROR     112
+ 451   c439 := other LXOR KN
+             **** ERROR     112
+ 452   c440 := other LXOR SIZEOF REC
+             **** ERROR     112
+ 453   c441 := other LXOR xdat
+             **** ERROR     112
+ 454   c442 := other LXOR other
+             **** ERROR     112
+ 455   c443 := other LXOR 33
+             **** ERROR     112
+ 456   c444 := other LXOR 16
+             **** ERROR     112
+ 457   c445 := other LXOR 32
+             **** ERROR     112
+ 458   c446 := other LXOR dA
+             **** ERROR     112
+ 459   c447 := other LXOR dB
+             **** ERROR     112
+ 460   c448 := other LXOR dZ
+             **** ERROR     112
+ 461   c449 := other LXOR SIZEOF dB
+             **** ERROR     101
+ 461   c449 := other LXOR SIZEOF dB
+             **** ERROR     112
+ 478   c466 := 33 LXOR xdat
+             **** ERROR     112
+ 479   c467 := 33 LXOR other
+             **** ERROR     112
+ 483   c471 := 33 LXOR dA
+             **** ERROR     112
+ 484   c472 := 33 LXOR dB
+             **** ERROR     112
+ 485   c473 := 33 LXOR dZ
+             **** ERROR     112
+ 486   c474 := 33 LXOR SIZEOF dB
+             **** ERROR     101
+ 503   c491 := 16 LXOR xdat
+             **** ERROR     112
+ 504   c492 := 16 LXOR other
+             **** ERROR     112
+ 508   c496 := 16 LXOR dA
+             **** ERROR     112
+ 509   c497 := 16 LXOR dB
+             **** ERROR     112
+ 510   c498 := 16 LXOR dZ
+             **** ERROR     112
+ 511   c499 := 16 LXOR SIZEOF dB
+             **** ERROR     101
+ 528   c516 := 32 LXOR xdat
+             **** ERROR     112
+ 529   c517 := 32 LXOR other
+             **** ERROR     112
+ 533   c521 := 32 LXOR dA
+             **** ERROR     112
+ 534   c522 := 32 LXOR dB
+             **** ERROR     112
+ 535   c523 := 32 LXOR dZ
+             **** ERROR     112
+ 536   c524 := 32 LXOR SIZEOF dB
+             **** ERROR     101
+ 537   c525 := dA LXOR 0
+             **** ERROR     112
+ 538   c526 := dA LXOR 1
+             **** ERROR     112
+ 539   c527 := dA LXOR 5
+             **** ERROR     112
+ 540   c528 := dA LXOR -5
+             **** ERROR     112
+ 541   c529 := dA LXOR %7F
+             **** ERROR     112
+ 542   c530 := dA LXOR %FF
+             **** ERROR     112
+ 543   c531 := dA LXOR %7FFF
+             **** ERROR     112
+ 544   c532 := dA LXOR %FFFF
+             **** ERROR     112
+ 545   c533 := dA LXOR %8000
+             **** ERROR     112
+ 546   c534 := dA LXOR %12345678
+             **** ERROR     112
+ 547   c535 := dA LXOR %FFFFFFFF
+             **** ERROR     112
+ 548   c536 := dA LXOR 'A'
+             **** ERROR     112
+ 549   c537 := dA LXOR 'AB'
+             **** ERROR     112
+ 550   c538 := dA LXOR K
+             **** ERROR     112
+ 551   c539 := dA LXOR KN
+             **** ERROR     112
+ 552   c540 := dA LXOR SIZEOF REC
+             **** ERROR     112
+ 553   c541 := dA LXOR xdat
+             **** ERROR     112
+ 554   c542 := dA LXOR other
+             **** ERROR     112
+ 555   c543 := dA LXOR 33
+             **** ERROR     112
+ 556   c544 := dA LXOR 16
+             **** ERROR     112
+ 557   c545 := dA LXOR 32
+             **** ERROR     112
+ 558   c546 := dA LXOR dA
+             **** ERROR     112
+ 559   c547 := dA LXOR dB
+             **** ERROR     112
+ 560   c548 := dA LXOR dZ
+             **** ERROR     112
+ 561   c549 := dA LXOR SIZEOF dB
+             **** ERROR     101
+ 561   c549 := dA LXOR SIZEOF dB
+             **** ERROR     112
+ 562   c550 := dB LXOR 0
+             **** ERROR     112
+ 563   c551 := dB LXOR 1
+             **** ERROR     112
+ 564   c552 := dB LXOR 5
+             **** ERROR     112
+ 565   c553 := dB LXOR -5
+             **** ERROR     112
+ 566   c554 := dB LXOR %7F
+             **** ERROR     112
+ 567   c555 := dB LXOR %FF
+             **** ERROR     112
+ 568   c556 := dB LXOR %7FFF
+             **** ERROR     112
+ 569   c557 := dB LXOR %FFFF
+             **** ERROR     112
+ 570   c558 := dB LXOR %8000
+             **** ERROR     112
+ 571   c559 := dB LXOR %12345678
+             **** ERROR     112
+ 572   c560 := dB LXOR %FFFFFFFF
+             **** ERROR     112
+ 573   c561 := dB LXOR 'A'
+             **** ERROR     112
+ 574   c562 := dB LXOR 'AB'
+             **** ERROR     112
+ 575   c563 := dB LXOR K
+             **** ERROR     112
+ 576   c564 := dB LXOR KN
+             **** ERROR     112
+ 577   c565 := dB LXOR SIZEOF REC
+             **** ERROR     112
+ 578   c566 := dB LXOR xdat
+             **** ERROR     112
+ 579   c567 := dB LXOR other
+             **** ERROR     112
+ 580   c568 := dB LXOR 33
+             **** ERROR     112
+ 581   c569 := dB LXOR 16
+             **** ERROR     112
+ 582   c570 := dB LXOR 32
+             **** ERROR     112
+ 583   c571 := dB LXOR dA
+             **** ERROR     112
+ 584   c572 := dB LXOR dB
+             **** ERROR     112
+ 585   c573 := dB LXOR dZ
+             **** ERROR     112
+ 586   c574 := dB LXOR SIZEOF dB
+             **** ERROR     101
+ 586   c574 := dB LXOR SIZEOF dB
+             **** ERROR     112
+ 587   c575 := dZ LXOR 0
+             **** ERROR     112
+ 588   c576 := dZ LXOR 1
+             **** ERROR     112
+ 589   c577 := dZ LXOR 5
+             **** ERROR     112
+ 590   c578 := dZ LXOR -5
+             **** ERROR     112
+ 591   c579 := dZ LXOR %7F
+             **** ERROR     112
+ 592   c580 := dZ LXOR %FF
+             **** ERROR     112
+ 593   c581 := dZ LXOR %7FFF
+             **** ERROR     112
+ 594   c582 := dZ LXOR %FFFF
+             **** ERROR     112
+ 595   c583 := dZ LXOR %8000
+             **** ERROR     112
+ 596   c584 := dZ LXOR %12345678
+             **** ERROR     112
+ 597   c585 := dZ LXOR %FFFFFFFF
+             **** ERROR     112
+ 598   c586 := dZ LXOR 'A'
+             **** ERROR     112
+ 599   c587 := dZ LXOR 'AB'
+             **** ERROR     112
+ 600   c588 := dZ LXOR K
+             **** ERROR     112
+ 601   c589 := dZ LXOR KN
+             **** ERROR     112
+ 602   c590 := dZ LXOR SIZEOF REC
+             **** ERROR     112
+ 603   c591 := dZ LXOR xdat
+             **** ERROR     112
+ 604   c592 := dZ LXOR other
+             **** ERROR     112
+ 605   c593 := dZ LXOR 33
+             **** ERROR     112
+ 606   c594 := dZ LXOR 16
+             **** ERROR     112
+ 607   c595 := dZ LXOR 32
+             **** ERROR     112
+ 608   c596 := dZ LXOR dA
+             **** ERROR     112
+ 609   c597 := dZ LXOR dB
+             **** ERROR     112
+ 610   c598 := dZ LXOR dZ
+             **** ERROR     112
+ 611   c599 := dZ LXOR SIZEOF dB
+             **** ERROR     101
+ 611   c599 := dZ LXOR SIZEOF dB
+             **** ERROR     112
+ 612   c600 := SIZEOF dB LXOR 0
+             **** ERROR     101
+ 613   c601 := SIZEOF dB LXOR 1
+             **** ERROR     101
+ 614   c602 := SIZEOF dB LXOR 5
+             **** ERROR     101
+ 615   c603 := SIZEOF dB LXOR -5
+             **** ERROR     101
+ 616   c604 := SIZEOF dB LXOR %7F
+             **** ERROR     101
+ 617   c605 := SIZEOF dB LXOR %FF
+             **** ERROR     101
+ 618   c606 := SIZEOF dB LXOR %7FFF
+             **** ERROR     101
+ 619   c607 := SIZEOF dB LXOR %FFFF
+             **** ERROR     101
+ 620   c608 := SIZEOF dB LXOR %8000
+             **** ERROR     101
+ 621   c609 := SIZEOF dB LXOR %12345678
+             **** ERROR     101
+ 622   c610 := SIZEOF dB LXOR %FFFFFFFF
+             **** ERROR     101
+ 623   c611 := SIZEOF dB LXOR 'A'
+             **** ERROR     101
+ 624   c612 := SIZEOF dB LXOR 'AB'
+             **** ERROR     101
+ 625   c613 := SIZEOF dB LXOR K
+             **** ERROR     101
+ 626   c614 := SIZEOF dB LXOR KN
+             **** ERROR     101
+ 627   c615 := SIZEOF dB LXOR SIZEOF REC
+             **** ERROR     101
+ 628   c616 := SIZEOF dB LXOR xdat
+             **** ERROR     101
+ 628   c616 := SIZEOF dB LXOR xdat
+             **** ERROR     112
+ 629   c617 := SIZEOF dB LXOR other
+             **** ERROR     101
+ 629   c617 := SIZEOF dB LXOR other
+             **** ERROR     112
+ 630   c618 := SIZEOF dB LXOR 33
+             **** ERROR     101
+ 631   c619 := SIZEOF dB LXOR 16
+             **** ERROR     101
+ 632   c620 := SIZEOF dB LXOR 32
+             **** ERROR     101
+ 633   c621 := SIZEOF dB LXOR dA
+             **** ERROR     101
+ 633   c621 := SIZEOF dB LXOR dA
+             **** ERROR     112
+ 634   c622 := SIZEOF dB LXOR dB
+             **** ERROR     101
+ 634   c622 := SIZEOF dB LXOR dB
+             **** ERROR     112
+ 635   c623 := SIZEOF dB LXOR dZ
+             **** ERROR     101
+ 635   c623 := SIZEOF dB LXOR dZ
+             **** ERROR     112
+ 636   c624 := SIZEOF dB LXOR SIZEOF dB
+             **** ERROR     101
+
+ 274 errors

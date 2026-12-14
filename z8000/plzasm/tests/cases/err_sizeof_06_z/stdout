@@ -1,0 +1,4 @@
+  16   ld r5,#SIZEOF ext
+             **** ERROR     101
+
+   1 error 

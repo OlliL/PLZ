@@ -1,0 +1,154 @@
+  15   ldl rr4,#SEG back
+             **** ERROR     170
+  15   ldl rr4,#SEG back
+             **** ERROR      92
+  16   ld r5,#OFFSET back
+             **** ERROR     170
+  16   ld r5,#OFFSET back
+             **** ERROR      92
+  17   ldb rl5,#SEG back
+             **** ERROR     170
+  17   ldb rl5,#SEG back
+             **** ERROR      93
+  18   ld r5,#SEG back
+             **** ERROR     170
+  18   ld r5,#SEG back
+             **** ERROR      92
+  21   ld r5,<<5>>back
+             **** ERROR     170
+  22   ld r5,|back|
+             **** ERROR     112
+  22   ld r5,|back|
+             **** ERROR      92
+  22   ld r5,|back|
+             **** ERROR     170
+  22   ld r5,|back|
+             **** ERROR      92
+  23   ldl rr4,#SEG fwd
+             **** ERROR     170
+  23   ldl rr4,#SEG fwd
+             **** ERROR      92
+  24   ld r5,#OFFSET fwd
+             **** ERROR     170
+  24   ld r5,#OFFSET fwd
+             **** ERROR      92
+  25   ldb rl5,#SEG fwd
+             **** ERROR     170
+  25   ldb rl5,#SEG fwd
+             **** ERROR      93
+  26   ld r5,#SEG fwd
+             **** ERROR     170
+  26   ld r5,#SEG fwd
+             **** ERROR      92
+  29   ld r5,<<5>>fwd
+             **** ERROR     170
+  30   ld r5,|fwd|
+             **** ERROR     112
+  30   ld r5,|fwd|
+             **** ERROR      92
+  30   ld r5,|fwd|
+             **** ERROR     170
+  30   ld r5,|fwd|
+             **** ERROR      92
+  31   ldl rr4,#SEG xdat
+             **** ERROR     170
+  31   ldl rr4,#SEG xdat
+             **** ERROR      92
+  32   ld r5,#OFFSET xdat
+             **** ERROR     170
+  32   ld r5,#OFFSET xdat
+             **** ERROR      92
+  33   ldb rl5,#SEG xdat
+             **** ERROR     170
+  33   ldb rl5,#SEG xdat
+             **** ERROR      93
+  34   ld r5,#SEG xdat
+             **** ERROR     170
+  34   ld r5,#SEG xdat
+             **** ERROR      92
+  37   ld r5,<<5>>xdat
+             **** ERROR     170
+  38   ld r5,|xdat|
+             **** ERROR     112
+  38   ld r5,|xdat|
+             **** ERROR      92
+  38   ld r5,|xdat|
+             **** ERROR     170
+  38   ld r5,|xdat|
+             **** ERROR      92
+  39   ldl rr4,#SEG other
+             **** ERROR     170
+  39   ldl rr4,#SEG other
+             **** ERROR      92
+  40   ld r5,#OFFSET other
+             **** ERROR     170
+  40   ld r5,#OFFSET other
+             **** ERROR      92
+  41   ldb rl5,#SEG other
+             **** ERROR     170
+  41   ldb rl5,#SEG other
+             **** ERROR      93
+  42   ld r5,#SEG other
+             **** ERROR     170
+  42   ld r5,#SEG other
+             **** ERROR      92
+  45   ld r5,<<5>>other
+             **** ERROR     170
+  46   ld r5,|other|
+             **** ERROR     112
+  46   ld r5,|other|
+             **** ERROR      92
+  46   ld r5,|other|
+             **** ERROR     170
+  46   ld r5,|other|
+             **** ERROR      92
+  47   ldl rr4,#SEG %12345678
+             **** ERROR     170
+  47   ldl rr4,#SEG %12345678
+             **** ERROR      92
+  48   ld r5,#OFFSET %12345678
+             **** ERROR     170
+  48   ld r5,#OFFSET %12345678
+             **** ERROR      92
+  49   ldb rl5,#SEG %12345678
+             **** ERROR     170
+  49   ldb rl5,#SEG %12345678
+             **** ERROR     120
+  50   ld r5,#SEG %12345678
+             **** ERROR     170
+  50   ld r5,#SEG %12345678
+             **** ERROR      92
+  53   ld r5,<<5>>%12345678
+             **** ERROR     170
+  54   ld r5,|%12345678|
+             **** ERROR     121
+  54   ld r5,|%12345678|
+             **** ERROR      92
+  54   ld r5,|%12345678|
+             **** ERROR     170
+  54   ld r5,|%12345678|
+             **** ERROR      92
+  55   ldl rr4,#SEG 5
+             **** ERROR     170
+  55   ldl rr4,#SEG 5
+             **** ERROR      92
+  56   ld r5,#OFFSET 5
+             **** ERROR     170
+  56   ld r5,#OFFSET 5
+             **** ERROR      92
+  57   ldb rl5,#SEG 5
+             **** ERROR     170
+  58   ld r5,#SEG 5
+             **** ERROR     170
+  58   ld r5,#SEG 5
+             **** ERROR      92
+  61   ld r5,<<5>>5
+             **** ERROR     170
+  61   ld r5,<<5>>5
+             **** ERROR      92
+  62   ld r5,|5|
+             **** ERROR     170
+  62   ld r5,|5|
+             **** ERROR      92
+
+  76 errors

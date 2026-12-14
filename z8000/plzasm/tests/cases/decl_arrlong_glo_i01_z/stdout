@@ -1,0 +1,6 @@
+  15   var1 ARRAY [3 LONG] := [%12345678 ...]
+             **** ERROR      42
+  15   var1 ARRAY [3 LONG] := [%12345678 ...]
+             **** ERROR      62
+
+   2 errors

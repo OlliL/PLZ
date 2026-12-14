@@ -1,0 +1,16 @@
+  16   ld r5,ext[1]
+             **** ERROR     103
+  16   ld r5,ext[1]
+             **** ERROR      91
+  18   ld r5,#SIZEOF ext
+             **** ERROR     101
+  21   jr ext
+             **** ERROR      94
+  22   djnz r3,ext
+             **** ERROR      94
+  23   calr wv
+             **** ERROR      94
+  24   ldr r5,ext
+             **** ERROR      94
+
+   7 errors

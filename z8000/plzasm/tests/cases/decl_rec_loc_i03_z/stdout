@@ -1,0 +1,16 @@
+  17   var1 RECORD [a b BYTE w WORD l LONG] := [? ? 3 ?]
+             **** ERROR      99
+  17   var1 RECORD [a b BYTE w WORD l LONG] := [? ? 3 ?]
+             **** ERROR     255/      0
+  17   var1 RECORD [a b BYTE w WORD l LONG] := [? ? 3 ?]
+             **** ERROR     255/      0
+  17   var1 RECORD [a b BYTE w WORD l LONG] := [? ? 3 ?]
+             **** ERROR     255/      0
+  17   var1 RECORD [a b BYTE w WORD l LONG] := [? ? 3 ?]
+             **** ERROR      42
+  17   var1 RECORD [a b BYTE w WORD l LONG] := [? ? 3 ?]
+             **** ERROR      70
+  20   ld r5,var1.w
+             **** ERROR      62
+
+   7 errors

@@ -1,0 +1,92 @@
+   8 	IF @r5
+             **** ERROR      90
+   9 	CASE 0 THEN
+             **** ERROR      91
+  11 	CASE 1 THEN
+             **** ERROR      91
+  13 	CASE 2 THEN
+             **** ERROR      91
+  15 	CASE 3 THEN
+             **** ERROR      91
+  17 	CASE 4 THEN
+             **** ERROR      91
+  19 	CASE 5 THEN
+             **** ERROR      91
+  21 	CASE 6 THEN
+             **** ERROR      91
+  23 	CASE 7 THEN
+             **** ERROR      91
+  25 	CASE 8 THEN
+             **** ERROR      91
+  27 	CASE 9 THEN
+             **** ERROR      91
+  29 	CASE 10 THEN
+             **** ERROR      91
+  31 	CASE 11 THEN
+             **** ERROR      91
+  33 	CASE 12 THEN
+             **** ERROR      91
+  35 	CASE 13 THEN
+             **** ERROR      91
+  37 	CASE 14 THEN
+             **** ERROR      91
+  39 	CASE 15 THEN
+             **** ERROR      91
+  41 	CASE 16 THEN
+             **** ERROR      91
+  43 	CASE 17 THEN
+             **** ERROR      91
+  45 	CASE 18 THEN
+             **** ERROR      91
+  47 	CASE 19 THEN
+             **** ERROR      91
+  49 	CASE 20 THEN
+             **** ERROR      91
+  51 	CASE 21 THEN
+             **** ERROR      91
+  53 	CASE 22 THEN
+             **** ERROR      91
+  55 	CASE 23 THEN
+             **** ERROR      91
+  57 	CASE 24 THEN
+             **** ERROR      91
+  59 	CASE 25 THEN
+             **** ERROR      91
+  61 	CASE 26 THEN
+             **** ERROR      91
+  63 	CASE 27 THEN
+             **** ERROR      91
+  65 	CASE 28 THEN
+             **** ERROR      91
+  67 	CASE 29 THEN
+             **** ERROR      91
+  69 	CASE 30 THEN
+             **** ERROR      91
+  71 	CASE 31 THEN
+             **** ERROR      91
+  73 	CASE 32 THEN
+             **** ERROR      91
+  75 	CASE 33 THEN
+             **** ERROR      91
+  77 	CASE 34 THEN
+             **** ERROR      91
+  79 	CASE 35 THEN
+             **** ERROR      91
+  81 	CASE 36 THEN
+             **** ERROR      91
+  83 	CASE 37 THEN
+             **** ERROR      91
+  85 	CASE 38 THEN
+             **** ERROR      91
+  87 	CASE 39 THEN
+             **** ERROR      91
+  89 	CASE 1000 2000 %FFFF THEN
+             **** ERROR      91
+  91 	CASE K K+1 THEN
+             **** ERROR      91
+  93 	ELSE
+             **** ERROR      91
+  95 	FI
+             **** ERROR      91
+
+  45 errors

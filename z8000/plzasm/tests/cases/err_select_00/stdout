@@ -1,0 +1,6 @@
+  16   IF rq0 CASE 1 THEN
+             **** ERROR      90
+  16   IF rq0 CASE 1 THEN
+             **** ERROR      91
+
+   2 errors

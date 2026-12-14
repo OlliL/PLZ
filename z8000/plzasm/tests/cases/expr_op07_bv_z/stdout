@@ -1,0 +1,338 @@
+  31   wval 0 LAND back
+             **** ERROR     110
+  32   wval 0 LAND fwd
+             **** ERROR     110
+  33   wval 0 LAND xdat
+             **** ERROR     110
+  34   wval 0 LAND other
+             **** ERROR     110
+  54   wval 1 LAND back
+             **** ERROR     110
+  55   wval 1 LAND fwd
+             **** ERROR     110
+  56   wval 1 LAND xdat
+             **** ERROR     110
+  57   wval 1 LAND other
+             **** ERROR     110
+  77   wval 5 LAND back
+             **** ERROR     110
+  78   wval 5 LAND fwd
+             **** ERROR     110
+  79   wval 5 LAND xdat
+             **** ERROR     110
+  80   wval 5 LAND other
+             **** ERROR     110
+ 100   wval -5 LAND back
+             **** ERROR     110
+ 101   wval -5 LAND fwd
+             **** ERROR     110
+ 102   wval -5 LAND xdat
+             **** ERROR     110
+ 103   wval -5 LAND other
+             **** ERROR     110
+ 123   wval %7F LAND back
+             **** ERROR     110
+ 124   wval %7F LAND fwd
+             **** ERROR     110
+ 125   wval %7F LAND xdat
+             **** ERROR     110
+ 126   wval %7F LAND other
+             **** ERROR     110
+ 146   wval %FF LAND back
+             **** ERROR     110
+ 147   wval %FF LAND fwd
+             **** ERROR     110
+ 148   wval %FF LAND xdat
+             **** ERROR     110
+ 149   wval %FF LAND other
+             **** ERROR     110
+ 169   wval %7FFF LAND back
+             **** ERROR     110
+ 170   wval %7FFF LAND fwd
+             **** ERROR     110
+ 171   wval %7FFF LAND xdat
+             **** ERROR     110
+ 172   wval %7FFF LAND other
+             **** ERROR     110
+ 192   wval %FFFF LAND back
+             **** ERROR     110
+ 193   wval %FFFF LAND fwd
+             **** ERROR     110
+ 194   wval %FFFF LAND xdat
+             **** ERROR     110
+ 195   wval %FFFF LAND other
+             **** ERROR     110
+ 215   wval %8000 LAND back
+             **** ERROR     110
+ 216   wval %8000 LAND fwd
+             **** ERROR     110
+ 217   wval %8000 LAND xdat
+             **** ERROR     110
+ 218   wval %8000 LAND other
+             **** ERROR     110
+ 238   wval %12345678 LAND back
+             **** ERROR     110
+ 239   wval %12345678 LAND fwd
+             **** ERROR     110
+ 240   wval %12345678 LAND xdat
+             **** ERROR     110
+ 241   wval %12345678 LAND other
+             **** ERROR     110
+ 261   wval %FFFFFFFF LAND back
+             **** ERROR     110
+ 262   wval %FFFFFFFF LAND fwd
+             **** ERROR     110
+ 263   wval %FFFFFFFF LAND xdat
+             **** ERROR     110
+ 264   wval %FFFFFFFF LAND other
+             **** ERROR     110
+ 284   wval 'A' LAND back
+             **** ERROR     110
+ 285   wval 'A' LAND fwd
+             **** ERROR     110
+ 286   wval 'A' LAND xdat
+             **** ERROR     110
+ 287   wval 'A' LAND other
+             **** ERROR     110
+ 307   wval 'AB' LAND back
+             **** ERROR     110
+ 308   wval 'AB' LAND fwd
+             **** ERROR     110
+ 309   wval 'AB' LAND xdat
+             **** ERROR     110
+ 310   wval 'AB' LAND other
+             **** ERROR     110
+ 330   wval K LAND back
+             **** ERROR     110
+ 331   wval K LAND fwd
+             **** ERROR     110
+ 332   wval K LAND xdat
+             **** ERROR     110
+ 333   wval K LAND other
+             **** ERROR     110
+ 353   wval KN LAND back
+             **** ERROR     110
+ 354   wval KN LAND fwd
+             **** ERROR     110
+ 355   wval KN LAND xdat
+             **** ERROR     110
+ 356   wval KN LAND other
+             **** ERROR     110
+ 376   wval SIZEOF REC LAND back
+             **** ERROR     110
+ 377   wval SIZEOF REC LAND fwd
+             **** ERROR     110
+ 378   wval SIZEOF REC LAND xdat
+             **** ERROR     110
+ 379   wval SIZEOF REC LAND other
+             **** ERROR     110
+ 383   wval back LAND 0
+             **** ERROR     110
+ 384   wval back LAND 1
+             **** ERROR     110
+ 385   wval back LAND 5
+             **** ERROR     110
+ 386   wval back LAND -5
+             **** ERROR     110
+ 387   wval back LAND %7F
+             **** ERROR     110
+ 388   wval back LAND %FF
+             **** ERROR     110
+ 389   wval back LAND %7FFF
+             **** ERROR     110
+ 390   wval back LAND %FFFF
+             **** ERROR     110
+ 391   wval back LAND %8000
+             **** ERROR     110
+ 392   wval back LAND %12345678
+             **** ERROR     110
+ 393   wval back LAND %FFFFFFFF
+             **** ERROR     110
+ 394   wval back LAND 'A'
+             **** ERROR     110
+ 395   wval back LAND 'AB'
+             **** ERROR     110
+ 396   wval back LAND K
+             **** ERROR     110
+ 397   wval back LAND KN
+             **** ERROR     110
+ 398   wval back LAND SIZEOF REC
+             **** ERROR     110
+ 399   wval back LAND back
+             **** ERROR     110
+ 400   wval back LAND fwd
+             **** ERROR     110
+ 401   wval back LAND xdat
+             **** ERROR     110
+ 402   wval back LAND other
+             **** ERROR     110
+ 403   wval back LAND 33
+             **** ERROR     110
+ 404   wval back LAND 16
+             **** ERROR     110
+ 405   wval back LAND 32
+             **** ERROR     110
+ 406   wval fwd LAND 0
+             **** ERROR     110
+ 407   wval fwd LAND 1
+             **** ERROR     110
+ 408   wval fwd LAND 5
+             **** ERROR     110
+ 409   wval fwd LAND -5
+             **** ERROR     110
+ 410   wval fwd LAND %7F
+             **** ERROR     110
+ 411   wval fwd LAND %FF
+             **** ERROR     110
+ 412   wval fwd LAND %7FFF
+             **** ERROR     110
+ 413   wval fwd LAND %FFFF
+             **** ERROR     110
+ 414   wval fwd LAND %8000
+             **** ERROR     110
+ 415   wval fwd LAND %12345678
+             **** ERROR     110
+ 416   wval fwd LAND %FFFFFFFF
+             **** ERROR     110
+ 417   wval fwd LAND 'A'
+             **** ERROR     110
+ 418   wval fwd LAND 'AB'
+             **** ERROR     110
+ 419   wval fwd LAND K
+             **** ERROR     110
+ 420   wval fwd LAND KN
+             **** ERROR     110
+ 421   wval fwd LAND SIZEOF REC
+             **** ERROR     110
+ 422   wval fwd LAND back
+             **** ERROR     110
+ 423   wval fwd LAND fwd
+             **** ERROR     110
+ 424   wval fwd LAND xdat
+             **** ERROR     110
+ 425   wval fwd LAND other
+             **** ERROR     110
+ 426   wval fwd LAND 33
+             **** ERROR     110
+ 427   wval fwd LAND 16
+             **** ERROR     110
+ 428   wval fwd LAND 32
+             **** ERROR     110
+ 429   wval xdat LAND 0
+             **** ERROR     110
+ 430   wval xdat LAND 1
+             **** ERROR     110
+ 431   wval xdat LAND 5
+             **** ERROR     110
+ 432   wval xdat LAND -5
+             **** ERROR     110
+ 433   wval xdat LAND %7F
+             **** ERROR     110
+ 434   wval xdat LAND %FF
+             **** ERROR     110
+ 435   wval xdat LAND %7FFF
+             **** ERROR     110
+ 436   wval xdat LAND %FFFF
+             **** ERROR     110
+ 437   wval xdat LAND %8000
+             **** ERROR     110
+ 438   wval xdat LAND %12345678
+             **** ERROR     110
+ 439   wval xdat LAND %FFFFFFFF
+             **** ERROR     110
+ 440   wval xdat LAND 'A'
+             **** ERROR     110
+ 441   wval xdat LAND 'AB'
+             **** ERROR     110
+ 442   wval xdat LAND K
+             **** ERROR     110
+ 443   wval xdat LAND KN
+             **** ERROR     110
+ 444   wval xdat LAND SIZEOF REC
+             **** ERROR     110
+ 445   wval xdat LAND back
+             **** ERROR     110
+ 446   wval xdat LAND fwd
+             **** ERROR     110
+ 447   wval xdat LAND xdat
+             **** ERROR     110
+ 448   wval xdat LAND other
+             **** ERROR     110
+ 449   wval xdat LAND 33
+             **** ERROR     110
+ 450   wval xdat LAND 16
+             **** ERROR     110
+ 451   wval xdat LAND 32
+             **** ERROR     110
+ 452   wval other LAND 0
+             **** ERROR     110
+ 453   wval other LAND 1
+             **** ERROR     110
+ 454   wval other LAND 5
+             **** ERROR     110
+ 455   wval other LAND -5
+             **** ERROR     110
+ 456   wval other LAND %7F
+             **** ERROR     110
+ 457   wval other LAND %FF
+             **** ERROR     110
+ 458   wval other LAND %7FFF
+             **** ERROR     110
+ 459   wval other LAND %FFFF
+             **** ERROR     110
+ 460   wval other LAND %8000
+             **** ERROR     110
+ 461   wval other LAND %12345678
+             **** ERROR     110
+ 462   wval other LAND %FFFFFFFF
+             **** ERROR     110
+ 463   wval other LAND 'A'
+             **** ERROR     110
+ 464   wval other LAND 'AB'
+             **** ERROR     110
+ 465   wval other LAND K
+             **** ERROR     110
+ 466   wval other LAND KN
+             **** ERROR     110
+ 467   wval other LAND SIZEOF REC
+             **** ERROR     110
+ 468   wval other LAND back
+             **** ERROR     110
+ 469   wval other LAND fwd
+             **** ERROR     110
+ 470   wval other LAND xdat
+             **** ERROR     110
+ 471   wval other LAND other
+             **** ERROR     110
+ 472   wval other LAND 33
+             **** ERROR     110
+ 473   wval other LAND 16
+             **** ERROR     110
+ 474   wval other LAND 32
+             **** ERROR     110
+ 491   wval 33 LAND back
+             **** ERROR     110
+ 492   wval 33 LAND fwd
+             **** ERROR     110
+ 493   wval 33 LAND xdat
+             **** ERROR     110
+ 494   wval 33 LAND other
+             **** ERROR     110
+ 514   wval 16 LAND back
+             **** ERROR     110
+ 515   wval 16 LAND fwd
+             **** ERROR     110
+ 516   wval 16 LAND xdat
+             **** ERROR     110
+ 517   wval 16 LAND other
+             **** ERROR     110
+ 537   wval 32 LAND back
+             **** ERROR     110
+ 538   wval 32 LAND fwd
+             **** ERROR     110
+ 539   wval 32 LAND xdat
+             **** ERROR     110
+ 540   wval 32 LAND other
+             **** ERROR     110
+
+ 168 errors

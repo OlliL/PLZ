@@ -1,0 +1,18 @@
+  14   a2 ARRAY [4 * WORD]
+             **** ERROR      42
+  14   a2 ARRAY [4 * WORD]
+             **** ERROR      65
+  15   a3 ARRAY [* ARRAY [* BYTE]] := ['ab']
+             **** ERROR      66
+  15   a3 ARRAY [* ARRAY [* BYTE]] := ['ab']
+             **** ERROR      63
+  15   a3 ARRAY [* ARRAY [* BYTE]] := ['ab']
+             **** ERROR      65
+  15   a3 ARRAY [* ARRAY [* BYTE]] := ['ab']
+             **** ERROR      42
+  15   a3 ARRAY [* ARRAY [* BYTE]] := ['ab']
+             **** ERROR     100
+  15   a3 ARRAY [* ARRAY [* BYTE]] := ['ab']
+             **** ERROR      62
+
+   8 errors

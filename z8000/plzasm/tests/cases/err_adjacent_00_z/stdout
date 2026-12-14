@@ -1,0 +1,8 @@
+  16   ld r5,wv%
+             **** ERROR       1
+  16   ld r5,wv%
+             **** ERROR      13
+  16   ld r5,wv%
+             **** ERROR      91
+
+   3 errors

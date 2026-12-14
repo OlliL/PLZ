@@ -1,0 +1,18 @@
+  16   $IF REC $THEN
+             **** ERROR     183
+  17   $FI
+             **** ERROR     182
+  18   $IF $LISTON $THEN
+             **** ERROR     183
+  19   $FI
+             **** ERROR     182
+  20   $IF ARRAY $THEN
+             **** ERROR     183
+  21   $FI
+             **** ERROR     182
+  22   $IF r3 $THEN
+             **** ERROR     183
+  23   $FI
+             **** ERROR     182
+
+   8 errors

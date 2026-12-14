@@ -1,0 +1,6 @@
+  15   var1 BYTE := ?
+             **** ERROR     112
+  15   var1 BYTE := ?
+             **** ERROR      62
+
+   2 errors

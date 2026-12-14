@@ -1,0 +1,8 @@
+  16   ld r5,#'abc
+             **** ERROR     199
+  16   ld r5,#'abc
+             **** ERROR      90
+  19 END t
+             **** ERROR       5
+
+   3 errors

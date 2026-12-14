@@ -1,0 +1,6 @@
+  16   ld r5,rec[1]
+             **** ERROR     103
+  16   ld r5,rec[1]
+             **** ERROR      91
+
+   2 errors

@@ -1,0 +1,6 @@
+  15   var1 ARRAY [3 REC] := [[1 2 3 4] ...]
+             **** ERROR      42
+  15   var1 ARRAY [3 REC] := [[1 2 3 4] ...]
+             **** ERROR      62
+
+   2 errors

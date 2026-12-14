@@ -1,0 +1,30 @@
+   5 	IF f THEN
+             **** ERROR      90
+   5 	IF f THEN
+             **** ERROR      91
+   7 	FI
+             **** ERROR      91
+   8 	IF f THEN
+             **** ERROR      90
+   8 	IF f THEN
+             **** ERROR      91
+  10 	ELSE
+             **** ERROR      91
+  12 	FI
+             **** ERROR      91
+  13 	IF t THEN
+             **** ERROR      90
+  13 	IF t THEN
+             **** ERROR      91
+  15 	FI
+             **** ERROR      91
+  16 	IF t THEN
+             **** ERROR      90
+  16 	IF t THEN
+             **** ERROR      91
+  18 	ELSE
+             **** ERROR      91
+  20 	FI
+             **** ERROR      91
+
+  14 errors

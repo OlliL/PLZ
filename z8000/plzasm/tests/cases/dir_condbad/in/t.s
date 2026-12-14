@@ -1,0 +1,19 @@
+t MODULE
+CONSTANT
+K := 7
+EXTERNAL
+ext WORD
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	$IF 1 $THEN
+	nop
+	$ELSE
+	$ELSE
+	$FI
+	$FI
+	$THEN
+	$IF ext $THEN
+	$FI
+END tproc
+END t

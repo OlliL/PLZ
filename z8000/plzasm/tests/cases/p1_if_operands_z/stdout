@@ -1,0 +1,44 @@
+  35   $IF -5 $THEN
+             **** ERROR     183
+  35   $IF -5 $THEN
+             **** ERROR      91
+  35   $IF -5 $THEN
+             **** ERROR     185
+  35   $IF -5 $THEN
+             **** ERROR     182
+  37   $ELSE
+             **** ERROR     182
+  39   $FI
+             **** ERROR     182
+  95   $IF SIZEOF REC $THEN
+             **** ERROR     183
+  95   $IF SIZEOF REC $THEN
+             **** ERROR      91
+  95   $IF SIZEOF REC $THEN
+             **** ERROR     185
+  95   $IF SIZEOF REC $THEN
+             **** ERROR     182
+  97   $ELSE
+             **** ERROR     182
+  99   $FI
+             **** ERROR     182
+ 140   $IF SIZEOF dB $THEN
+             **** ERROR     183
+ 140   $IF SIZEOF dB $THEN
+             **** ERROR      91
+ 140   $IF SIZEOF dB $THEN
+             **** ERROR     185
+ 140   $IF SIZEOF dB $THEN
+             **** ERROR     182
+ 142   $ELSE
+             **** ERROR     182
+ 144   $FI
+             **** ERROR     182
+ 145   $IF 1 + 1 $THEN
+             **** ERROR      91
+ 145   $IF 1 + 1 $THEN
+             **** ERROR     185
+ 145   $IF 1 + 1 $THEN
+             **** ERROR     182
+
+  21 errors

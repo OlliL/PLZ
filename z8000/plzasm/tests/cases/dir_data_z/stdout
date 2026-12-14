@@ -1,0 +1,16 @@
+   9   c WORD := 3
+             **** ERROR      62
+  13   e WORD
+             **** ERROR      62
+  16   f BYTE
+             **** ERROR      62
+  18   g BYTE
+             **** ERROR      62
+  20   h WORD
+             **** ERROR      62
+  23   ld r5,a
+             **** ERROR      62
+  25   ld r5,e
+             **** ERROR      50
+
+   7 errors

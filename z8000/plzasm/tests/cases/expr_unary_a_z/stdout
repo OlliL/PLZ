@@ -1,0 +1,42 @@
+  31   ld r5,-back
+             **** ERROR     110
+  32   ld r5,-fwd
+             **** ERROR     110
+  33   ld r5,-xdat
+             **** ERROR     110
+  34   ld r5,-other
+             **** ERROR     110
+  77   ld r5,LNOT back
+             **** ERROR     110
+  78   ld r5,LNOT fwd
+             **** ERROR     110
+  79   ld r5,LNOT xdat
+             **** ERROR     110
+  80   ld r5,LNOT other
+             **** ERROR     110
+ 100   ld r5,- -back
+             **** ERROR     110
+ 101   ld r5,- -fwd
+             **** ERROR     110
+ 102   ld r5,- -xdat
+             **** ERROR     110
+ 103   ld r5,- -other
+             **** ERROR     110
+ 123   ld r5,LNOT LNOT back
+             **** ERROR     110
+ 124   ld r5,LNOT LNOT fwd
+             **** ERROR     110
+ 125   ld r5,LNOT LNOT xdat
+             **** ERROR     110
+ 126   ld r5,LNOT LNOT other
+             **** ERROR     110
+ 146   ld r5,-(back)
+             **** ERROR     110
+ 147   ld r5,-(fwd)
+             **** ERROR     110
+ 148   ld r5,-(xdat)
+             **** ERROR     110
+ 149   ld r5,-(other)
+             **** ERROR     110
+
+  20 errors

@@ -1,0 +1,338 @@
+  31   ldl rr4,#(0 MOD back)
+             **** ERROR     110
+  32   ldl rr4,#(0 MOD fwd)
+             **** ERROR     110
+  33   ldl rr4,#(0 MOD xdat)
+             **** ERROR     110
+  34   ldl rr4,#(0 MOD other)
+             **** ERROR     110
+  54   ldl rr4,#(1 MOD back)
+             **** ERROR     110
+  55   ldl rr4,#(1 MOD fwd)
+             **** ERROR     110
+  56   ldl rr4,#(1 MOD xdat)
+             **** ERROR     110
+  57   ldl rr4,#(1 MOD other)
+             **** ERROR     110
+  77   ldl rr4,#(5 MOD back)
+             **** ERROR     110
+  78   ldl rr4,#(5 MOD fwd)
+             **** ERROR     110
+  79   ldl rr4,#(5 MOD xdat)
+             **** ERROR     110
+  80   ldl rr4,#(5 MOD other)
+             **** ERROR     110
+ 100   ldl rr4,#(-5 MOD back)
+             **** ERROR     110
+ 101   ldl rr4,#(-5 MOD fwd)
+             **** ERROR     110
+ 102   ldl rr4,#(-5 MOD xdat)
+             **** ERROR     110
+ 103   ldl rr4,#(-5 MOD other)
+             **** ERROR     110
+ 123   ldl rr4,#(%7F MOD back)
+             **** ERROR     110
+ 124   ldl rr4,#(%7F MOD fwd)
+             **** ERROR     110
+ 125   ldl rr4,#(%7F MOD xdat)
+             **** ERROR     110
+ 126   ldl rr4,#(%7F MOD other)
+             **** ERROR     110
+ 146   ldl rr4,#(%FF MOD back)
+             **** ERROR     110
+ 147   ldl rr4,#(%FF MOD fwd)
+             **** ERROR     110
+ 148   ldl rr4,#(%FF MOD xdat)
+             **** ERROR     110
+ 149   ldl rr4,#(%FF MOD other)
+             **** ERROR     110
+ 169   ldl rr4,#(%7FFF MOD back)
+             **** ERROR     110
+ 170   ldl rr4,#(%7FFF MOD fwd)
+             **** ERROR     110
+ 171   ldl rr4,#(%7FFF MOD xdat)
+             **** ERROR     110
+ 172   ldl rr4,#(%7FFF MOD other)
+             **** ERROR     110
+ 192   ldl rr4,#(%FFFF MOD back)
+             **** ERROR     110
+ 193   ldl rr4,#(%FFFF MOD fwd)
+             **** ERROR     110
+ 194   ldl rr4,#(%FFFF MOD xdat)
+             **** ERROR     110
+ 195   ldl rr4,#(%FFFF MOD other)
+             **** ERROR     110
+ 215   ldl rr4,#(%8000 MOD back)
+             **** ERROR     110
+ 216   ldl rr4,#(%8000 MOD fwd)
+             **** ERROR     110
+ 217   ldl rr4,#(%8000 MOD xdat)
+             **** ERROR     110
+ 218   ldl rr4,#(%8000 MOD other)
+             **** ERROR     110
+ 238   ldl rr4,#(%12345678 MOD back)
+             **** ERROR     110
+ 239   ldl rr4,#(%12345678 MOD fwd)
+             **** ERROR     110
+ 240   ldl rr4,#(%12345678 MOD xdat)
+             **** ERROR     110
+ 241   ldl rr4,#(%12345678 MOD other)
+             **** ERROR     110
+ 261   ldl rr4,#(%FFFFFFFF MOD back)
+             **** ERROR     110
+ 262   ldl rr4,#(%FFFFFFFF MOD fwd)
+             **** ERROR     110
+ 263   ldl rr4,#(%FFFFFFFF MOD xdat)
+             **** ERROR     110
+ 264   ldl rr4,#(%FFFFFFFF MOD other)
+             **** ERROR     110
+ 284   ldl rr4,#('A' MOD back)
+             **** ERROR     110
+ 285   ldl rr4,#('A' MOD fwd)
+             **** ERROR     110
+ 286   ldl rr4,#('A' MOD xdat)
+             **** ERROR     110
+ 287   ldl rr4,#('A' MOD other)
+             **** ERROR     110
+ 307   ldl rr4,#('AB' MOD back)
+             **** ERROR     110
+ 308   ldl rr4,#('AB' MOD fwd)
+             **** ERROR     110
+ 309   ldl rr4,#('AB' MOD xdat)
+             **** ERROR     110
+ 310   ldl rr4,#('AB' MOD other)
+             **** ERROR     110
+ 330   ldl rr4,#(K MOD back)
+             **** ERROR     110
+ 331   ldl rr4,#(K MOD fwd)
+             **** ERROR     110
+ 332   ldl rr4,#(K MOD xdat)
+             **** ERROR     110
+ 333   ldl rr4,#(K MOD other)
+             **** ERROR     110
+ 353   ldl rr4,#(KN MOD back)
+             **** ERROR     110
+ 354   ldl rr4,#(KN MOD fwd)
+             **** ERROR     110
+ 355   ldl rr4,#(KN MOD xdat)
+             **** ERROR     110
+ 356   ldl rr4,#(KN MOD other)
+             **** ERROR     110
+ 376   ldl rr4,#(SIZEOF REC MOD back)
+             **** ERROR     110
+ 377   ldl rr4,#(SIZEOF REC MOD fwd)
+             **** ERROR     110
+ 378   ldl rr4,#(SIZEOF REC MOD xdat)
+             **** ERROR     110
+ 379   ldl rr4,#(SIZEOF REC MOD other)
+             **** ERROR     110
+ 383   ldl rr4,#(back MOD 0)
+             **** ERROR     110
+ 384   ldl rr4,#(back MOD 1)
+             **** ERROR     110
+ 385   ldl rr4,#(back MOD 5)
+             **** ERROR     110
+ 386   ldl rr4,#(back MOD -5)
+             **** ERROR     110
+ 387   ldl rr4,#(back MOD %7F)
+             **** ERROR     110
+ 388   ldl rr4,#(back MOD %FF)
+             **** ERROR     110
+ 389   ldl rr4,#(back MOD %7FFF)
+             **** ERROR     110
+ 390   ldl rr4,#(back MOD %FFFF)
+             **** ERROR     110
+ 391   ldl rr4,#(back MOD %8000)
+             **** ERROR     110
+ 392   ldl rr4,#(back MOD %12345678)
+             **** ERROR     110
+ 393   ldl rr4,#(back MOD %FFFFFFFF)
+             **** ERROR     110
+ 394   ldl rr4,#(back MOD 'A')
+             **** ERROR     110
+ 395   ldl rr4,#(back MOD 'AB')
+             **** ERROR     110
+ 396   ldl rr4,#(back MOD K)
+             **** ERROR     110
+ 397   ldl rr4,#(back MOD KN)
+             **** ERROR     110
+ 398   ldl rr4,#(back MOD SIZEOF REC)
+             **** ERROR     110
+ 399   ldl rr4,#(back MOD back)
+             **** ERROR     110
+ 400   ldl rr4,#(back MOD fwd)
+             **** ERROR     110
+ 401   ldl rr4,#(back MOD xdat)
+             **** ERROR     110
+ 402   ldl rr4,#(back MOD other)
+             **** ERROR     110
+ 403   ldl rr4,#(back MOD 33)
+             **** ERROR     110
+ 404   ldl rr4,#(back MOD 16)
+             **** ERROR     110
+ 405   ldl rr4,#(back MOD 32)
+             **** ERROR     110
+ 406   ldl rr4,#(fwd MOD 0)
+             **** ERROR     110
+ 407   ldl rr4,#(fwd MOD 1)
+             **** ERROR     110
+ 408   ldl rr4,#(fwd MOD 5)
+             **** ERROR     110
+ 409   ldl rr4,#(fwd MOD -5)
+             **** ERROR     110
+ 410   ldl rr4,#(fwd MOD %7F)
+             **** ERROR     110
+ 411   ldl rr4,#(fwd MOD %FF)
+             **** ERROR     110
+ 412   ldl rr4,#(fwd MOD %7FFF)
+             **** ERROR     110
+ 413   ldl rr4,#(fwd MOD %FFFF)
+             **** ERROR     110
+ 414   ldl rr4,#(fwd MOD %8000)
+             **** ERROR     110
+ 415   ldl rr4,#(fwd MOD %12345678)
+             **** ERROR     110
+ 416   ldl rr4,#(fwd MOD %FFFFFFFF)
+             **** ERROR     110
+ 417   ldl rr4,#(fwd MOD 'A')
+             **** ERROR     110
+ 418   ldl rr4,#(fwd MOD 'AB')
+             **** ERROR     110
+ 419   ldl rr4,#(fwd MOD K)
+             **** ERROR     110
+ 420   ldl rr4,#(fwd MOD KN)
+             **** ERROR     110
+ 421   ldl rr4,#(fwd MOD SIZEOF REC)
+             **** ERROR     110
+ 422   ldl rr4,#(fwd MOD back)
+             **** ERROR     110
+ 423   ldl rr4,#(fwd MOD fwd)
+             **** ERROR     110
+ 424   ldl rr4,#(fwd MOD xdat)
+             **** ERROR     110
+ 425   ldl rr4,#(fwd MOD other)
+             **** ERROR     110
+ 426   ldl rr4,#(fwd MOD 33)
+             **** ERROR     110
+ 427   ldl rr4,#(fwd MOD 16)
+             **** ERROR     110
+ 428   ldl rr4,#(fwd MOD 32)
+             **** ERROR     110
+ 429   ldl rr4,#(xdat MOD 0)
+             **** ERROR     110
+ 430   ldl rr4,#(xdat MOD 1)
+             **** ERROR     110
+ 431   ldl rr4,#(xdat MOD 5)
+             **** ERROR     110
+ 432   ldl rr4,#(xdat MOD -5)
+             **** ERROR     110
+ 433   ldl rr4,#(xdat MOD %7F)
+             **** ERROR     110
+ 434   ldl rr4,#(xdat MOD %FF)
+             **** ERROR     110
+ 435   ldl rr4,#(xdat MOD %7FFF)
+             **** ERROR     110
+ 436   ldl rr4,#(xdat MOD %FFFF)
+             **** ERROR     110
+ 437   ldl rr4,#(xdat MOD %8000)
+             **** ERROR     110
+ 438   ldl rr4,#(xdat MOD %12345678)
+             **** ERROR     110
+ 439   ldl rr4,#(xdat MOD %FFFFFFFF)
+             **** ERROR     110
+ 440   ldl rr4,#(xdat MOD 'A')
+             **** ERROR     110
+ 441   ldl rr4,#(xdat MOD 'AB')
+             **** ERROR     110
+ 442   ldl rr4,#(xdat MOD K)
+             **** ERROR     110
+ 443   ldl rr4,#(xdat MOD KN)
+             **** ERROR     110
+ 444   ldl rr4,#(xdat MOD SIZEOF REC)
+             **** ERROR     110
+ 445   ldl rr4,#(xdat MOD back)
+             **** ERROR     110
+ 446   ldl rr4,#(xdat MOD fwd)
+             **** ERROR     110
+ 447   ldl rr4,#(xdat MOD xdat)
+             **** ERROR     110
+ 448   ldl rr4,#(xdat MOD other)
+             **** ERROR     110
+ 449   ldl rr4,#(xdat MOD 33)
+             **** ERROR     110
+ 450   ldl rr4,#(xdat MOD 16)
+             **** ERROR     110
+ 451   ldl rr4,#(xdat MOD 32)
+             **** ERROR     110
+ 452   ldl rr4,#(other MOD 0)
+             **** ERROR     110
+ 453   ldl rr4,#(other MOD 1)
+             **** ERROR     110
+ 454   ldl rr4,#(other MOD 5)
+             **** ERROR     110
+ 455   ldl rr4,#(other MOD -5)
+             **** ERROR     110
+ 456   ldl rr4,#(other MOD %7F)
+             **** ERROR     110
+ 457   ldl rr4,#(other MOD %FF)
+             **** ERROR     110
+ 458   ldl rr4,#(other MOD %7FFF)
+             **** ERROR     110
+ 459   ldl rr4,#(other MOD %FFFF)
+             **** ERROR     110
+ 460   ldl rr4,#(other MOD %8000)
+             **** ERROR     110
+ 461   ldl rr4,#(other MOD %12345678)
+             **** ERROR     110
+ 462   ldl rr4,#(other MOD %FFFFFFFF)
+             **** ERROR     110
+ 463   ldl rr4,#(other MOD 'A')
+             **** ERROR     110
+ 464   ldl rr4,#(other MOD 'AB')
+             **** ERROR     110
+ 465   ldl rr4,#(other MOD K)
+             **** ERROR     110
+ 466   ldl rr4,#(other MOD KN)
+             **** ERROR     110
+ 467   ldl rr4,#(other MOD SIZEOF REC)
+             **** ERROR     110
+ 468   ldl rr4,#(other MOD back)
+             **** ERROR     110
+ 469   ldl rr4,#(other MOD fwd)
+             **** ERROR     110
+ 470   ldl rr4,#(other MOD xdat)
+             **** ERROR     110
+ 471   ldl rr4,#(other MOD other)
+             **** ERROR     110
+ 472   ldl rr4,#(other MOD 33)
+             **** ERROR     110
+ 473   ldl rr4,#(other MOD 16)
+             **** ERROR     110
+ 474   ldl rr4,#(other MOD 32)
+             **** ERROR     110
+ 491   ldl rr4,#(33 MOD back)
+             **** ERROR     110
+ 492   ldl rr4,#(33 MOD fwd)
+             **** ERROR     110
+ 493   ldl rr4,#(33 MOD xdat)
+             **** ERROR     110
+ 494   ldl rr4,#(33 MOD other)
+             **** ERROR     110
+ 514   ldl rr4,#(16 MOD back)
+             **** ERROR     110
+ 515   ldl rr4,#(16 MOD fwd)
+             **** ERROR     110
+ 516   ldl rr4,#(16 MOD xdat)
+             **** ERROR     110
+ 517   ldl rr4,#(16 MOD other)
+             **** ERROR     110
+ 537   ldl rr4,#(32 MOD back)
+             **** ERROR     110
+ 538   ldl rr4,#(32 MOD fwd)
+             **** ERROR     110
+ 539   ldl rr4,#(32 MOD xdat)
+             **** ERROR     110
+ 540   ldl rr4,#(32 MOD other)
+             **** ERROR     110
+
+ 168 errors

@@ -1,0 +1,4 @@
+  17   var1 BYTE := 256
+             **** ERROR     120
+
+   1 error 

@@ -1,0 +1,6 @@
+   9 	CASE 0 THEN
+             **** ERROR      92
+  11 	CASE 1000 2000 %FFFF THEN
+             **** ERROR      92
+
+   2 errors

@@ -1,0 +1,4 @@
+  18 	CASE ext THEN
+             **** ERROR      50
+
+   1 error 

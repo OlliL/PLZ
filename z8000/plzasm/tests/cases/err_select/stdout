@@ -1,0 +1,36 @@
+  16   IF rq0 CASE 1 THEN
+             **** ERROR      90
+  16   IF rq0 CASE 1 THEN
+             **** ERROR      91
+  17   FI
+             **** ERROR      91
+  21   IF @rr4
+             **** ERROR      92
+  21   IF @rr4
+             **** ERROR      90
+  21   IF @rr4
+             **** ERROR      91
+  22   CASE 1 THEN
+             **** ERROR      91
+  23   FI
+             **** ERROR      91
+  24   IF #3
+             **** ERROR      90
+  25   CASE 1 THEN
+             **** ERROR      91
+  26   FI
+             **** ERROR      91
+  27   IF wv
+             **** ERROR      90
+  28   CASE 1 THEN
+             **** ERROR      91
+  29   FI
+             **** ERROR      91
+  30   IF fcw
+             **** ERROR      90
+  31   CASE 1 THEN
+             **** ERROR      91
+  32   FI
+             **** ERROR      91
+
+  17 errors

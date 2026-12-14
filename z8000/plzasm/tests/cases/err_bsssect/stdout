@@ -1,0 +1,14 @@
+  17   nop
+             **** ERROR      84
+  18   wval 1
+             **** ERROR      84
+  19   bval 1
+             **** ERROR      84
+  21   lval 1
+             **** ERROR      84
+  22   ld r5,#1
+             **** ERROR      84
+  23   ret
+             **** ERROR      84
+
+   6 errors

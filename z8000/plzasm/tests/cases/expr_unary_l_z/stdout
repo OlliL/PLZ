@@ -1,0 +1,42 @@
+  31   ldl rr4,#(-back)
+             **** ERROR     110
+  32   ldl rr4,#(-fwd)
+             **** ERROR     110
+  33   ldl rr4,#(-xdat)
+             **** ERROR     110
+  34   ldl rr4,#(-other)
+             **** ERROR     110
+  77   ldl rr4,#(LNOT back)
+             **** ERROR     110
+  78   ldl rr4,#(LNOT fwd)
+             **** ERROR     110
+  79   ldl rr4,#(LNOT xdat)
+             **** ERROR     110
+  80   ldl rr4,#(LNOT other)
+             **** ERROR     110
+ 100   ldl rr4,#(- -back)
+             **** ERROR     110
+ 101   ldl rr4,#(- -fwd)
+             **** ERROR     110
+ 102   ldl rr4,#(- -xdat)
+             **** ERROR     110
+ 103   ldl rr4,#(- -other)
+             **** ERROR     110
+ 123   ldl rr4,#(LNOT LNOT back)
+             **** ERROR     110
+ 124   ldl rr4,#(LNOT LNOT fwd)
+             **** ERROR     110
+ 125   ldl rr4,#(LNOT LNOT xdat)
+             **** ERROR     110
+ 126   ldl rr4,#(LNOT LNOT other)
+             **** ERROR     110
+ 146   ldl rr4,#(-(back))
+             **** ERROR     110
+ 147   ldl rr4,#(-(fwd))
+             **** ERROR     110
+ 148   ldl rr4,#(-(xdat))
+             **** ERROR     110
+ 149   ldl rr4,#(-(other))
+             **** ERROR     110
+
+  20 errors

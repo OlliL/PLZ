@@ -1,0 +1,10 @@
+  18   ld r5,|ext+%100|
+             **** ERROR     226
+  19   ld r5,|ext+300|
+             **** ERROR     226
+  21   ld r5,|ext-1|
+             **** ERROR     226
+  22   ldl rr4,|ext+%100|
+             **** ERROR     226
+
+   4 errors

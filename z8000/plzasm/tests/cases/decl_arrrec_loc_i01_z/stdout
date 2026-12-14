@@ -1,0 +1,8 @@
+  17   var1 ARRAY [3 REC] := [[1 2 3 4] ...]
+             **** ERROR      42
+  17   var1 ARRAY [3 REC] := [[1 2 3 4] ...]
+             **** ERROR      70
+  20   ld r5,var1[1].w
+             **** ERROR      62
+
+   3 errors

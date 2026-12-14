@@ -1,0 +1,20 @@
+   9 	CASE 0 THEN
+             **** ERROR      92
+  11 	CASE 1 THEN
+             **** ERROR      92
+  13 	CASE 2 THEN
+             **** ERROR      92
+  15 	CASE 3 THEN
+             **** ERROR      92
+  17 	CASE 4 THEN
+             **** ERROR      92
+  19 	CASE 5 THEN
+             **** ERROR      92
+  21 	CASE 6 THEN
+             **** ERROR      92
+  23 	CASE 7 THEN
+             **** ERROR      92
+  25 	CASE 1000 2000 %FFFF THEN
+             **** ERROR      92
+
+   9 errors

@@ -1,0 +1,11 @@
+Symbol Table Overflow
+1706   n1693 WORD
+             **** ERROR     241
+1706   n1693 WORD
+             **** ERROR     231
+2119 END t
+             **** ERROR      60
+2119 END t
+             **** ERROR       5
+
+   4 errors

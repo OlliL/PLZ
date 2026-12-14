@@ -1,0 +1,422 @@
+  31   ldb rl5,#(0 LAND back)
+             **** ERROR     110
+  32   ldb rl5,#(0 LAND fwd)
+             **** ERROR     110
+  33   ldb rl5,#(0 LAND xdat)
+             **** ERROR     110
+  34   ldb rl5,#(0 LAND other)
+             **** ERROR     110
+  54   ldb rl5,#(1 LAND back)
+             **** ERROR     110
+  55   ldb rl5,#(1 LAND fwd)
+             **** ERROR     110
+  56   ldb rl5,#(1 LAND xdat)
+             **** ERROR     110
+  57   ldb rl5,#(1 LAND other)
+             **** ERROR     110
+  77   ldb rl5,#(5 LAND back)
+             **** ERROR     110
+  78   ldb rl5,#(5 LAND fwd)
+             **** ERROR     110
+  79   ldb rl5,#(5 LAND xdat)
+             **** ERROR     110
+  80   ldb rl5,#(5 LAND other)
+             **** ERROR     110
+  90   ldb rl5,#(-5 LAND %7FFF)
+             **** ERROR     120
+  92   ldb rl5,#(-5 LAND %8000)
+             **** ERROR     120
+  93   ldb rl5,#(-5 LAND %12345678)
+             **** ERROR     120
+  96   ldb rl5,#(-5 LAND 'AB')
+             **** ERROR     120
+ 100   ldb rl5,#(-5 LAND back)
+             **** ERROR     110
+ 101   ldb rl5,#(-5 LAND fwd)
+             **** ERROR     110
+ 102   ldb rl5,#(-5 LAND xdat)
+             **** ERROR     110
+ 103   ldb rl5,#(-5 LAND other)
+             **** ERROR     110
+ 123   ldb rl5,#(%7F LAND back)
+             **** ERROR     110
+ 124   ldb rl5,#(%7F LAND fwd)
+             **** ERROR     110
+ 125   ldb rl5,#(%7F LAND xdat)
+             **** ERROR     110
+ 126   ldb rl5,#(%7F LAND other)
+             **** ERROR     110
+ 146   ldb rl5,#(%FF LAND back)
+             **** ERROR     110
+ 147   ldb rl5,#(%FF LAND fwd)
+             **** ERROR     110
+ 148   ldb rl5,#(%FF LAND xdat)
+             **** ERROR     110
+ 149   ldb rl5,#(%FF LAND other)
+             **** ERROR     110
+ 156   ldb rl5,#(%7FFF LAND -5)
+             **** ERROR     120
+ 159   ldb rl5,#(%7FFF LAND %7FFF)
+             **** ERROR     120
+ 160   ldb rl5,#(%7FFF LAND %FFFF)
+             **** ERROR     120
+ 162   ldb rl5,#(%7FFF LAND %12345678)
+             **** ERROR     120
+ 163   ldb rl5,#(%7FFF LAND %FFFFFFFF)
+             **** ERROR     120
+ 165   ldb rl5,#(%7FFF LAND 'AB')
+             **** ERROR     120
+ 167   ldb rl5,#(%7FFF LAND KN)
+             **** ERROR     120
+ 169   ldb rl5,#(%7FFF LAND back)
+             **** ERROR     110
+ 170   ldb rl5,#(%7FFF LAND fwd)
+             **** ERROR     110
+ 171   ldb rl5,#(%7FFF LAND xdat)
+             **** ERROR     110
+ 172   ldb rl5,#(%7FFF LAND other)
+             **** ERROR     110
+ 182   ldb rl5,#(%FFFF LAND %7FFF)
+             **** ERROR     120
+ 184   ldb rl5,#(%FFFF LAND %8000)
+             **** ERROR     120
+ 185   ldb rl5,#(%FFFF LAND %12345678)
+             **** ERROR     120
+ 188   ldb rl5,#(%FFFF LAND 'AB')
+             **** ERROR     120
+ 192   ldb rl5,#(%FFFF LAND back)
+             **** ERROR     110
+ 193   ldb rl5,#(%FFFF LAND fwd)
+             **** ERROR     110
+ 194   ldb rl5,#(%FFFF LAND xdat)
+             **** ERROR     110
+ 195   ldb rl5,#(%FFFF LAND other)
+             **** ERROR     110
+ 202   ldb rl5,#(%8000 LAND -5)
+             **** ERROR     120
+ 206   ldb rl5,#(%8000 LAND %FFFF)
+             **** ERROR     120
+ 207   ldb rl5,#(%8000 LAND %8000)
+             **** ERROR     120
+ 209   ldb rl5,#(%8000 LAND %FFFFFFFF)
+             **** ERROR     120
+ 213   ldb rl5,#(%8000 LAND KN)
+             **** ERROR     120
+ 215   ldb rl5,#(%8000 LAND back)
+             **** ERROR     110
+ 216   ldb rl5,#(%8000 LAND fwd)
+             **** ERROR     110
+ 217   ldb rl5,#(%8000 LAND xdat)
+             **** ERROR     110
+ 218   ldb rl5,#(%8000 LAND other)
+             **** ERROR     110
+ 225   ldb rl5,#(%12345678 LAND -5)
+             **** ERROR     120
+ 228   ldb rl5,#(%12345678 LAND %7FFF)
+             **** ERROR     120
+ 229   ldb rl5,#(%12345678 LAND %FFFF)
+             **** ERROR     120
+ 231   ldb rl5,#(%12345678 LAND %12345678)
+             **** ERROR     120
+ 232   ldb rl5,#(%12345678 LAND %FFFFFFFF)
+             **** ERROR     120
+ 234   ldb rl5,#(%12345678 LAND 'AB')
+             **** ERROR     120
+ 236   ldb rl5,#(%12345678 LAND KN)
+             **** ERROR     120
+ 238   ldb rl5,#(%12345678 LAND back)
+             **** ERROR     110
+ 239   ldb rl5,#(%12345678 LAND fwd)
+             **** ERROR     110
+ 240   ldb rl5,#(%12345678 LAND xdat)
+             **** ERROR     110
+ 241   ldb rl5,#(%12345678 LAND other)
+             **** ERROR     110
+ 251   ldb rl5,#(%FFFFFFFF LAND %7FFF)
+             **** ERROR     120
+ 253   ldb rl5,#(%FFFFFFFF LAND %8000)
+             **** ERROR     120
+ 254   ldb rl5,#(%FFFFFFFF LAND %12345678)
+             **** ERROR     120
+ 257   ldb rl5,#(%FFFFFFFF LAND 'AB')
+             **** ERROR     120
+ 261   ldb rl5,#(%FFFFFFFF LAND back)
+             **** ERROR     110
+ 262   ldb rl5,#(%FFFFFFFF LAND fwd)
+             **** ERROR     110
+ 263   ldb rl5,#(%FFFFFFFF LAND xdat)
+             **** ERROR     110
+ 264   ldb rl5,#(%FFFFFFFF LAND other)
+             **** ERROR     110
+ 284   ldb rl5,#('A' LAND back)
+             **** ERROR     110
+ 285   ldb rl5,#('A' LAND fwd)
+             **** ERROR     110
+ 286   ldb rl5,#('A' LAND xdat)
+             **** ERROR     110
+ 287   ldb rl5,#('A' LAND other)
+             **** ERROR     110
+ 294   ldb rl5,#('AB' LAND -5)
+             **** ERROR     120
+ 297   ldb rl5,#('AB' LAND %7FFF)
+             **** ERROR     120
+ 298   ldb rl5,#('AB' LAND %FFFF)
+             **** ERROR     120
+ 300   ldb rl5,#('AB' LAND %12345678)
+             **** ERROR     120
+ 301   ldb rl5,#('AB' LAND %FFFFFFFF)
+             **** ERROR     120
+ 303   ldb rl5,#('AB' LAND 'AB')
+             **** ERROR     120
+ 305   ldb rl5,#('AB' LAND KN)
+             **** ERROR     120
+ 307   ldb rl5,#('AB' LAND back)
+             **** ERROR     110
+ 308   ldb rl5,#('AB' LAND fwd)
+             **** ERROR     110
+ 309   ldb rl5,#('AB' LAND xdat)
+             **** ERROR     110
+ 310   ldb rl5,#('AB' LAND other)
+             **** ERROR     110
+ 330   ldb rl5,#(K LAND back)
+             **** ERROR     110
+ 331   ldb rl5,#(K LAND fwd)
+             **** ERROR     110
+ 332   ldb rl5,#(K LAND xdat)
+             **** ERROR     110
+ 333   ldb rl5,#(K LAND other)
+             **** ERROR     110
+ 343   ldb rl5,#(KN LAND %7FFF)
+             **** ERROR     120
+ 345   ldb rl5,#(KN LAND %8000)
+             **** ERROR     120
+ 346   ldb rl5,#(KN LAND %12345678)
+             **** ERROR     120
+ 349   ldb rl5,#(KN LAND 'AB')
+             **** ERROR     120
+ 353   ldb rl5,#(KN LAND back)
+             **** ERROR     110
+ 354   ldb rl5,#(KN LAND fwd)
+             **** ERROR     110
+ 355   ldb rl5,#(KN LAND xdat)
+             **** ERROR     110
+ 356   ldb rl5,#(KN LAND other)
+             **** ERROR     110
+ 376   ldb rl5,#(SIZEOF REC LAND back)
+             **** ERROR     110
+ 377   ldb rl5,#(SIZEOF REC LAND fwd)
+             **** ERROR     110
+ 378   ldb rl5,#(SIZEOF REC LAND xdat)
+             **** ERROR     110
+ 379   ldb rl5,#(SIZEOF REC LAND other)
+             **** ERROR     110
+ 383   ldb rl5,#(back LAND 0)
+             **** ERROR     110
+ 384   ldb rl5,#(back LAND 1)
+             **** ERROR     110
+ 385   ldb rl5,#(back LAND 5)
+             **** ERROR     110
+ 386   ldb rl5,#(back LAND -5)
+             **** ERROR     110
+ 387   ldb rl5,#(back LAND %7F)
+             **** ERROR     110
+ 388   ldb rl5,#(back LAND %FF)
+             **** ERROR     110
+ 389   ldb rl5,#(back LAND %7FFF)
+             **** ERROR     110
+ 390   ldb rl5,#(back LAND %FFFF)
+             **** ERROR     110
+ 391   ldb rl5,#(back LAND %8000)
+             **** ERROR     110
+ 392   ldb rl5,#(back LAND %12345678)
+             **** ERROR     110
+ 393   ldb rl5,#(back LAND %FFFFFFFF)
+             **** ERROR     110
+ 394   ldb rl5,#(back LAND 'A')
+             **** ERROR     110
+ 395   ldb rl5,#(back LAND 'AB')
+             **** ERROR     110
+ 396   ldb rl5,#(back LAND K)
+             **** ERROR     110
+ 397   ldb rl5,#(back LAND KN)
+             **** ERROR     110
+ 398   ldb rl5,#(back LAND SIZEOF REC)
+             **** ERROR     110
+ 399   ldb rl5,#(back LAND back)
+             **** ERROR     110
+ 400   ldb rl5,#(back LAND fwd)
+             **** ERROR     110
+ 401   ldb rl5,#(back LAND xdat)
+             **** ERROR     110
+ 402   ldb rl5,#(back LAND other)
+             **** ERROR     110
+ 403   ldb rl5,#(back LAND 33)
+             **** ERROR     110
+ 404   ldb rl5,#(back LAND 16)
+             **** ERROR     110
+ 405   ldb rl5,#(back LAND 32)
+             **** ERROR     110
+ 406   ldb rl5,#(fwd LAND 0)
+             **** ERROR     110
+ 407   ldb rl5,#(fwd LAND 1)
+             **** ERROR     110
+ 408   ldb rl5,#(fwd LAND 5)
+             **** ERROR     110
+ 409   ldb rl5,#(fwd LAND -5)
+             **** ERROR     110
+ 410   ldb rl5,#(fwd LAND %7F)
+             **** ERROR     110
+ 411   ldb rl5,#(fwd LAND %FF)
+             **** ERROR     110
+ 412   ldb rl5,#(fwd LAND %7FFF)
+             **** ERROR     110
+ 413   ldb rl5,#(fwd LAND %FFFF)
+             **** ERROR     110
+ 414   ldb rl5,#(fwd LAND %8000)
+             **** ERROR     110
+ 415   ldb rl5,#(fwd LAND %12345678)
+             **** ERROR     110
+ 416   ldb rl5,#(fwd LAND %FFFFFFFF)
+             **** ERROR     110
+ 417   ldb rl5,#(fwd LAND 'A')
+             **** ERROR     110
+ 418   ldb rl5,#(fwd LAND 'AB')
+             **** ERROR     110
+ 419   ldb rl5,#(fwd LAND K)
+             **** ERROR     110
+ 420   ldb rl5,#(fwd LAND KN)
+             **** ERROR     110
+ 421   ldb rl5,#(fwd LAND SIZEOF REC)
+             **** ERROR     110
+ 422   ldb rl5,#(fwd LAND back)
+             **** ERROR     110
+ 423   ldb rl5,#(fwd LAND fwd)
+             **** ERROR     110
+ 424   ldb rl5,#(fwd LAND xdat)
+             **** ERROR     110
+ 425   ldb rl5,#(fwd LAND other)
+             **** ERROR     110
+ 426   ldb rl5,#(fwd LAND 33)
+             **** ERROR     110
+ 427   ldb rl5,#(fwd LAND 16)
+             **** ERROR     110
+ 428   ldb rl5,#(fwd LAND 32)
+             **** ERROR     110
+ 429   ldb rl5,#(xdat LAND 0)
+             **** ERROR     110
+ 430   ldb rl5,#(xdat LAND 1)
+             **** ERROR     110
+ 431   ldb rl5,#(xdat LAND 5)
+             **** ERROR     110
+ 432   ldb rl5,#(xdat LAND -5)
+             **** ERROR     110
+ 433   ldb rl5,#(xdat LAND %7F)
+             **** ERROR     110
+ 434   ldb rl5,#(xdat LAND %FF)
+             **** ERROR     110
+ 435   ldb rl5,#(xdat LAND %7FFF)
+             **** ERROR     110
+ 436   ldb rl5,#(xdat LAND %FFFF)
+             **** ERROR     110
+ 437   ldb rl5,#(xdat LAND %8000)
+             **** ERROR     110
+ 438   ldb rl5,#(xdat LAND %12345678)
+             **** ERROR     110
+ 439   ldb rl5,#(xdat LAND %FFFFFFFF)
+             **** ERROR     110
+ 440   ldb rl5,#(xdat LAND 'A')
+             **** ERROR     110
+ 441   ldb rl5,#(xdat LAND 'AB')
+             **** ERROR     110
+ 442   ldb rl5,#(xdat LAND K)
+             **** ERROR     110
+ 443   ldb rl5,#(xdat LAND KN)
+             **** ERROR     110
+ 444   ldb rl5,#(xdat LAND SIZEOF REC)
+             **** ERROR     110
+ 445   ldb rl5,#(xdat LAND back)
+             **** ERROR     110
+ 446   ldb rl5,#(xdat LAND fwd)
+             **** ERROR     110
+ 447   ldb rl5,#(xdat LAND xdat)
+             **** ERROR     110
+ 448   ldb rl5,#(xdat LAND other)
+             **** ERROR     110
+ 449   ldb rl5,#(xdat LAND 33)
+             **** ERROR     110
+ 450   ldb rl5,#(xdat LAND 16)
+             **** ERROR     110
+ 451   ldb rl5,#(xdat LAND 32)
+             **** ERROR     110
+ 452   ldb rl5,#(other LAND 0)
+             **** ERROR     110
+ 453   ldb rl5,#(other LAND 1)
+             **** ERROR     110
+ 454   ldb rl5,#(other LAND 5)
+             **** ERROR     110
+ 455   ldb rl5,#(other LAND -5)
+             **** ERROR     110
+ 456   ldb rl5,#(other LAND %7F)
+             **** ERROR     110
+ 457   ldb rl5,#(other LAND %FF)
+             **** ERROR     110
+ 458   ldb rl5,#(other LAND %7FFF)
+             **** ERROR     110
+ 459   ldb rl5,#(other LAND %FFFF)
+             **** ERROR     110
+ 460   ldb rl5,#(other LAND %8000)
+             **** ERROR     110
+ 461   ldb rl5,#(other LAND %12345678)
+             **** ERROR     110
+ 462   ldb rl5,#(other LAND %FFFFFFFF)
+             **** ERROR     110
+ 463   ldb rl5,#(other LAND 'A')
+             **** ERROR     110
+ 464   ldb rl5,#(other LAND 'AB')
+             **** ERROR     110
+ 465   ldb rl5,#(other LAND K)
+             **** ERROR     110
+ 466   ldb rl5,#(other LAND KN)
+             **** ERROR     110
+ 467   ldb rl5,#(other LAND SIZEOF REC)
+             **** ERROR     110
+ 468   ldb rl5,#(other LAND back)
+             **** ERROR     110
+ 469   ldb rl5,#(other LAND fwd)
+             **** ERROR     110
+ 470   ldb rl5,#(other LAND xdat)
+             **** ERROR     110
+ 471   ldb rl5,#(other LAND other)
+             **** ERROR     110
+ 472   ldb rl5,#(other LAND 33)
+             **** ERROR     110
+ 473   ldb rl5,#(other LAND 16)
+             **** ERROR     110
+ 474   ldb rl5,#(other LAND 32)
+             **** ERROR     110
+ 491   ldb rl5,#(33 LAND back)
+             **** ERROR     110
+ 492   ldb rl5,#(33 LAND fwd)
+             **** ERROR     110
+ 493   ldb rl5,#(33 LAND xdat)
+             **** ERROR     110
+ 494   ldb rl5,#(33 LAND other)
+             **** ERROR     110
+ 514   ldb rl5,#(16 LAND back)
+             **** ERROR     110
+ 515   ldb rl5,#(16 LAND fwd)
+             **** ERROR     110
+ 516   ldb rl5,#(16 LAND xdat)
+             **** ERROR     110
+ 517   ldb rl5,#(16 LAND other)
+             **** ERROR     110
+ 537   ldb rl5,#(32 LAND back)
+             **** ERROR     110
+ 538   ldb rl5,#(32 LAND fwd)
+             **** ERROR     110
+ 539   ldb rl5,#(32 LAND xdat)
+             **** ERROR     110
+ 540   ldb rl5,#(32 LAND other)
+             **** ERROR     110
+
+ 210 errors

@@ -1,0 +1,4 @@
+  17   var1 ARRAY [* BYTE] := ''
+             **** ERROR      14
+
+   1 error 

@@ -1,0 +1,6 @@
+  15   var1 ARRAY [2 3 BYTE] := [[1 2 ...] ...]
+             **** ERROR      42
+  15   var1 ARRAY [2 3 BYTE] := [[1 2 ...] ...]
+             **** ERROR      62
+
+   2 errors

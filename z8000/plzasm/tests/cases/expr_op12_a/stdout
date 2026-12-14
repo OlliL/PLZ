@@ -1,0 +1,338 @@
+  31   ld r5,0 < back
+             **** ERROR     110
+  32   ld r5,0 < fwd
+             **** ERROR     110
+  33   ld r5,0 < xdat
+             **** ERROR     110
+  34   ld r5,0 < other
+             **** ERROR     110
+  54   ld r5,1 < back
+             **** ERROR     110
+  55   ld r5,1 < fwd
+             **** ERROR     110
+  56   ld r5,1 < xdat
+             **** ERROR     110
+  57   ld r5,1 < other
+             **** ERROR     110
+  77   ld r5,5 < back
+             **** ERROR     110
+  78   ld r5,5 < fwd
+             **** ERROR     110
+  79   ld r5,5 < xdat
+             **** ERROR     110
+  80   ld r5,5 < other
+             **** ERROR     110
+ 100   ld r5,-5 < back
+             **** ERROR     110
+ 101   ld r5,-5 < fwd
+             **** ERROR     110
+ 102   ld r5,-5 < xdat
+             **** ERROR     110
+ 103   ld r5,-5 < other
+             **** ERROR     110
+ 123   ld r5,%7F < back
+             **** ERROR     110
+ 124   ld r5,%7F < fwd
+             **** ERROR     110
+ 125   ld r5,%7F < xdat
+             **** ERROR     110
+ 126   ld r5,%7F < other
+             **** ERROR     110
+ 146   ld r5,%FF < back
+             **** ERROR     110
+ 147   ld r5,%FF < fwd
+             **** ERROR     110
+ 148   ld r5,%FF < xdat
+             **** ERROR     110
+ 149   ld r5,%FF < other
+             **** ERROR     110
+ 169   ld r5,%7FFF < back
+             **** ERROR     110
+ 170   ld r5,%7FFF < fwd
+             **** ERROR     110
+ 171   ld r5,%7FFF < xdat
+             **** ERROR     110
+ 172   ld r5,%7FFF < other
+             **** ERROR     110
+ 192   ld r5,%FFFF < back
+             **** ERROR     110
+ 193   ld r5,%FFFF < fwd
+             **** ERROR     110
+ 194   ld r5,%FFFF < xdat
+             **** ERROR     110
+ 195   ld r5,%FFFF < other
+             **** ERROR     110
+ 215   ld r5,%8000 < back
+             **** ERROR     110
+ 216   ld r5,%8000 < fwd
+             **** ERROR     110
+ 217   ld r5,%8000 < xdat
+             **** ERROR     110
+ 218   ld r5,%8000 < other
+             **** ERROR     110
+ 238   ld r5,%12345678 < back
+             **** ERROR     110
+ 239   ld r5,%12345678 < fwd
+             **** ERROR     110
+ 240   ld r5,%12345678 < xdat
+             **** ERROR     110
+ 241   ld r5,%12345678 < other
+             **** ERROR     110
+ 261   ld r5,%FFFFFFFF < back
+             **** ERROR     110
+ 262   ld r5,%FFFFFFFF < fwd
+             **** ERROR     110
+ 263   ld r5,%FFFFFFFF < xdat
+             **** ERROR     110
+ 264   ld r5,%FFFFFFFF < other
+             **** ERROR     110
+ 284   ld r5,'A' < back
+             **** ERROR     110
+ 285   ld r5,'A' < fwd
+             **** ERROR     110
+ 286   ld r5,'A' < xdat
+             **** ERROR     110
+ 287   ld r5,'A' < other
+             **** ERROR     110
+ 307   ld r5,'AB' < back
+             **** ERROR     110
+ 308   ld r5,'AB' < fwd
+             **** ERROR     110
+ 309   ld r5,'AB' < xdat
+             **** ERROR     110
+ 310   ld r5,'AB' < other
+             **** ERROR     110
+ 330   ld r5,K < back
+             **** ERROR     110
+ 331   ld r5,K < fwd
+             **** ERROR     110
+ 332   ld r5,K < xdat
+             **** ERROR     110
+ 333   ld r5,K < other
+             **** ERROR     110
+ 353   ld r5,KN < back
+             **** ERROR     110
+ 354   ld r5,KN < fwd
+             **** ERROR     110
+ 355   ld r5,KN < xdat
+             **** ERROR     110
+ 356   ld r5,KN < other
+             **** ERROR     110
+ 376   ld r5,SIZEOF REC < back
+             **** ERROR     110
+ 377   ld r5,SIZEOF REC < fwd
+             **** ERROR     110
+ 378   ld r5,SIZEOF REC < xdat
+             **** ERROR     110
+ 379   ld r5,SIZEOF REC < other
+             **** ERROR     110
+ 383   ld r5,back < 0
+             **** ERROR     110
+ 384   ld r5,back < 1
+             **** ERROR     110
+ 385   ld r5,back < 5
+             **** ERROR     110
+ 386   ld r5,back < -5
+             **** ERROR     110
+ 387   ld r5,back < %7F
+             **** ERROR     110
+ 388   ld r5,back < %FF
+             **** ERROR     110
+ 389   ld r5,back < %7FFF
+             **** ERROR     110
+ 390   ld r5,back < %FFFF
+             **** ERROR     110
+ 391   ld r5,back < %8000
+             **** ERROR     110
+ 392   ld r5,back < %12345678
+             **** ERROR     110
+ 393   ld r5,back < %FFFFFFFF
+             **** ERROR     110
+ 394   ld r5,back < 'A'
+             **** ERROR     110
+ 395   ld r5,back < 'AB'
+             **** ERROR     110
+ 396   ld r5,back < K
+             **** ERROR     110
+ 397   ld r5,back < KN
+             **** ERROR     110
+ 398   ld r5,back < SIZEOF REC
+             **** ERROR     110
+ 399   ld r5,back < back
+             **** ERROR     110
+ 400   ld r5,back < fwd
+             **** ERROR     110
+ 401   ld r5,back < xdat
+             **** ERROR     110
+ 402   ld r5,back < other
+             **** ERROR     110
+ 403   ld r5,back < 33
+             **** ERROR     110
+ 404   ld r5,back < 16
+             **** ERROR     110
+ 405   ld r5,back < 32
+             **** ERROR     110
+ 406   ld r5,fwd < 0
+             **** ERROR     110
+ 407   ld r5,fwd < 1
+             **** ERROR     110
+ 408   ld r5,fwd < 5
+             **** ERROR     110
+ 409   ld r5,fwd < -5
+             **** ERROR     110
+ 410   ld r5,fwd < %7F
+             **** ERROR     110
+ 411   ld r5,fwd < %FF
+             **** ERROR     110
+ 412   ld r5,fwd < %7FFF
+             **** ERROR     110
+ 413   ld r5,fwd < %FFFF
+             **** ERROR     110
+ 414   ld r5,fwd < %8000
+             **** ERROR     110
+ 415   ld r5,fwd < %12345678
+             **** ERROR     110
+ 416   ld r5,fwd < %FFFFFFFF
+             **** ERROR     110
+ 417   ld r5,fwd < 'A'
+             **** ERROR     110
+ 418   ld r5,fwd < 'AB'
+             **** ERROR     110
+ 419   ld r5,fwd < K
+             **** ERROR     110
+ 420   ld r5,fwd < KN
+             **** ERROR     110
+ 421   ld r5,fwd < SIZEOF REC
+             **** ERROR     110
+ 422   ld r5,fwd < back
+             **** ERROR     110
+ 423   ld r5,fwd < fwd
+             **** ERROR     110
+ 424   ld r5,fwd < xdat
+             **** ERROR     110
+ 425   ld r5,fwd < other
+             **** ERROR     110
+ 426   ld r5,fwd < 33
+             **** ERROR     110
+ 427   ld r5,fwd < 16
+             **** ERROR     110
+ 428   ld r5,fwd < 32
+             **** ERROR     110
+ 429   ld r5,xdat < 0
+             **** ERROR     110
+ 430   ld r5,xdat < 1
+             **** ERROR     110
+ 431   ld r5,xdat < 5
+             **** ERROR     110
+ 432   ld r5,xdat < -5
+             **** ERROR     110
+ 433   ld r5,xdat < %7F
+             **** ERROR     110
+ 434   ld r5,xdat < %FF
+             **** ERROR     110
+ 435   ld r5,xdat < %7FFF
+             **** ERROR     110
+ 436   ld r5,xdat < %FFFF
+             **** ERROR     110
+ 437   ld r5,xdat < %8000
+             **** ERROR     110
+ 438   ld r5,xdat < %12345678
+             **** ERROR     110
+ 439   ld r5,xdat < %FFFFFFFF
+             **** ERROR     110
+ 440   ld r5,xdat < 'A'
+             **** ERROR     110
+ 441   ld r5,xdat < 'AB'
+             **** ERROR     110
+ 442   ld r5,xdat < K
+             **** ERROR     110
+ 443   ld r5,xdat < KN
+             **** ERROR     110
+ 444   ld r5,xdat < SIZEOF REC
+             **** ERROR     110
+ 445   ld r5,xdat < back
+             **** ERROR     110
+ 446   ld r5,xdat < fwd
+             **** ERROR     110
+ 447   ld r5,xdat < xdat
+             **** ERROR     110
+ 448   ld r5,xdat < other
+             **** ERROR     110
+ 449   ld r5,xdat < 33
+             **** ERROR     110
+ 450   ld r5,xdat < 16
+             **** ERROR     110
+ 451   ld r5,xdat < 32
+             **** ERROR     110
+ 452   ld r5,other < 0
+             **** ERROR     110
+ 453   ld r5,other < 1
+             **** ERROR     110
+ 454   ld r5,other < 5
+             **** ERROR     110
+ 455   ld r5,other < -5
+             **** ERROR     110
+ 456   ld r5,other < %7F
+             **** ERROR     110
+ 457   ld r5,other < %FF
+             **** ERROR     110
+ 458   ld r5,other < %7FFF
+             **** ERROR     110
+ 459   ld r5,other < %FFFF
+             **** ERROR     110
+ 460   ld r5,other < %8000
+             **** ERROR     110
+ 461   ld r5,other < %12345678
+             **** ERROR     110
+ 462   ld r5,other < %FFFFFFFF
+             **** ERROR     110
+ 463   ld r5,other < 'A'
+             **** ERROR     110
+ 464   ld r5,other < 'AB'
+             **** ERROR     110
+ 465   ld r5,other < K
+             **** ERROR     110
+ 466   ld r5,other < KN
+             **** ERROR     110
+ 467   ld r5,other < SIZEOF REC
+             **** ERROR     110
+ 468   ld r5,other < back
+             **** ERROR     110
+ 469   ld r5,other < fwd
+             **** ERROR     110
+ 470   ld r5,other < xdat
+             **** ERROR     110
+ 471   ld r5,other < other
+             **** ERROR     110
+ 472   ld r5,other < 33
+             **** ERROR     110
+ 473   ld r5,other < 16
+             **** ERROR     110
+ 474   ld r5,other < 32
+             **** ERROR     110
+ 491   ld r5,33 < back
+             **** ERROR     110
+ 492   ld r5,33 < fwd
+             **** ERROR     110
+ 493   ld r5,33 < xdat
+             **** ERROR     110
+ 494   ld r5,33 < other
+             **** ERROR     110
+ 514   ld r5,16 < back
+             **** ERROR     110
+ 515   ld r5,16 < fwd
+             **** ERROR     110
+ 516   ld r5,16 < xdat
+             **** ERROR     110
+ 517   ld r5,16 < other
+             **** ERROR     110
+ 537   ld r5,32 < back
+             **** ERROR     110
+ 538   ld r5,32 < fwd
+             **** ERROR     110
+ 539   ld r5,32 < xdat
+             **** ERROR     110
+ 540   ld r5,32 < other
+             **** ERROR     110
+
+ 168 errors

@@ -1,0 +1,338 @@
+  31   wval 0 LXOR back
+             **** ERROR     110
+  32   wval 0 LXOR fwd
+             **** ERROR     110
+  33   wval 0 LXOR xdat
+             **** ERROR     110
+  34   wval 0 LXOR other
+             **** ERROR     110
+  54   wval 1 LXOR back
+             **** ERROR     110
+  55   wval 1 LXOR fwd
+             **** ERROR     110
+  56   wval 1 LXOR xdat
+             **** ERROR     110
+  57   wval 1 LXOR other
+             **** ERROR     110
+  77   wval 5 LXOR back
+             **** ERROR     110
+  78   wval 5 LXOR fwd
+             **** ERROR     110
+  79   wval 5 LXOR xdat
+             **** ERROR     110
+  80   wval 5 LXOR other
+             **** ERROR     110
+ 100   wval -5 LXOR back
+             **** ERROR     110
+ 101   wval -5 LXOR fwd
+             **** ERROR     110
+ 102   wval -5 LXOR xdat
+             **** ERROR     110
+ 103   wval -5 LXOR other
+             **** ERROR     110
+ 123   wval %7F LXOR back
+             **** ERROR     110
+ 124   wval %7F LXOR fwd
+             **** ERROR     110
+ 125   wval %7F LXOR xdat
+             **** ERROR     110
+ 126   wval %7F LXOR other
+             **** ERROR     110
+ 146   wval %FF LXOR back
+             **** ERROR     110
+ 147   wval %FF LXOR fwd
+             **** ERROR     110
+ 148   wval %FF LXOR xdat
+             **** ERROR     110
+ 149   wval %FF LXOR other
+             **** ERROR     110
+ 169   wval %7FFF LXOR back
+             **** ERROR     110
+ 170   wval %7FFF LXOR fwd
+             **** ERROR     110
+ 171   wval %7FFF LXOR xdat
+             **** ERROR     110
+ 172   wval %7FFF LXOR other
+             **** ERROR     110
+ 192   wval %FFFF LXOR back
+             **** ERROR     110
+ 193   wval %FFFF LXOR fwd
+             **** ERROR     110
+ 194   wval %FFFF LXOR xdat
+             **** ERROR     110
+ 195   wval %FFFF LXOR other
+             **** ERROR     110
+ 215   wval %8000 LXOR back
+             **** ERROR     110
+ 216   wval %8000 LXOR fwd
+             **** ERROR     110
+ 217   wval %8000 LXOR xdat
+             **** ERROR     110
+ 218   wval %8000 LXOR other
+             **** ERROR     110
+ 238   wval %12345678 LXOR back
+             **** ERROR     110
+ 239   wval %12345678 LXOR fwd
+             **** ERROR     110
+ 240   wval %12345678 LXOR xdat
+             **** ERROR     110
+ 241   wval %12345678 LXOR other
+             **** ERROR     110
+ 261   wval %FFFFFFFF LXOR back
+             **** ERROR     110
+ 262   wval %FFFFFFFF LXOR fwd
+             **** ERROR     110
+ 263   wval %FFFFFFFF LXOR xdat
+             **** ERROR     110
+ 264   wval %FFFFFFFF LXOR other
+             **** ERROR     110
+ 284   wval 'A' LXOR back
+             **** ERROR     110
+ 285   wval 'A' LXOR fwd
+             **** ERROR     110
+ 286   wval 'A' LXOR xdat
+             **** ERROR     110
+ 287   wval 'A' LXOR other
+             **** ERROR     110
+ 307   wval 'AB' LXOR back
+             **** ERROR     110
+ 308   wval 'AB' LXOR fwd
+             **** ERROR     110
+ 309   wval 'AB' LXOR xdat
+             **** ERROR     110
+ 310   wval 'AB' LXOR other
+             **** ERROR     110
+ 330   wval K LXOR back
+             **** ERROR     110
+ 331   wval K LXOR fwd
+             **** ERROR     110
+ 332   wval K LXOR xdat
+             **** ERROR     110
+ 333   wval K LXOR other
+             **** ERROR     110
+ 353   wval KN LXOR back
+             **** ERROR     110
+ 354   wval KN LXOR fwd
+             **** ERROR     110
+ 355   wval KN LXOR xdat
+             **** ERROR     110
+ 356   wval KN LXOR other
+             **** ERROR     110
+ 376   wval SIZEOF REC LXOR back
+             **** ERROR     110
+ 377   wval SIZEOF REC LXOR fwd
+             **** ERROR     110
+ 378   wval SIZEOF REC LXOR xdat
+             **** ERROR     110
+ 379   wval SIZEOF REC LXOR other
+             **** ERROR     110
+ 383   wval back LXOR 0
+             **** ERROR     110
+ 384   wval back LXOR 1
+             **** ERROR     110
+ 385   wval back LXOR 5
+             **** ERROR     110
+ 386   wval back LXOR -5
+             **** ERROR     110
+ 387   wval back LXOR %7F
+             **** ERROR     110
+ 388   wval back LXOR %FF
+             **** ERROR     110
+ 389   wval back LXOR %7FFF
+             **** ERROR     110
+ 390   wval back LXOR %FFFF
+             **** ERROR     110
+ 391   wval back LXOR %8000
+             **** ERROR     110
+ 392   wval back LXOR %12345678
+             **** ERROR     110
+ 393   wval back LXOR %FFFFFFFF
+             **** ERROR     110
+ 394   wval back LXOR 'A'
+             **** ERROR     110
+ 395   wval back LXOR 'AB'
+             **** ERROR     110
+ 396   wval back LXOR K
+             **** ERROR     110
+ 397   wval back LXOR KN
+             **** ERROR     110
+ 398   wval back LXOR SIZEOF REC
+             **** ERROR     110
+ 399   wval back LXOR back
+             **** ERROR     110
+ 400   wval back LXOR fwd
+             **** ERROR     110
+ 401   wval back LXOR xdat
+             **** ERROR     110
+ 402   wval back LXOR other
+             **** ERROR     110
+ 403   wval back LXOR 33
+             **** ERROR     110
+ 404   wval back LXOR 16
+             **** ERROR     110
+ 405   wval back LXOR 32
+             **** ERROR     110
+ 406   wval fwd LXOR 0
+             **** ERROR     110
+ 407   wval fwd LXOR 1
+             **** ERROR     110
+ 408   wval fwd LXOR 5
+             **** ERROR     110
+ 409   wval fwd LXOR -5
+             **** ERROR     110
+ 410   wval fwd LXOR %7F
+             **** ERROR     110
+ 411   wval fwd LXOR %FF
+             **** ERROR     110
+ 412   wval fwd LXOR %7FFF
+             **** ERROR     110
+ 413   wval fwd LXOR %FFFF
+             **** ERROR     110
+ 414   wval fwd LXOR %8000
+             **** ERROR     110
+ 415   wval fwd LXOR %12345678
+             **** ERROR     110
+ 416   wval fwd LXOR %FFFFFFFF
+             **** ERROR     110
+ 417   wval fwd LXOR 'A'
+             **** ERROR     110
+ 418   wval fwd LXOR 'AB'
+             **** ERROR     110
+ 419   wval fwd LXOR K
+             **** ERROR     110
+ 420   wval fwd LXOR KN
+             **** ERROR     110
+ 421   wval fwd LXOR SIZEOF REC
+             **** ERROR     110
+ 422   wval fwd LXOR back
+             **** ERROR     110
+ 423   wval fwd LXOR fwd
+             **** ERROR     110
+ 424   wval fwd LXOR xdat
+             **** ERROR     110
+ 425   wval fwd LXOR other
+             **** ERROR     110
+ 426   wval fwd LXOR 33
+             **** ERROR     110
+ 427   wval fwd LXOR 16
+             **** ERROR     110
+ 428   wval fwd LXOR 32
+             **** ERROR     110
+ 429   wval xdat LXOR 0
+             **** ERROR     110
+ 430   wval xdat LXOR 1
+             **** ERROR     110
+ 431   wval xdat LXOR 5
+             **** ERROR     110
+ 432   wval xdat LXOR -5
+             **** ERROR     110
+ 433   wval xdat LXOR %7F
+             **** ERROR     110
+ 434   wval xdat LXOR %FF
+             **** ERROR     110
+ 435   wval xdat LXOR %7FFF
+             **** ERROR     110
+ 436   wval xdat LXOR %FFFF
+             **** ERROR     110
+ 437   wval xdat LXOR %8000
+             **** ERROR     110
+ 438   wval xdat LXOR %12345678
+             **** ERROR     110
+ 439   wval xdat LXOR %FFFFFFFF
+             **** ERROR     110
+ 440   wval xdat LXOR 'A'
+             **** ERROR     110
+ 441   wval xdat LXOR 'AB'
+             **** ERROR     110
+ 442   wval xdat LXOR K
+             **** ERROR     110
+ 443   wval xdat LXOR KN
+             **** ERROR     110
+ 444   wval xdat LXOR SIZEOF REC
+             **** ERROR     110
+ 445   wval xdat LXOR back
+             **** ERROR     110
+ 446   wval xdat LXOR fwd
+             **** ERROR     110
+ 447   wval xdat LXOR xdat
+             **** ERROR     110
+ 448   wval xdat LXOR other
+             **** ERROR     110
+ 449   wval xdat LXOR 33
+             **** ERROR     110
+ 450   wval xdat LXOR 16
+             **** ERROR     110
+ 451   wval xdat LXOR 32
+             **** ERROR     110
+ 452   wval other LXOR 0
+             **** ERROR     110
+ 453   wval other LXOR 1
+             **** ERROR     110
+ 454   wval other LXOR 5
+             **** ERROR     110
+ 455   wval other LXOR -5
+             **** ERROR     110
+ 456   wval other LXOR %7F
+             **** ERROR     110
+ 457   wval other LXOR %FF
+             **** ERROR     110
+ 458   wval other LXOR %7FFF
+             **** ERROR     110
+ 459   wval other LXOR %FFFF
+             **** ERROR     110
+ 460   wval other LXOR %8000
+             **** ERROR     110
+ 461   wval other LXOR %12345678
+             **** ERROR     110
+ 462   wval other LXOR %FFFFFFFF
+             **** ERROR     110
+ 463   wval other LXOR 'A'
+             **** ERROR     110
+ 464   wval other LXOR 'AB'
+             **** ERROR     110
+ 465   wval other LXOR K
+             **** ERROR     110
+ 466   wval other LXOR KN
+             **** ERROR     110
+ 467   wval other LXOR SIZEOF REC
+             **** ERROR     110
+ 468   wval other LXOR back
+             **** ERROR     110
+ 469   wval other LXOR fwd
+             **** ERROR     110
+ 470   wval other LXOR xdat
+             **** ERROR     110
+ 471   wval other LXOR other
+             **** ERROR     110
+ 472   wval other LXOR 33
+             **** ERROR     110
+ 473   wval other LXOR 16
+             **** ERROR     110
+ 474   wval other LXOR 32
+             **** ERROR     110
+ 491   wval 33 LXOR back
+             **** ERROR     110
+ 492   wval 33 LXOR fwd
+             **** ERROR     110
+ 493   wval 33 LXOR xdat
+             **** ERROR     110
+ 494   wval 33 LXOR other
+             **** ERROR     110
+ 514   wval 16 LXOR back
+             **** ERROR     110
+ 515   wval 16 LXOR fwd
+             **** ERROR     110
+ 516   wval 16 LXOR xdat
+             **** ERROR     110
+ 517   wval 16 LXOR other
+             **** ERROR     110
+ 537   wval 32 LXOR back
+             **** ERROR     110
+ 538   wval 32 LXOR fwd
+             **** ERROR     110
+ 539   wval 32 LXOR xdat
+             **** ERROR     110
+ 540   wval 32 LXOR other
+             **** ERROR     110
+
+ 168 errors

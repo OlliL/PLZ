@@ -1,0 +1,34 @@
+ 399   ld r5,back + back
+             **** ERROR     110
+ 400   ld r5,back + fwd
+             **** ERROR     110
+ 401   ld r5,back + xdat
+             **** ERROR     110
+ 402   ld r5,back + other
+             **** ERROR     110
+ 422   ld r5,fwd + back
+             **** ERROR     110
+ 423   ld r5,fwd + fwd
+             **** ERROR     110
+ 424   ld r5,fwd + xdat
+             **** ERROR     110
+ 425   ld r5,fwd + other
+             **** ERROR     110
+ 445   ld r5,xdat + back
+             **** ERROR     110
+ 446   ld r5,xdat + fwd
+             **** ERROR     110
+ 447   ld r5,xdat + xdat
+             **** ERROR     110
+ 448   ld r5,xdat + other
+             **** ERROR     110
+ 468   ld r5,other + back
+             **** ERROR     110
+ 469   ld r5,other + fwd
+             **** ERROR     110
+ 470   ld r5,other + xdat
+             **** ERROR     110
+ 471   ld r5,other + other
+             **** ERROR     110
+
+  16 errors

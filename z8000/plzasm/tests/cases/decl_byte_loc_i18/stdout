@@ -1,0 +1,4 @@
+  17   var1 BYTE := other + 2
+             **** ERROR      93
+
+   1 error 

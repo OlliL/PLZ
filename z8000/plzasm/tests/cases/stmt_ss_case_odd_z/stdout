@@ -1,0 +1,12 @@
+   7 	CASE 1 THEN
+             **** ERROR      92
+   8 	CASE 1 THEN
+             **** ERROR      92
+  16 	CASE 300 THEN
+             **** ERROR      92
+  19 	CASE ext THEN
+             **** ERROR      50
+  19 	CASE ext THEN
+             **** ERROR      92
+
+   5 errors

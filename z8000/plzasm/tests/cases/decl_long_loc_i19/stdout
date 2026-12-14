@@ -1,0 +1,8 @@
+  17   var1 LONG := ?
+             **** ERROR     112
+  17   var1 LONG := ?
+             **** ERROR      70
+  20   ldl rr4,var1
+             **** ERROR      62
+
+   3 errors

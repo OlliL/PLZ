@@ -1,0 +1,2622 @@
+   5 	jp	f,@r1
+             **** ERROR      91
+   6 	jp	f,@r2
+             **** ERROR      91
+   7 	jp	f,@r3
+             **** ERROR      91
+   8 	jp	f,@r4
+             **** ERROR      91
+   9 	jp	f,@r5
+             **** ERROR      91
+  10 	jp	f,@r6
+             **** ERROR      91
+  11 	jp	f,@r7
+             **** ERROR      91
+  12 	jp	f,@r8
+             **** ERROR      91
+  13 	jp	f,@r9
+             **** ERROR      91
+  14 	jp	f,@r10
+             **** ERROR      91
+  15 	jp	f,@r11
+             **** ERROR      91
+  16 	jp	f,@r12
+             **** ERROR      91
+  17 	jp	f,@r13
+             **** ERROR      91
+  18 	jp	f,@r14
+             **** ERROR      91
+  19 	jp	f,@r15
+             **** ERROR      91
+  20 	resb	@r1,#8
+             **** ERROR      93
+  21 	resb	@r1,#9
+             **** ERROR      93
+  22 	resb	@r1,#10
+             **** ERROR      93
+  23 	resb	@r1,#11
+             **** ERROR      93
+  24 	resb	@r1,#12
+             **** ERROR      93
+  25 	resb	@r1,#13
+             **** ERROR      93
+  26 	resb	@r1,#14
+             **** ERROR      93
+  27 	resb	@r1,#15
+             **** ERROR      93
+  28 	resb	@r2,#8
+             **** ERROR      93
+  29 	resb	@r2,#9
+             **** ERROR      93
+  30 	resb	@r2,#10
+             **** ERROR      93
+  31 	resb	@r2,#11
+             **** ERROR      93
+  32 	resb	@r2,#12
+             **** ERROR      93
+  33 	resb	@r2,#13
+             **** ERROR      93
+  34 	resb	@r2,#14
+             **** ERROR      93
+  35 	resb	@r2,#15
+             **** ERROR      93
+  36 	resb	@r3,#8
+             **** ERROR      93
+  37 	resb	@r3,#9
+             **** ERROR      93
+  38 	resb	@r3,#10
+             **** ERROR      93
+  39 	resb	@r3,#11
+             **** ERROR      93
+  40 	resb	@r3,#12
+             **** ERROR      93
+  41 	resb	@r3,#13
+             **** ERROR      93
+  42 	resb	@r3,#14
+             **** ERROR      93
+  43 	resb	@r3,#15
+             **** ERROR      93
+  44 	resb	@r4,#8
+             **** ERROR      93
+  45 	resb	@r4,#9
+             **** ERROR      93
+  46 	resb	@r4,#10
+             **** ERROR      93
+  47 	resb	@r4,#11
+             **** ERROR      93
+  48 	resb	@r4,#12
+             **** ERROR      93
+  49 	resb	@r4,#13
+             **** ERROR      93
+  50 	resb	@r4,#14
+             **** ERROR      93
+  51 	resb	@r4,#15
+             **** ERROR      93
+  52 	resb	@r5,#8
+             **** ERROR      93
+  53 	resb	@r5,#9
+             **** ERROR      93
+  54 	resb	@r5,#10
+             **** ERROR      93
+  55 	resb	@r5,#11
+             **** ERROR      93
+  56 	resb	@r5,#12
+             **** ERROR      93
+  57 	resb	@r5,#13
+             **** ERROR      93
+  58 	resb	@r5,#14
+             **** ERROR      93
+  59 	resb	@r5,#15
+             **** ERROR      93
+  60 	resb	@r6,#8
+             **** ERROR      93
+  61 	resb	@r6,#9
+             **** ERROR      93
+  62 	resb	@r6,#10
+             **** ERROR      93
+  63 	resb	@r6,#11
+             **** ERROR      93
+  64 	resb	@r6,#12
+             **** ERROR      93
+  65 	resb	@r6,#13
+             **** ERROR      93
+  66 	resb	@r6,#14
+             **** ERROR      93
+  67 	resb	@r6,#15
+             **** ERROR      93
+  68 	resb	@r7,#8
+             **** ERROR      93
+  69 	resb	@r7,#9
+             **** ERROR      93
+  70 	resb	@r7,#10
+             **** ERROR      93
+  71 	resb	@r7,#11
+             **** ERROR      93
+  72 	resb	@r7,#12
+             **** ERROR      93
+  73 	resb	@r7,#13
+             **** ERROR      93
+  74 	resb	@r7,#14
+             **** ERROR      93
+  75 	resb	@r7,#15
+             **** ERROR      93
+  76 	resb	@r8,#8
+             **** ERROR      93
+  77 	resb	@r8,#9
+             **** ERROR      93
+  78 	resb	@r8,#10
+             **** ERROR      93
+  79 	resb	@r8,#11
+             **** ERROR      93
+  80 	resb	@r8,#12
+             **** ERROR      93
+  81 	resb	@r8,#13
+             **** ERROR      93
+  82 	resb	@r8,#14
+             **** ERROR      93
+  83 	resb	@r8,#15
+             **** ERROR      93
+  84 	resb	@r9,#8
+             **** ERROR      93
+  85 	resb	@r9,#9
+             **** ERROR      93
+  86 	resb	@r9,#10
+             **** ERROR      93
+  87 	resb	@r9,#11
+             **** ERROR      93
+  88 	resb	@r9,#12
+             **** ERROR      93
+  89 	resb	@r9,#13
+             **** ERROR      93
+  90 	resb	@r9,#14
+             **** ERROR      93
+  91 	resb	@r9,#15
+             **** ERROR      93
+  92 	resb	@r10,#8
+             **** ERROR      93
+  93 	resb	@r10,#9
+             **** ERROR      93
+  94 	resb	@r10,#10
+             **** ERROR      93
+  95 	resb	@r10,#11
+             **** ERROR      93
+  96 	resb	@r10,#12
+             **** ERROR      93
+  97 	resb	@r10,#13
+             **** ERROR      93
+  98 	resb	@r10,#14
+             **** ERROR      93
+  99 	resb	@r10,#15
+             **** ERROR      93
+ 100 	resb	@r11,#8
+             **** ERROR      93
+ 101 	resb	@r11,#9
+             **** ERROR      93
+ 102 	resb	@r11,#10
+             **** ERROR      93
+ 103 	resb	@r11,#11
+             **** ERROR      93
+ 104 	resb	@r11,#12
+             **** ERROR      93
+ 105 	resb	@r11,#13
+             **** ERROR      93
+ 106 	resb	@r11,#14
+             **** ERROR      93
+ 107 	resb	@r11,#15
+             **** ERROR      93
+ 108 	resb	@r12,#8
+             **** ERROR      93
+ 109 	resb	@r12,#9
+             **** ERROR      93
+ 110 	resb	@r12,#10
+             **** ERROR      93
+ 111 	resb	@r12,#11
+             **** ERROR      93
+ 112 	resb	@r12,#12
+             **** ERROR      93
+ 113 	resb	@r12,#13
+             **** ERROR      93
+ 114 	resb	@r12,#14
+             **** ERROR      93
+ 115 	resb	@r12,#15
+             **** ERROR      93
+ 116 	resb	@r13,#8
+             **** ERROR      93
+ 117 	resb	@r13,#9
+             **** ERROR      93
+ 118 	resb	@r13,#10
+             **** ERROR      93
+ 119 	resb	@r13,#11
+             **** ERROR      93
+ 120 	resb	@r13,#12
+             **** ERROR      93
+ 121 	resb	@r13,#13
+             **** ERROR      93
+ 122 	resb	@r13,#14
+             **** ERROR      93
+ 123 	resb	@r13,#15
+             **** ERROR      93
+ 124 	resb	@r14,#8
+             **** ERROR      93
+ 125 	resb	@r14,#9
+             **** ERROR      93
+ 126 	resb	@r14,#10
+             **** ERROR      93
+ 127 	resb	@r14,#11
+             **** ERROR      93
+ 128 	resb	@r14,#12
+             **** ERROR      93
+ 129 	resb	@r14,#13
+             **** ERROR      93
+ 130 	resb	@r14,#14
+             **** ERROR      93
+ 131 	resb	@r14,#15
+             **** ERROR      93
+ 132 	resb	@r15,#8
+             **** ERROR      93
+ 133 	resb	@r15,#9
+             **** ERROR      93
+ 134 	resb	@r15,#10
+             **** ERROR      93
+ 135 	resb	@r15,#11
+             **** ERROR      93
+ 136 	resb	@r15,#12
+             **** ERROR      93
+ 137 	resb	@r15,#13
+             **** ERROR      93
+ 138 	resb	@r15,#14
+             **** ERROR      93
+ 139 	resb	@r15,#15
+             **** ERROR      93
+ 140 	setb	@r1,#8
+             **** ERROR      93
+ 141 	setb	@r1,#9
+             **** ERROR      93
+ 142 	setb	@r1,#10
+             **** ERROR      93
+ 143 	setb	@r1,#11
+             **** ERROR      93
+ 144 	setb	@r1,#12
+             **** ERROR      93
+ 145 	setb	@r1,#13
+             **** ERROR      93
+ 146 	setb	@r1,#14
+             **** ERROR      93
+ 147 	setb	@r1,#15
+             **** ERROR      93
+ 148 	setb	@r2,#8
+             **** ERROR      93
+ 149 	setb	@r2,#9
+             **** ERROR      93
+ 150 	setb	@r2,#10
+             **** ERROR      93
+ 151 	setb	@r2,#11
+             **** ERROR      93
+ 152 	setb	@r2,#12
+             **** ERROR      93
+ 153 	setb	@r2,#13
+             **** ERROR      93
+ 154 	setb	@r2,#14
+             **** ERROR      93
+ 155 	setb	@r2,#15
+             **** ERROR      93
+ 156 	setb	@r3,#8
+             **** ERROR      93
+ 157 	setb	@r3,#9
+             **** ERROR      93
+ 158 	setb	@r3,#10
+             **** ERROR      93
+ 159 	setb	@r3,#11
+             **** ERROR      93
+ 160 	setb	@r3,#12
+             **** ERROR      93
+ 161 	setb	@r3,#13
+             **** ERROR      93
+ 162 	setb	@r3,#14
+             **** ERROR      93
+ 163 	setb	@r3,#15
+             **** ERROR      93
+ 164 	setb	@r4,#8
+             **** ERROR      93
+ 165 	setb	@r4,#9
+             **** ERROR      93
+ 166 	setb	@r4,#10
+             **** ERROR      93
+ 167 	setb	@r4,#11
+             **** ERROR      93
+ 168 	setb	@r4,#12
+             **** ERROR      93
+ 169 	setb	@r4,#13
+             **** ERROR      93
+ 170 	setb	@r4,#14
+             **** ERROR      93
+ 171 	setb	@r4,#15
+             **** ERROR      93
+ 172 	setb	@r5,#8
+             **** ERROR      93
+ 173 	setb	@r5,#9
+             **** ERROR      93
+ 174 	setb	@r5,#10
+             **** ERROR      93
+ 175 	setb	@r5,#11
+             **** ERROR      93
+ 176 	setb	@r5,#12
+             **** ERROR      93
+ 177 	setb	@r5,#13
+             **** ERROR      93
+ 178 	setb	@r5,#14
+             **** ERROR      93
+ 179 	setb	@r5,#15
+             **** ERROR      93
+ 180 	setb	@r6,#8
+             **** ERROR      93
+ 181 	setb	@r6,#9
+             **** ERROR      93
+ 182 	setb	@r6,#10
+             **** ERROR      93
+ 183 	setb	@r6,#11
+             **** ERROR      93
+ 184 	setb	@r6,#12
+             **** ERROR      93
+ 185 	setb	@r6,#13
+             **** ERROR      93
+ 186 	setb	@r6,#14
+             **** ERROR      93
+ 187 	setb	@r6,#15
+             **** ERROR      93
+ 188 	setb	@r7,#8
+             **** ERROR      93
+ 189 	setb	@r7,#9
+             **** ERROR      93
+ 190 	setb	@r7,#10
+             **** ERROR      93
+ 191 	setb	@r7,#11
+             **** ERROR      93
+ 192 	setb	@r7,#12
+             **** ERROR      93
+ 193 	setb	@r7,#13
+             **** ERROR      93
+ 194 	setb	@r7,#14
+             **** ERROR      93
+ 195 	setb	@r7,#15
+             **** ERROR      93
+ 196 	setb	@r8,#8
+             **** ERROR      93
+ 197 	setb	@r8,#9
+             **** ERROR      93
+ 198 	setb	@r8,#10
+             **** ERROR      93
+ 199 	setb	@r8,#11
+             **** ERROR      93
+ 200 	setb	@r8,#12
+             **** ERROR      93
+ 201 	setb	@r8,#13
+             **** ERROR      93
+ 202 	setb	@r8,#14
+             **** ERROR      93
+ 203 	setb	@r8,#15
+             **** ERROR      93
+ 204 	setb	@r9,#8
+             **** ERROR      93
+ 205 	setb	@r9,#9
+             **** ERROR      93
+ 206 	setb	@r9,#10
+             **** ERROR      93
+ 207 	setb	@r9,#11
+             **** ERROR      93
+ 208 	setb	@r9,#12
+             **** ERROR      93
+ 209 	setb	@r9,#13
+             **** ERROR      93
+ 210 	setb	@r9,#14
+             **** ERROR      93
+ 211 	setb	@r9,#15
+             **** ERROR      93
+ 212 	setb	@r10,#8
+             **** ERROR      93
+ 213 	setb	@r10,#9
+             **** ERROR      93
+ 214 	setb	@r10,#10
+             **** ERROR      93
+ 215 	setb	@r10,#11
+             **** ERROR      93
+ 216 	setb	@r10,#12
+             **** ERROR      93
+ 217 	setb	@r10,#13
+             **** ERROR      93
+ 218 	setb	@r10,#14
+             **** ERROR      93
+ 219 	setb	@r10,#15
+             **** ERROR      93
+ 220 	setb	@r11,#8
+             **** ERROR      93
+ 221 	setb	@r11,#9
+             **** ERROR      93
+ 222 	setb	@r11,#10
+             **** ERROR      93
+ 223 	setb	@r11,#11
+             **** ERROR      93
+ 224 	setb	@r11,#12
+             **** ERROR      93
+ 225 	setb	@r11,#13
+             **** ERROR      93
+ 226 	setb	@r11,#14
+             **** ERROR      93
+ 227 	setb	@r11,#15
+             **** ERROR      93
+ 228 	setb	@r12,#8
+             **** ERROR      93
+ 229 	setb	@r12,#9
+             **** ERROR      93
+ 230 	setb	@r12,#10
+             **** ERROR      93
+ 231 	setb	@r12,#11
+             **** ERROR      93
+ 232 	setb	@r12,#12
+             **** ERROR      93
+ 233 	setb	@r12,#13
+             **** ERROR      93
+ 234 	setb	@r12,#14
+             **** ERROR      93
+ 235 	setb	@r12,#15
+             **** ERROR      93
+ 236 	setb	@r13,#8
+             **** ERROR      93
+ 237 	setb	@r13,#9
+             **** ERROR      93
+ 238 	setb	@r13,#10
+             **** ERROR      93
+ 239 	setb	@r13,#11
+             **** ERROR      93
+ 240 	setb	@r13,#12
+             **** ERROR      93
+ 241 	setb	@r13,#13
+             **** ERROR      93
+ 242 	setb	@r13,#14
+             **** ERROR      93
+ 243 	setb	@r13,#15
+             **** ERROR      93
+ 244 	setb	@r14,#8
+             **** ERROR      93
+ 245 	setb	@r14,#9
+             **** ERROR      93
+ 246 	setb	@r14,#10
+             **** ERROR      93
+ 247 	setb	@r14,#11
+             **** ERROR      93
+ 248 	setb	@r14,#12
+             **** ERROR      93
+ 249 	setb	@r14,#13
+             **** ERROR      93
+ 250 	setb	@r14,#14
+             **** ERROR      93
+ 251 	setb	@r14,#15
+             **** ERROR      93
+ 252 	setb	@r15,#8
+             **** ERROR      93
+ 253 	setb	@r15,#9
+             **** ERROR      93
+ 254 	setb	@r15,#10
+             **** ERROR      93
+ 255 	setb	@r15,#11
+             **** ERROR      93
+ 256 	setb	@r15,#12
+             **** ERROR      93
+ 257 	setb	@r15,#13
+             **** ERROR      93
+ 258 	setb	@r15,#14
+             **** ERROR      93
+ 259 	setb	@r15,#15
+             **** ERROR      93
+ 260 	bitb	@r1,#8
+             **** ERROR      93
+ 261 	bitb	@r1,#9
+             **** ERROR      93
+ 262 	bitb	@r1,#10
+             **** ERROR      93
+ 263 	bitb	@r1,#11
+             **** ERROR      93
+ 264 	bitb	@r1,#12
+             **** ERROR      93
+ 265 	bitb	@r1,#13
+             **** ERROR      93
+ 266 	bitb	@r1,#14
+             **** ERROR      93
+ 267 	bitb	@r1,#15
+             **** ERROR      93
+ 268 	bitb	@r2,#8
+             **** ERROR      93
+ 269 	bitb	@r2,#9
+             **** ERROR      93
+ 270 	bitb	@r2,#10
+             **** ERROR      93
+ 271 	bitb	@r2,#11
+             **** ERROR      93
+ 272 	bitb	@r2,#12
+             **** ERROR      93
+ 273 	bitb	@r2,#13
+             **** ERROR      93
+ 274 	bitb	@r2,#14
+             **** ERROR      93
+ 275 	bitb	@r2,#15
+             **** ERROR      93
+ 276 	bitb	@r3,#8
+             **** ERROR      93
+ 277 	bitb	@r3,#9
+             **** ERROR      93
+ 278 	bitb	@r3,#10
+             **** ERROR      93
+ 279 	bitb	@r3,#11
+             **** ERROR      93
+ 280 	bitb	@r3,#12
+             **** ERROR      93
+ 281 	bitb	@r3,#13
+             **** ERROR      93
+ 282 	bitb	@r3,#14
+             **** ERROR      93
+ 283 	bitb	@r3,#15
+             **** ERROR      93
+ 284 	bitb	@r4,#8
+             **** ERROR      93
+ 285 	bitb	@r4,#9
+             **** ERROR      93
+ 286 	bitb	@r4,#10
+             **** ERROR      93
+ 287 	bitb	@r4,#11
+             **** ERROR      93
+ 288 	bitb	@r4,#12
+             **** ERROR      93
+ 289 	bitb	@r4,#13
+             **** ERROR      93
+ 290 	bitb	@r4,#14
+             **** ERROR      93
+ 291 	bitb	@r4,#15
+             **** ERROR      93
+ 292 	bitb	@r5,#8
+             **** ERROR      93
+ 293 	bitb	@r5,#9
+             **** ERROR      93
+ 294 	bitb	@r5,#10
+             **** ERROR      93
+ 295 	bitb	@r5,#11
+             **** ERROR      93
+ 296 	bitb	@r5,#12
+             **** ERROR      93
+ 297 	bitb	@r5,#13
+             **** ERROR      93
+ 298 	bitb	@r5,#14
+             **** ERROR      93
+ 299 	bitb	@r5,#15
+             **** ERROR      93
+ 300 	bitb	@r6,#8
+             **** ERROR      93
+ 301 	bitb	@r6,#9
+             **** ERROR      93
+ 302 	bitb	@r6,#10
+             **** ERROR      93
+ 303 	bitb	@r6,#11
+             **** ERROR      93
+ 304 	bitb	@r6,#12
+             **** ERROR      93
+ 305 	bitb	@r6,#13
+             **** ERROR      93
+ 306 	bitb	@r6,#14
+             **** ERROR      93
+ 307 	bitb	@r6,#15
+             **** ERROR      93
+ 308 	bitb	@r7,#8
+             **** ERROR      93
+ 309 	bitb	@r7,#9
+             **** ERROR      93
+ 310 	bitb	@r7,#10
+             **** ERROR      93
+ 311 	bitb	@r7,#11
+             **** ERROR      93
+ 312 	bitb	@r7,#12
+             **** ERROR      93
+ 313 	bitb	@r7,#13
+             **** ERROR      93
+ 314 	bitb	@r7,#14
+             **** ERROR      93
+ 315 	bitb	@r7,#15
+             **** ERROR      93
+ 316 	bitb	@r8,#8
+             **** ERROR      93
+ 317 	bitb	@r8,#9
+             **** ERROR      93
+ 318 	bitb	@r8,#10
+             **** ERROR      93
+ 319 	bitb	@r8,#11
+             **** ERROR      93
+ 320 	bitb	@r8,#12
+             **** ERROR      93
+ 321 	bitb	@r8,#13
+             **** ERROR      93
+ 322 	bitb	@r8,#14
+             **** ERROR      93
+ 323 	bitb	@r8,#15
+             **** ERROR      93
+ 324 	bitb	@r9,#8
+             **** ERROR      93
+ 325 	bitb	@r9,#9
+             **** ERROR      93
+ 326 	bitb	@r9,#10
+             **** ERROR      93
+ 327 	bitb	@r9,#11
+             **** ERROR      93
+ 328 	bitb	@r9,#12
+             **** ERROR      93
+ 329 	bitb	@r9,#13
+             **** ERROR      93
+ 330 	bitb	@r9,#14
+             **** ERROR      93
+ 331 	bitb	@r9,#15
+             **** ERROR      93
+ 332 	bitb	@r10,#8
+             **** ERROR      93
+ 333 	bitb	@r10,#9
+             **** ERROR      93
+ 334 	bitb	@r10,#10
+             **** ERROR      93
+ 335 	bitb	@r10,#11
+             **** ERROR      93
+ 336 	bitb	@r10,#12
+             **** ERROR      93
+ 337 	bitb	@r10,#13
+             **** ERROR      93
+ 338 	bitb	@r10,#14
+             **** ERROR      93
+ 339 	bitb	@r10,#15
+             **** ERROR      93
+ 340 	bitb	@r11,#8
+             **** ERROR      93
+ 341 	bitb	@r11,#9
+             **** ERROR      93
+ 342 	bitb	@r11,#10
+             **** ERROR      93
+ 343 	bitb	@r11,#11
+             **** ERROR      93
+ 344 	bitb	@r11,#12
+             **** ERROR      93
+ 345 	bitb	@r11,#13
+             **** ERROR      93
+ 346 	bitb	@r11,#14
+             **** ERROR      93
+ 347 	bitb	@r11,#15
+             **** ERROR      93
+ 348 	bitb	@r12,#8
+             **** ERROR      93
+ 349 	bitb	@r12,#9
+             **** ERROR      93
+ 350 	bitb	@r12,#10
+             **** ERROR      93
+ 351 	bitb	@r12,#11
+             **** ERROR      93
+ 352 	bitb	@r12,#12
+             **** ERROR      93
+ 353 	bitb	@r12,#13
+             **** ERROR      93
+ 354 	bitb	@r12,#14
+             **** ERROR      93
+ 355 	bitb	@r12,#15
+             **** ERROR      93
+ 356 	bitb	@r13,#8
+             **** ERROR      93
+ 357 	bitb	@r13,#9
+             **** ERROR      93
+ 358 	bitb	@r13,#10
+             **** ERROR      93
+ 359 	bitb	@r13,#11
+             **** ERROR      93
+ 360 	bitb	@r13,#12
+             **** ERROR      93
+ 361 	bitb	@r13,#13
+             **** ERROR      93
+ 362 	bitb	@r13,#14
+             **** ERROR      93
+ 363 	bitb	@r13,#15
+             **** ERROR      93
+ 364 	bitb	@r14,#8
+             **** ERROR      93
+ 365 	bitb	@r14,#9
+             **** ERROR      93
+ 366 	bitb	@r14,#10
+             **** ERROR      93
+ 367 	bitb	@r14,#11
+             **** ERROR      93
+ 368 	bitb	@r14,#12
+             **** ERROR      93
+ 369 	bitb	@r14,#13
+             **** ERROR      93
+ 370 	bitb	@r14,#14
+             **** ERROR      93
+ 371 	bitb	@r14,#15
+             **** ERROR      93
+ 372 	bitb	@r15,#8
+             **** ERROR      93
+ 373 	bitb	@r15,#9
+             **** ERROR      93
+ 374 	bitb	@r15,#10
+             **** ERROR      93
+ 375 	bitb	@r15,#11
+             **** ERROR      93
+ 376 	bitb	@r15,#12
+             **** ERROR      93
+ 377 	bitb	@r15,#13
+             **** ERROR      93
+ 378 	bitb	@r15,#14
+             **** ERROR      93
+ 379 	bitb	@r15,#15
+             **** ERROR      93
+ 380 	jp	f,%1234
+             **** ERROR      91
+ 381 	jp	f,%1234(r1)
+             **** ERROR      91
+ 382 	jp	f,%1234(r2)
+             **** ERROR      91
+ 383 	jp	f,%1234(r3)
+             **** ERROR      91
+ 384 	jp	f,%1234(r4)
+             **** ERROR      91
+ 385 	jp	f,%1234(r5)
+             **** ERROR      91
+ 386 	jp	f,%1234(r6)
+             **** ERROR      91
+ 387 	jp	f,%1234(r7)
+             **** ERROR      91
+ 388 	jp	f,%1234(r8)
+             **** ERROR      91
+ 389 	jp	f,%1234(r9)
+             **** ERROR      91
+ 390 	jp	f,%1234(r10)
+             **** ERROR      91
+ 391 	jp	f,%1234(r11)
+             **** ERROR      91
+ 392 	jp	f,%1234(r12)
+             **** ERROR      91
+ 393 	jp	f,%1234(r13)
+             **** ERROR      91
+ 394 	jp	f,%1234(r14)
+             **** ERROR      91
+ 395 	jp	f,%1234(r15)
+             **** ERROR      91
+ 396 	resb	%1234,#8
+             **** ERROR      93
+ 397 	resb	%1234,#9
+             **** ERROR      93
+ 398 	resb	%1234,#10
+             **** ERROR      93
+ 399 	resb	%1234,#11
+             **** ERROR      93
+ 400 	resb	%1234,#12
+             **** ERROR      93
+ 401 	resb	%1234,#13
+             **** ERROR      93
+ 402 	resb	%1234,#14
+             **** ERROR      93
+ 403 	resb	%1234,#15
+             **** ERROR      93
+ 404 	resb	%1234(r1),#8
+             **** ERROR      93
+ 405 	resb	%1234(r1),#9
+             **** ERROR      93
+ 406 	resb	%1234(r1),#10
+             **** ERROR      93
+ 407 	resb	%1234(r1),#11
+             **** ERROR      93
+ 408 	resb	%1234(r1),#12
+             **** ERROR      93
+ 409 	resb	%1234(r1),#13
+             **** ERROR      93
+ 410 	resb	%1234(r1),#14
+             **** ERROR      93
+ 411 	resb	%1234(r1),#15
+             **** ERROR      93
+ 412 	resb	%1234(r2),#8
+             **** ERROR      93
+ 413 	resb	%1234(r2),#9
+             **** ERROR      93
+ 414 	resb	%1234(r2),#10
+             **** ERROR      93
+ 415 	resb	%1234(r2),#11
+             **** ERROR      93
+ 416 	resb	%1234(r2),#12
+             **** ERROR      93
+ 417 	resb	%1234(r2),#13
+             **** ERROR      93
+ 418 	resb	%1234(r2),#14
+             **** ERROR      93
+ 419 	resb	%1234(r2),#15
+             **** ERROR      93
+ 420 	resb	%1234(r3),#8
+             **** ERROR      93
+ 421 	resb	%1234(r3),#9
+             **** ERROR      93
+ 422 	resb	%1234(r3),#10
+             **** ERROR      93
+ 423 	resb	%1234(r3),#11
+             **** ERROR      93
+ 424 	resb	%1234(r3),#12
+             **** ERROR      93
+ 425 	resb	%1234(r3),#13
+             **** ERROR      93
+ 426 	resb	%1234(r3),#14
+             **** ERROR      93
+ 427 	resb	%1234(r3),#15
+             **** ERROR      93
+ 428 	resb	%1234(r4),#8
+             **** ERROR      93
+ 429 	resb	%1234(r4),#9
+             **** ERROR      93
+ 430 	resb	%1234(r4),#10
+             **** ERROR      93
+ 431 	resb	%1234(r4),#11
+             **** ERROR      93
+ 432 	resb	%1234(r4),#12
+             **** ERROR      93
+ 433 	resb	%1234(r4),#13
+             **** ERROR      93
+ 434 	resb	%1234(r4),#14
+             **** ERROR      93
+ 435 	resb	%1234(r4),#15
+             **** ERROR      93
+ 436 	resb	%1234(r5),#8
+             **** ERROR      93
+ 437 	resb	%1234(r5),#9
+             **** ERROR      93
+ 438 	resb	%1234(r5),#10
+             **** ERROR      93
+ 439 	resb	%1234(r5),#11
+             **** ERROR      93
+ 440 	resb	%1234(r5),#12
+             **** ERROR      93
+ 441 	resb	%1234(r5),#13
+             **** ERROR      93
+ 442 	resb	%1234(r5),#14
+             **** ERROR      93
+ 443 	resb	%1234(r5),#15
+             **** ERROR      93
+ 444 	resb	%1234(r6),#8
+             **** ERROR      93
+ 445 	resb	%1234(r6),#9
+             **** ERROR      93
+ 446 	resb	%1234(r6),#10
+             **** ERROR      93
+ 447 	resb	%1234(r6),#11
+             **** ERROR      93
+ 448 	resb	%1234(r6),#12
+             **** ERROR      93
+ 449 	resb	%1234(r6),#13
+             **** ERROR      93
+ 450 	resb	%1234(r6),#14
+             **** ERROR      93
+ 451 	resb	%1234(r6),#15
+             **** ERROR      93
+ 452 	resb	%1234(r7),#8
+             **** ERROR      93
+ 453 	resb	%1234(r7),#9
+             **** ERROR      93
+ 454 	resb	%1234(r7),#10
+             **** ERROR      93
+ 455 	resb	%1234(r7),#11
+             **** ERROR      93
+ 456 	resb	%1234(r7),#12
+             **** ERROR      93
+ 457 	resb	%1234(r7),#13
+             **** ERROR      93
+ 458 	resb	%1234(r7),#14
+             **** ERROR      93
+ 459 	resb	%1234(r7),#15
+             **** ERROR      93
+ 460 	resb	%1234(r8),#8
+             **** ERROR      93
+ 461 	resb	%1234(r8),#9
+             **** ERROR      93
+ 462 	resb	%1234(r8),#10
+             **** ERROR      93
+ 463 	resb	%1234(r8),#11
+             **** ERROR      93
+ 464 	resb	%1234(r8),#12
+             **** ERROR      93
+ 465 	resb	%1234(r8),#13
+             **** ERROR      93
+ 466 	resb	%1234(r8),#14
+             **** ERROR      93
+ 467 	resb	%1234(r8),#15
+             **** ERROR      93
+ 468 	resb	%1234(r9),#8
+             **** ERROR      93
+ 469 	resb	%1234(r9),#9
+             **** ERROR      93
+ 470 	resb	%1234(r9),#10
+             **** ERROR      93
+ 471 	resb	%1234(r9),#11
+             **** ERROR      93
+ 472 	resb	%1234(r9),#12
+             **** ERROR      93
+ 473 	resb	%1234(r9),#13
+             **** ERROR      93
+ 474 	resb	%1234(r9),#14
+             **** ERROR      93
+ 475 	resb	%1234(r9),#15
+             **** ERROR      93
+ 476 	resb	%1234(r10),#8
+             **** ERROR      93
+ 477 	resb	%1234(r10),#9
+             **** ERROR      93
+ 478 	resb	%1234(r10),#10
+             **** ERROR      93
+ 479 	resb	%1234(r10),#11
+             **** ERROR      93
+ 480 	resb	%1234(r10),#12
+             **** ERROR      93
+ 481 	resb	%1234(r10),#13
+             **** ERROR      93
+ 482 	resb	%1234(r10),#14
+             **** ERROR      93
+ 483 	resb	%1234(r10),#15
+             **** ERROR      93
+ 484 	resb	%1234(r11),#8
+             **** ERROR      93
+ 485 	resb	%1234(r11),#9
+             **** ERROR      93
+ 486 	resb	%1234(r11),#10
+             **** ERROR      93
+ 487 	resb	%1234(r11),#11
+             **** ERROR      93
+ 488 	resb	%1234(r11),#12
+             **** ERROR      93
+ 489 	resb	%1234(r11),#13
+             **** ERROR      93
+ 490 	resb	%1234(r11),#14
+             **** ERROR      93
+ 491 	resb	%1234(r11),#15
+             **** ERROR      93
+ 492 	resb	%1234(r12),#8
+             **** ERROR      93
+ 493 	resb	%1234(r12),#9
+             **** ERROR      93
+ 494 	resb	%1234(r12),#10
+             **** ERROR      93
+ 495 	resb	%1234(r12),#11
+             **** ERROR      93
+ 496 	resb	%1234(r12),#12
+             **** ERROR      93
+ 497 	resb	%1234(r12),#13
+             **** ERROR      93
+ 498 	resb	%1234(r12),#14
+             **** ERROR      93
+ 499 	resb	%1234(r12),#15
+             **** ERROR      93
+ 500 	resb	%1234(r13),#8
+             **** ERROR      93
+ 501 	resb	%1234(r13),#9
+             **** ERROR      93
+ 502 	resb	%1234(r13),#10
+             **** ERROR      93
+ 503 	resb	%1234(r13),#11
+             **** ERROR      93
+ 504 	resb	%1234(r13),#12
+             **** ERROR      93
+ 505 	resb	%1234(r13),#13
+             **** ERROR      93
+ 506 	resb	%1234(r13),#14
+             **** ERROR      93
+ 507 	resb	%1234(r13),#15
+             **** ERROR      93
+ 508 	resb	%1234(r14),#8
+             **** ERROR      93
+ 509 	resb	%1234(r14),#9
+             **** ERROR      93
+ 510 	resb	%1234(r14),#10
+             **** ERROR      93
+ 511 	resb	%1234(r14),#11
+             **** ERROR      93
+ 512 	resb	%1234(r14),#12
+             **** ERROR      93
+ 513 	resb	%1234(r14),#13
+             **** ERROR      93
+ 514 	resb	%1234(r14),#14
+             **** ERROR      93
+ 515 	resb	%1234(r14),#15
+             **** ERROR      93
+ 516 	resb	%1234(r15),#8
+             **** ERROR      93
+ 517 	resb	%1234(r15),#9
+             **** ERROR      93
+ 518 	resb	%1234(r15),#10
+             **** ERROR      93
+ 519 	resb	%1234(r15),#11
+             **** ERROR      93
+ 520 	resb	%1234(r15),#12
+             **** ERROR      93
+ 521 	resb	%1234(r15),#13
+             **** ERROR      93
+ 522 	resb	%1234(r15),#14
+             **** ERROR      93
+ 523 	resb	%1234(r15),#15
+             **** ERROR      93
+ 524 	setb	%1234,#8
+             **** ERROR      93
+ 525 	setb	%1234,#9
+             **** ERROR      93
+ 526 	setb	%1234,#10
+             **** ERROR      93
+ 527 	setb	%1234,#11
+             **** ERROR      93
+ 528 	setb	%1234,#12
+             **** ERROR      93
+ 529 	setb	%1234,#13
+             **** ERROR      93
+ 530 	setb	%1234,#14
+             **** ERROR      93
+ 531 	setb	%1234,#15
+             **** ERROR      93
+ 532 	setb	%1234(r1),#8
+             **** ERROR      93
+ 533 	setb	%1234(r1),#9
+             **** ERROR      93
+ 534 	setb	%1234(r1),#10
+             **** ERROR      93
+ 535 	setb	%1234(r1),#11
+             **** ERROR      93
+ 536 	setb	%1234(r1),#12
+             **** ERROR      93
+ 537 	setb	%1234(r1),#13
+             **** ERROR      93
+ 538 	setb	%1234(r1),#14
+             **** ERROR      93
+ 539 	setb	%1234(r1),#15
+             **** ERROR      93
+ 540 	setb	%1234(r2),#8
+             **** ERROR      93
+ 541 	setb	%1234(r2),#9
+             **** ERROR      93
+ 542 	setb	%1234(r2),#10
+             **** ERROR      93
+ 543 	setb	%1234(r2),#11
+             **** ERROR      93
+ 544 	setb	%1234(r2),#12
+             **** ERROR      93
+ 545 	setb	%1234(r2),#13
+             **** ERROR      93
+ 546 	setb	%1234(r2),#14
+             **** ERROR      93
+ 547 	setb	%1234(r2),#15
+             **** ERROR      93
+ 548 	setb	%1234(r3),#8
+             **** ERROR      93
+ 549 	setb	%1234(r3),#9
+             **** ERROR      93
+ 550 	setb	%1234(r3),#10
+             **** ERROR      93
+ 551 	setb	%1234(r3),#11
+             **** ERROR      93
+ 552 	setb	%1234(r3),#12
+             **** ERROR      93
+ 553 	setb	%1234(r3),#13
+             **** ERROR      93
+ 554 	setb	%1234(r3),#14
+             **** ERROR      93
+ 555 	setb	%1234(r3),#15
+             **** ERROR      93
+ 556 	setb	%1234(r4),#8
+             **** ERROR      93
+ 557 	setb	%1234(r4),#9
+             **** ERROR      93
+ 558 	setb	%1234(r4),#10
+             **** ERROR      93
+ 559 	setb	%1234(r4),#11
+             **** ERROR      93
+ 560 	setb	%1234(r4),#12
+             **** ERROR      93
+ 561 	setb	%1234(r4),#13
+             **** ERROR      93
+ 562 	setb	%1234(r4),#14
+             **** ERROR      93
+ 563 	setb	%1234(r4),#15
+             **** ERROR      93
+ 564 	setb	%1234(r5),#8
+             **** ERROR      93
+ 565 	setb	%1234(r5),#9
+             **** ERROR      93
+ 566 	setb	%1234(r5),#10
+             **** ERROR      93
+ 567 	setb	%1234(r5),#11
+             **** ERROR      93
+ 568 	setb	%1234(r5),#12
+             **** ERROR      93
+ 569 	setb	%1234(r5),#13
+             **** ERROR      93
+ 570 	setb	%1234(r5),#14
+             **** ERROR      93
+ 571 	setb	%1234(r5),#15
+             **** ERROR      93
+ 572 	setb	%1234(r6),#8
+             **** ERROR      93
+ 573 	setb	%1234(r6),#9
+             **** ERROR      93
+ 574 	setb	%1234(r6),#10
+             **** ERROR      93
+ 575 	setb	%1234(r6),#11
+             **** ERROR      93
+ 576 	setb	%1234(r6),#12
+             **** ERROR      93
+ 577 	setb	%1234(r6),#13
+             **** ERROR      93
+ 578 	setb	%1234(r6),#14
+             **** ERROR      93
+ 579 	setb	%1234(r6),#15
+             **** ERROR      93
+ 580 	setb	%1234(r7),#8
+             **** ERROR      93
+ 581 	setb	%1234(r7),#9
+             **** ERROR      93
+ 582 	setb	%1234(r7),#10
+             **** ERROR      93
+ 583 	setb	%1234(r7),#11
+             **** ERROR      93
+ 584 	setb	%1234(r7),#12
+             **** ERROR      93
+ 585 	setb	%1234(r7),#13
+             **** ERROR      93
+ 586 	setb	%1234(r7),#14
+             **** ERROR      93
+ 587 	setb	%1234(r7),#15
+             **** ERROR      93
+ 588 	setb	%1234(r8),#8
+             **** ERROR      93
+ 589 	setb	%1234(r8),#9
+             **** ERROR      93
+ 590 	setb	%1234(r8),#10
+             **** ERROR      93
+ 591 	setb	%1234(r8),#11
+             **** ERROR      93
+ 592 	setb	%1234(r8),#12
+             **** ERROR      93
+ 593 	setb	%1234(r8),#13
+             **** ERROR      93
+ 594 	setb	%1234(r8),#14
+             **** ERROR      93
+ 595 	setb	%1234(r8),#15
+             **** ERROR      93
+ 596 	setb	%1234(r9),#8
+             **** ERROR      93
+ 597 	setb	%1234(r9),#9
+             **** ERROR      93
+ 598 	setb	%1234(r9),#10
+             **** ERROR      93
+ 599 	setb	%1234(r9),#11
+             **** ERROR      93
+ 600 	setb	%1234(r9),#12
+             **** ERROR      93
+ 601 	setb	%1234(r9),#13
+             **** ERROR      93
+ 602 	setb	%1234(r9),#14
+             **** ERROR      93
+ 603 	setb	%1234(r9),#15
+             **** ERROR      93
+ 604 	setb	%1234(r10),#8
+             **** ERROR      93
+ 605 	setb	%1234(r10),#9
+             **** ERROR      93
+ 606 	setb	%1234(r10),#10
+             **** ERROR      93
+ 607 	setb	%1234(r10),#11
+             **** ERROR      93
+ 608 	setb	%1234(r10),#12
+             **** ERROR      93
+ 609 	setb	%1234(r10),#13
+             **** ERROR      93
+ 610 	setb	%1234(r10),#14
+             **** ERROR      93
+ 611 	setb	%1234(r10),#15
+             **** ERROR      93
+ 612 	setb	%1234(r11),#8
+             **** ERROR      93
+ 613 	setb	%1234(r11),#9
+             **** ERROR      93
+ 614 	setb	%1234(r11),#10
+             **** ERROR      93
+ 615 	setb	%1234(r11),#11
+             **** ERROR      93
+ 616 	setb	%1234(r11),#12
+             **** ERROR      93
+ 617 	setb	%1234(r11),#13
+             **** ERROR      93
+ 618 	setb	%1234(r11),#14
+             **** ERROR      93
+ 619 	setb	%1234(r11),#15
+             **** ERROR      93
+ 620 	setb	%1234(r12),#8
+             **** ERROR      93
+ 621 	setb	%1234(r12),#9
+             **** ERROR      93
+ 622 	setb	%1234(r12),#10
+             **** ERROR      93
+ 623 	setb	%1234(r12),#11
+             **** ERROR      93
+ 624 	setb	%1234(r12),#12
+             **** ERROR      93
+ 625 	setb	%1234(r12),#13
+             **** ERROR      93
+ 626 	setb	%1234(r12),#14
+             **** ERROR      93
+ 627 	setb	%1234(r12),#15
+             **** ERROR      93
+ 628 	setb	%1234(r13),#8
+             **** ERROR      93
+ 629 	setb	%1234(r13),#9
+             **** ERROR      93
+ 630 	setb	%1234(r13),#10
+             **** ERROR      93
+ 631 	setb	%1234(r13),#11
+             **** ERROR      93
+ 632 	setb	%1234(r13),#12
+             **** ERROR      93
+ 633 	setb	%1234(r13),#13
+             **** ERROR      93
+ 634 	setb	%1234(r13),#14
+             **** ERROR      93
+ 635 	setb	%1234(r13),#15
+             **** ERROR      93
+ 636 	setb	%1234(r14),#8
+             **** ERROR      93
+ 637 	setb	%1234(r14),#9
+             **** ERROR      93
+ 638 	setb	%1234(r14),#10
+             **** ERROR      93
+ 639 	setb	%1234(r14),#11
+             **** ERROR      93
+ 640 	setb	%1234(r14),#12
+             **** ERROR      93
+ 641 	setb	%1234(r14),#13
+             **** ERROR      93
+ 642 	setb	%1234(r14),#14
+             **** ERROR      93
+ 643 	setb	%1234(r14),#15
+             **** ERROR      93
+ 644 	setb	%1234(r15),#8
+             **** ERROR      93
+ 645 	setb	%1234(r15),#9
+             **** ERROR      93
+ 646 	setb	%1234(r15),#10
+             **** ERROR      93
+ 647 	setb	%1234(r15),#11
+             **** ERROR      93
+ 648 	setb	%1234(r15),#12
+             **** ERROR      93
+ 649 	setb	%1234(r15),#13
+             **** ERROR      93
+ 650 	setb	%1234(r15),#14
+             **** ERROR      93
+ 651 	setb	%1234(r15),#15
+             **** ERROR      93
+ 652 	bitb	%1234,#8
+             **** ERROR      93
+ 653 	bitb	%1234,#9
+             **** ERROR      93
+ 654 	bitb	%1234,#10
+             **** ERROR      93
+ 655 	bitb	%1234,#11
+             **** ERROR      93
+ 656 	bitb	%1234,#12
+             **** ERROR      93
+ 657 	bitb	%1234,#13
+             **** ERROR      93
+ 658 	bitb	%1234,#14
+             **** ERROR      93
+ 659 	bitb	%1234,#15
+             **** ERROR      93
+ 660 	bitb	%1234(r1),#8
+             **** ERROR      93
+ 661 	bitb	%1234(r1),#9
+             **** ERROR      93
+ 662 	bitb	%1234(r1),#10
+             **** ERROR      93
+ 663 	bitb	%1234(r1),#11
+             **** ERROR      93
+ 664 	bitb	%1234(r1),#12
+             **** ERROR      93
+ 665 	bitb	%1234(r1),#13
+             **** ERROR      93
+ 666 	bitb	%1234(r1),#14
+             **** ERROR      93
+ 667 	bitb	%1234(r1),#15
+             **** ERROR      93
+ 668 	bitb	%1234(r2),#8
+             **** ERROR      93
+ 669 	bitb	%1234(r2),#9
+             **** ERROR      93
+ 670 	bitb	%1234(r2),#10
+             **** ERROR      93
+ 671 	bitb	%1234(r2),#11
+             **** ERROR      93
+ 672 	bitb	%1234(r2),#12
+             **** ERROR      93
+ 673 	bitb	%1234(r2),#13
+             **** ERROR      93
+ 674 	bitb	%1234(r2),#14
+             **** ERROR      93
+ 675 	bitb	%1234(r2),#15
+             **** ERROR      93
+ 676 	bitb	%1234(r3),#8
+             **** ERROR      93
+ 677 	bitb	%1234(r3),#9
+             **** ERROR      93
+ 678 	bitb	%1234(r3),#10
+             **** ERROR      93
+ 679 	bitb	%1234(r3),#11
+             **** ERROR      93
+ 680 	bitb	%1234(r3),#12
+             **** ERROR      93
+ 681 	bitb	%1234(r3),#13
+             **** ERROR      93
+ 682 	bitb	%1234(r3),#14
+             **** ERROR      93
+ 683 	bitb	%1234(r3),#15
+             **** ERROR      93
+ 684 	bitb	%1234(r4),#8
+             **** ERROR      93
+ 685 	bitb	%1234(r4),#9
+             **** ERROR      93
+ 686 	bitb	%1234(r4),#10
+             **** ERROR      93
+ 687 	bitb	%1234(r4),#11
+             **** ERROR      93
+ 688 	bitb	%1234(r4),#12
+             **** ERROR      93
+ 689 	bitb	%1234(r4),#13
+             **** ERROR      93
+ 690 	bitb	%1234(r4),#14
+             **** ERROR      93
+ 691 	bitb	%1234(r4),#15
+             **** ERROR      93
+ 692 	bitb	%1234(r5),#8
+             **** ERROR      93
+ 693 	bitb	%1234(r5),#9
+             **** ERROR      93
+ 694 	bitb	%1234(r5),#10
+             **** ERROR      93
+ 695 	bitb	%1234(r5),#11
+             **** ERROR      93
+ 696 	bitb	%1234(r5),#12
+             **** ERROR      93
+ 697 	bitb	%1234(r5),#13
+             **** ERROR      93
+ 698 	bitb	%1234(r5),#14
+             **** ERROR      93
+ 699 	bitb	%1234(r5),#15
+             **** ERROR      93
+ 700 	bitb	%1234(r6),#8
+             **** ERROR      93
+ 701 	bitb	%1234(r6),#9
+             **** ERROR      93
+ 702 	bitb	%1234(r6),#10
+             **** ERROR      93
+ 703 	bitb	%1234(r6),#11
+             **** ERROR      93
+ 704 	bitb	%1234(r6),#12
+             **** ERROR      93
+ 705 	bitb	%1234(r6),#13
+             **** ERROR      93
+ 706 	bitb	%1234(r6),#14
+             **** ERROR      93
+ 707 	bitb	%1234(r6),#15
+             **** ERROR      93
+ 708 	bitb	%1234(r7),#8
+             **** ERROR      93
+ 709 	bitb	%1234(r7),#9
+             **** ERROR      93
+ 710 	bitb	%1234(r7),#10
+             **** ERROR      93
+ 711 	bitb	%1234(r7),#11
+             **** ERROR      93
+ 712 	bitb	%1234(r7),#12
+             **** ERROR      93
+ 713 	bitb	%1234(r7),#13
+             **** ERROR      93
+ 714 	bitb	%1234(r7),#14
+             **** ERROR      93
+ 715 	bitb	%1234(r7),#15
+             **** ERROR      93
+ 716 	bitb	%1234(r8),#8
+             **** ERROR      93
+ 717 	bitb	%1234(r8),#9
+             **** ERROR      93
+ 718 	bitb	%1234(r8),#10
+             **** ERROR      93
+ 719 	bitb	%1234(r8),#11
+             **** ERROR      93
+ 720 	bitb	%1234(r8),#12
+             **** ERROR      93
+ 721 	bitb	%1234(r8),#13
+             **** ERROR      93
+ 722 	bitb	%1234(r8),#14
+             **** ERROR      93
+ 723 	bitb	%1234(r8),#15
+             **** ERROR      93
+ 724 	bitb	%1234(r9),#8
+             **** ERROR      93
+ 725 	bitb	%1234(r9),#9
+             **** ERROR      93
+ 726 	bitb	%1234(r9),#10
+             **** ERROR      93
+ 727 	bitb	%1234(r9),#11
+             **** ERROR      93
+ 728 	bitb	%1234(r9),#12
+             **** ERROR      93
+ 729 	bitb	%1234(r9),#13
+             **** ERROR      93
+ 730 	bitb	%1234(r9),#14
+             **** ERROR      93
+ 731 	bitb	%1234(r9),#15
+             **** ERROR      93
+ 732 	bitb	%1234(r10),#8
+             **** ERROR      93
+ 733 	bitb	%1234(r10),#9
+             **** ERROR      93
+ 734 	bitb	%1234(r10),#10
+             **** ERROR      93
+ 735 	bitb	%1234(r10),#11
+             **** ERROR      93
+ 736 	bitb	%1234(r10),#12
+             **** ERROR      93
+ 737 	bitb	%1234(r10),#13
+             **** ERROR      93
+ 738 	bitb	%1234(r10),#14
+             **** ERROR      93
+ 739 	bitb	%1234(r10),#15
+             **** ERROR      93
+ 740 	bitb	%1234(r11),#8
+             **** ERROR      93
+ 741 	bitb	%1234(r11),#9
+             **** ERROR      93
+ 742 	bitb	%1234(r11),#10
+             **** ERROR      93
+ 743 	bitb	%1234(r11),#11
+             **** ERROR      93
+ 744 	bitb	%1234(r11),#12
+             **** ERROR      93
+ 745 	bitb	%1234(r11),#13
+             **** ERROR      93
+ 746 	bitb	%1234(r11),#14
+             **** ERROR      93
+ 747 	bitb	%1234(r11),#15
+             **** ERROR      93
+ 748 	bitb	%1234(r12),#8
+             **** ERROR      93
+ 749 	bitb	%1234(r12),#9
+             **** ERROR      93
+ 750 	bitb	%1234(r12),#10
+             **** ERROR      93
+ 751 	bitb	%1234(r12),#11
+             **** ERROR      93
+ 752 	bitb	%1234(r12),#12
+             **** ERROR      93
+ 753 	bitb	%1234(r12),#13
+             **** ERROR      93
+ 754 	bitb	%1234(r12),#14
+             **** ERROR      93
+ 755 	bitb	%1234(r12),#15
+             **** ERROR      93
+ 756 	bitb	%1234(r13),#8
+             **** ERROR      93
+ 757 	bitb	%1234(r13),#9
+             **** ERROR      93
+ 758 	bitb	%1234(r13),#10
+             **** ERROR      93
+ 759 	bitb	%1234(r13),#11
+             **** ERROR      93
+ 760 	bitb	%1234(r13),#12
+             **** ERROR      93
+ 761 	bitb	%1234(r13),#13
+             **** ERROR      93
+ 762 	bitb	%1234(r13),#14
+             **** ERROR      93
+ 763 	bitb	%1234(r13),#15
+             **** ERROR      93
+ 764 	bitb	%1234(r14),#8
+             **** ERROR      93
+ 765 	bitb	%1234(r14),#9
+             **** ERROR      93
+ 766 	bitb	%1234(r14),#10
+             **** ERROR      93
+ 767 	bitb	%1234(r14),#11
+             **** ERROR      93
+ 768 	bitb	%1234(r14),#12
+             **** ERROR      93
+ 769 	bitb	%1234(r14),#13
+             **** ERROR      93
+ 770 	bitb	%1234(r14),#14
+             **** ERROR      93
+ 771 	bitb	%1234(r14),#15
+             **** ERROR      93
+ 772 	bitb	%1234(r15),#8
+             **** ERROR      93
+ 773 	bitb	%1234(r15),#9
+             **** ERROR      93
+ 774 	bitb	%1234(r15),#10
+             **** ERROR      93
+ 775 	bitb	%1234(r15),#11
+             **** ERROR      93
+ 776 	bitb	%1234(r15),#12
+             **** ERROR      93
+ 777 	bitb	%1234(r15),#13
+             **** ERROR      93
+ 778 	bitb	%1234(r15),#14
+             **** ERROR      93
+ 779 	bitb	%1234(r15),#15
+             **** ERROR      93
+ 780 	setflg	?
+             **** ERROR      91
+ 780 	setflg	?
+             **** ERROR      91
+ 781 	resflg	?
+             **** ERROR      91
+ 781 	resflg	?
+             **** ERROR      91
+ 782 	comflg	?
+             **** ERROR      91
+ 782 	comflg	?
+             **** ERROR      91
+ 783 	ret	f
+             **** ERROR      91
+ 784 	resb	rh0,#8
+             **** ERROR      93
+ 785 	resb	rh0,#9
+             **** ERROR      93
+ 786 	resb	rh0,#10
+             **** ERROR      93
+ 787 	resb	rh0,#11
+             **** ERROR      93
+ 788 	resb	rh0,#12
+             **** ERROR      93
+ 789 	resb	rh0,#13
+             **** ERROR      93
+ 790 	resb	rh0,#14
+             **** ERROR      93
+ 791 	resb	rh0,#15
+             **** ERROR      93
+ 792 	resb	rh1,#8
+             **** ERROR      93
+ 793 	resb	rh1,#9
+             **** ERROR      93
+ 794 	resb	rh1,#10
+             **** ERROR      93
+ 795 	resb	rh1,#11
+             **** ERROR      93
+ 796 	resb	rh1,#12
+             **** ERROR      93
+ 797 	resb	rh1,#13
+             **** ERROR      93
+ 798 	resb	rh1,#14
+             **** ERROR      93
+ 799 	resb	rh1,#15
+             **** ERROR      93
+ 800 	resb	rh2,#8
+             **** ERROR      93
+ 801 	resb	rh2,#9
+             **** ERROR      93
+ 802 	resb	rh2,#10
+             **** ERROR      93
+ 803 	resb	rh2,#11
+             **** ERROR      93
+ 804 	resb	rh2,#12
+             **** ERROR      93
+ 805 	resb	rh2,#13
+             **** ERROR      93
+ 806 	resb	rh2,#14
+             **** ERROR      93
+ 807 	resb	rh2,#15
+             **** ERROR      93
+ 808 	resb	rh3,#8
+             **** ERROR      93
+ 809 	resb	rh3,#9
+             **** ERROR      93
+ 810 	resb	rh3,#10
+             **** ERROR      93
+ 811 	resb	rh3,#11
+             **** ERROR      93
+ 812 	resb	rh3,#12
+             **** ERROR      93
+ 813 	resb	rh3,#13
+             **** ERROR      93
+ 814 	resb	rh3,#14
+             **** ERROR      93
+ 815 	resb	rh3,#15
+             **** ERROR      93
+ 816 	resb	rh4,#8
+             **** ERROR      93
+ 817 	resb	rh4,#9
+             **** ERROR      93
+ 818 	resb	rh4,#10
+             **** ERROR      93
+ 819 	resb	rh4,#11
+             **** ERROR      93
+ 820 	resb	rh4,#12
+             **** ERROR      93
+ 821 	resb	rh4,#13
+             **** ERROR      93
+ 822 	resb	rh4,#14
+             **** ERROR      93
+ 823 	resb	rh4,#15
+             **** ERROR      93
+ 824 	resb	rh5,#8
+             **** ERROR      93
+ 825 	resb	rh5,#9
+             **** ERROR      93
+ 826 	resb	rh5,#10
+             **** ERROR      93
+ 827 	resb	rh5,#11
+             **** ERROR      93
+ 828 	resb	rh5,#12
+             **** ERROR      93
+ 829 	resb	rh5,#13
+             **** ERROR      93
+ 830 	resb	rh5,#14
+             **** ERROR      93
+ 831 	resb	rh5,#15
+             **** ERROR      93
+ 832 	resb	rh6,#8
+             **** ERROR      93
+ 833 	resb	rh6,#9
+             **** ERROR      93
+ 834 	resb	rh6,#10
+             **** ERROR      93
+ 835 	resb	rh6,#11
+             **** ERROR      93
+ 836 	resb	rh6,#12
+             **** ERROR      93
+ 837 	resb	rh6,#13
+             **** ERROR      93
+ 838 	resb	rh6,#14
+             **** ERROR      93
+ 839 	resb	rh6,#15
+             **** ERROR      93
+ 840 	resb	rh7,#8
+             **** ERROR      93
+ 841 	resb	rh7,#9
+             **** ERROR      93
+ 842 	resb	rh7,#10
+             **** ERROR      93
+ 843 	resb	rh7,#11
+             **** ERROR      93
+ 844 	resb	rh7,#12
+             **** ERROR      93
+ 845 	resb	rh7,#13
+             **** ERROR      93
+ 846 	resb	rh7,#14
+             **** ERROR      93
+ 847 	resb	rh7,#15
+             **** ERROR      93
+ 848 	resb	rl0,#8
+             **** ERROR      93
+ 849 	resb	rl0,#9
+             **** ERROR      93
+ 850 	resb	rl0,#10
+             **** ERROR      93
+ 851 	resb	rl0,#11
+             **** ERROR      93
+ 852 	resb	rl0,#12
+             **** ERROR      93
+ 853 	resb	rl0,#13
+             **** ERROR      93
+ 854 	resb	rl0,#14
+             **** ERROR      93
+ 855 	resb	rl0,#15
+             **** ERROR      93
+ 856 	resb	rl1,#8
+             **** ERROR      93
+ 857 	resb	rl1,#9
+             **** ERROR      93
+ 858 	resb	rl1,#10
+             **** ERROR      93
+ 859 	resb	rl1,#11
+             **** ERROR      93
+ 860 	resb	rl1,#12
+             **** ERROR      93
+ 861 	resb	rl1,#13
+             **** ERROR      93
+ 862 	resb	rl1,#14
+             **** ERROR      93
+ 863 	resb	rl1,#15
+             **** ERROR      93
+ 864 	resb	rl2,#8
+             **** ERROR      93
+ 865 	resb	rl2,#9
+             **** ERROR      93
+ 866 	resb	rl2,#10
+             **** ERROR      93
+ 867 	resb	rl2,#11
+             **** ERROR      93
+ 868 	resb	rl2,#12
+             **** ERROR      93
+ 869 	resb	rl2,#13
+             **** ERROR      93
+ 870 	resb	rl2,#14
+             **** ERROR      93
+ 871 	resb	rl2,#15
+             **** ERROR      93
+ 872 	resb	rl3,#8
+             **** ERROR      93
+ 873 	resb	rl3,#9
+             **** ERROR      93
+ 874 	resb	rl3,#10
+             **** ERROR      93
+ 875 	resb	rl3,#11
+             **** ERROR      93
+ 876 	resb	rl3,#12
+             **** ERROR      93
+ 877 	resb	rl3,#13
+             **** ERROR      93
+ 878 	resb	rl3,#14
+             **** ERROR      93
+ 879 	resb	rl3,#15
+             **** ERROR      93
+ 880 	resb	rl4,#8
+             **** ERROR      93
+ 881 	resb	rl4,#9
+             **** ERROR      93
+ 882 	resb	rl4,#10
+             **** ERROR      93
+ 883 	resb	rl4,#11
+             **** ERROR      93
+ 884 	resb	rl4,#12
+             **** ERROR      93
+ 885 	resb	rl4,#13
+             **** ERROR      93
+ 886 	resb	rl4,#14
+             **** ERROR      93
+ 887 	resb	rl4,#15
+             **** ERROR      93
+ 888 	resb	rl5,#8
+             **** ERROR      93
+ 889 	resb	rl5,#9
+             **** ERROR      93
+ 890 	resb	rl5,#10
+             **** ERROR      93
+ 891 	resb	rl5,#11
+             **** ERROR      93
+ 892 	resb	rl5,#12
+             **** ERROR      93
+ 893 	resb	rl5,#13
+             **** ERROR      93
+ 894 	resb	rl5,#14
+             **** ERROR      93
+ 895 	resb	rl5,#15
+             **** ERROR      93
+ 896 	resb	rl6,#8
+             **** ERROR      93
+ 897 	resb	rl6,#9
+             **** ERROR      93
+ 898 	resb	rl6,#10
+             **** ERROR      93
+ 899 	resb	rl6,#11
+             **** ERROR      93
+ 900 	resb	rl6,#12
+             **** ERROR      93
+ 901 	resb	rl6,#13
+             **** ERROR      93
+ 902 	resb	rl6,#14
+             **** ERROR      93
+ 903 	resb	rl6,#15
+             **** ERROR      93
+ 904 	resb	rl7,#8
+             **** ERROR      93
+ 905 	resb	rl7,#9
+             **** ERROR      93
+ 906 	resb	rl7,#10
+             **** ERROR      93
+ 907 	resb	rl7,#11
+             **** ERROR      93
+ 908 	resb	rl7,#12
+             **** ERROR      93
+ 909 	resb	rl7,#13
+             **** ERROR      93
+ 910 	resb	rl7,#14
+             **** ERROR      93
+ 911 	resb	rl7,#15
+             **** ERROR      93
+ 912 	setb	rh0,#8
+             **** ERROR      93
+ 913 	setb	rh0,#9
+             **** ERROR      93
+ 914 	setb	rh0,#10
+             **** ERROR      93
+ 915 	setb	rh0,#11
+             **** ERROR      93
+ 916 	setb	rh0,#12
+             **** ERROR      93
+ 917 	setb	rh0,#13
+             **** ERROR      93
+ 918 	setb	rh0,#14
+             **** ERROR      93
+ 919 	setb	rh0,#15
+             **** ERROR      93
+ 920 	setb	rh1,#8
+             **** ERROR      93
+ 921 	setb	rh1,#9
+             **** ERROR      93
+ 922 	setb	rh1,#10
+             **** ERROR      93
+ 923 	setb	rh1,#11
+             **** ERROR      93
+ 924 	setb	rh1,#12
+             **** ERROR      93
+ 925 	setb	rh1,#13
+             **** ERROR      93
+ 926 	setb	rh1,#14
+             **** ERROR      93
+ 927 	setb	rh1,#15
+             **** ERROR      93
+ 928 	setb	rh2,#8
+             **** ERROR      93
+ 929 	setb	rh2,#9
+             **** ERROR      93
+ 930 	setb	rh2,#10
+             **** ERROR      93
+ 931 	setb	rh2,#11
+             **** ERROR      93
+ 932 	setb	rh2,#12
+             **** ERROR      93
+ 933 	setb	rh2,#13
+             **** ERROR      93
+ 934 	setb	rh2,#14
+             **** ERROR      93
+ 935 	setb	rh2,#15
+             **** ERROR      93
+ 936 	setb	rh3,#8
+             **** ERROR      93
+ 937 	setb	rh3,#9
+             **** ERROR      93
+ 938 	setb	rh3,#10
+             **** ERROR      93
+ 939 	setb	rh3,#11
+             **** ERROR      93
+ 940 	setb	rh3,#12
+             **** ERROR      93
+ 941 	setb	rh3,#13
+             **** ERROR      93
+ 942 	setb	rh3,#14
+             **** ERROR      93
+ 943 	setb	rh3,#15
+             **** ERROR      93
+ 944 	setb	rh4,#8
+             **** ERROR      93
+ 945 	setb	rh4,#9
+             **** ERROR      93
+ 946 	setb	rh4,#10
+             **** ERROR      93
+ 947 	setb	rh4,#11
+             **** ERROR      93
+ 948 	setb	rh4,#12
+             **** ERROR      93
+ 949 	setb	rh4,#13
+             **** ERROR      93
+ 950 	setb	rh4,#14
+             **** ERROR      93
+ 951 	setb	rh4,#15
+             **** ERROR      93
+ 952 	setb	rh5,#8
+             **** ERROR      93
+ 953 	setb	rh5,#9
+             **** ERROR      93
+ 954 	setb	rh5,#10
+             **** ERROR      93
+ 955 	setb	rh5,#11
+             **** ERROR      93
+ 956 	setb	rh5,#12
+             **** ERROR      93
+ 957 	setb	rh5,#13
+             **** ERROR      93
+ 958 	setb	rh5,#14
+             **** ERROR      93
+ 959 	setb	rh5,#15
+             **** ERROR      93
+ 960 	setb	rh6,#8
+             **** ERROR      93
+ 961 	setb	rh6,#9
+             **** ERROR      93
+ 962 	setb	rh6,#10
+             **** ERROR      93
+ 963 	setb	rh6,#11
+             **** ERROR      93
+ 964 	setb	rh6,#12
+             **** ERROR      93
+ 965 	setb	rh6,#13
+             **** ERROR      93
+ 966 	setb	rh6,#14
+             **** ERROR      93
+ 967 	setb	rh6,#15
+             **** ERROR      93
+ 968 	setb	rh7,#8
+             **** ERROR      93
+ 969 	setb	rh7,#9
+             **** ERROR      93
+ 970 	setb	rh7,#10
+             **** ERROR      93
+ 971 	setb	rh7,#11
+             **** ERROR      93
+ 972 	setb	rh7,#12
+             **** ERROR      93
+ 973 	setb	rh7,#13
+             **** ERROR      93
+ 974 	setb	rh7,#14
+             **** ERROR      93
+ 975 	setb	rh7,#15
+             **** ERROR      93
+ 976 	setb	rl0,#8
+             **** ERROR      93
+ 977 	setb	rl0,#9
+             **** ERROR      93
+ 978 	setb	rl0,#10
+             **** ERROR      93
+ 979 	setb	rl0,#11
+             **** ERROR      93
+ 980 	setb	rl0,#12
+             **** ERROR      93
+ 981 	setb	rl0,#13
+             **** ERROR      93
+ 982 	setb	rl0,#14
+             **** ERROR      93
+ 983 	setb	rl0,#15
+             **** ERROR      93
+ 984 	setb	rl1,#8
+             **** ERROR      93
+ 985 	setb	rl1,#9
+             **** ERROR      93
+ 986 	setb	rl1,#10
+             **** ERROR      93
+ 987 	setb	rl1,#11
+             **** ERROR      93
+ 988 	setb	rl1,#12
+             **** ERROR      93
+ 989 	setb	rl1,#13
+             **** ERROR      93
+ 990 	setb	rl1,#14
+             **** ERROR      93
+ 991 	setb	rl1,#15
+             **** ERROR      93
+ 992 	setb	rl2,#8
+             **** ERROR      93
+ 993 	setb	rl2,#9
+             **** ERROR      93
+ 994 	setb	rl2,#10
+             **** ERROR      93
+ 995 	setb	rl2,#11
+             **** ERROR      93
+ 996 	setb	rl2,#12
+             **** ERROR      93
+ 997 	setb	rl2,#13
+             **** ERROR      93
+ 998 	setb	rl2,#14
+             **** ERROR      93
+ 999 	setb	rl2,#15
+             **** ERROR      93
+1000 	setb	rl3,#8
+             **** ERROR      93
+1001 	setb	rl3,#9
+             **** ERROR      93
+1002 	setb	rl3,#10
+             **** ERROR      93
+1003 	setb	rl3,#11
+             **** ERROR      93
+1004 	setb	rl3,#12
+             **** ERROR      93
+1005 	setb	rl3,#13
+             **** ERROR      93
+1006 	setb	rl3,#14
+             **** ERROR      93
+1007 	setb	rl3,#15
+             **** ERROR      93
+1008 	setb	rl4,#8
+             **** ERROR      93
+1009 	setb	rl4,#9
+             **** ERROR      93
+1010 	setb	rl4,#10
+             **** ERROR      93
+1011 	setb	rl4,#11
+             **** ERROR      93
+1012 	setb	rl4,#12
+             **** ERROR      93
+1013 	setb	rl4,#13
+             **** ERROR      93
+1014 	setb	rl4,#14
+             **** ERROR      93
+1015 	setb	rl4,#15
+             **** ERROR      93
+1016 	setb	rl5,#8
+             **** ERROR      93
+1017 	setb	rl5,#9
+             **** ERROR      93
+1018 	setb	rl5,#10
+             **** ERROR      93
+1019 	setb	rl5,#11
+             **** ERROR      93
+1020 	setb	rl5,#12
+             **** ERROR      93
+1021 	setb	rl5,#13
+             **** ERROR      93
+1022 	setb	rl5,#14
+             **** ERROR      93
+1023 	setb	rl5,#15
+             **** ERROR      93
+1024 	setb	rl6,#8
+             **** ERROR      93
+1025 	setb	rl6,#9
+             **** ERROR      93
+1026 	setb	rl6,#10
+             **** ERROR      93
+1027 	setb	rl6,#11
+             **** ERROR      93
+1028 	setb	rl6,#12
+             **** ERROR      93
+1029 	setb	rl6,#13
+             **** ERROR      93
+1030 	setb	rl6,#14
+             **** ERROR      93
+1031 	setb	rl6,#15
+             **** ERROR      93
+1032 	setb	rl7,#8
+             **** ERROR      93
+1033 	setb	rl7,#9
+             **** ERROR      93
+1034 	setb	rl7,#10
+             **** ERROR      93
+1035 	setb	rl7,#11
+             **** ERROR      93
+1036 	setb	rl7,#12
+             **** ERROR      93
+1037 	setb	rl7,#13
+             **** ERROR      93
+1038 	setb	rl7,#14
+             **** ERROR      93
+1039 	setb	rl7,#15
+             **** ERROR      93
+1040 	bitb	rh0,#8
+             **** ERROR      93
+1041 	bitb	rh0,#9
+             **** ERROR      93
+1042 	bitb	rh0,#10
+             **** ERROR      93
+1043 	bitb	rh0,#11
+             **** ERROR      93
+1044 	bitb	rh0,#12
+             **** ERROR      93
+1045 	bitb	rh0,#13
+             **** ERROR      93
+1046 	bitb	rh0,#14
+             **** ERROR      93
+1047 	bitb	rh0,#15
+             **** ERROR      93
+1048 	bitb	rh1,#8
+             **** ERROR      93
+1049 	bitb	rh1,#9
+             **** ERROR      93
+1050 	bitb	rh1,#10
+             **** ERROR      93
+1051 	bitb	rh1,#11
+             **** ERROR      93
+1052 	bitb	rh1,#12
+             **** ERROR      93
+1053 	bitb	rh1,#13
+             **** ERROR      93
+1054 	bitb	rh1,#14
+             **** ERROR      93
+1055 	bitb	rh1,#15
+             **** ERROR      93
+1056 	bitb	rh2,#8
+             **** ERROR      93
+1057 	bitb	rh2,#9
+             **** ERROR      93
+1058 	bitb	rh2,#10
+             **** ERROR      93
+1059 	bitb	rh2,#11
+             **** ERROR      93
+1060 	bitb	rh2,#12
+             **** ERROR      93
+1061 	bitb	rh2,#13
+             **** ERROR      93
+1062 	bitb	rh2,#14
+             **** ERROR      93
+1063 	bitb	rh2,#15
+             **** ERROR      93
+1064 	bitb	rh3,#8
+             **** ERROR      93
+1065 	bitb	rh3,#9
+             **** ERROR      93
+1066 	bitb	rh3,#10
+             **** ERROR      93
+1067 	bitb	rh3,#11
+             **** ERROR      93
+1068 	bitb	rh3,#12
+             **** ERROR      93
+1069 	bitb	rh3,#13
+             **** ERROR      93
+1070 	bitb	rh3,#14
+             **** ERROR      93
+1071 	bitb	rh3,#15
+             **** ERROR      93
+1072 	bitb	rh4,#8
+             **** ERROR      93
+1073 	bitb	rh4,#9
+             **** ERROR      93
+1074 	bitb	rh4,#10
+             **** ERROR      93
+1075 	bitb	rh4,#11
+             **** ERROR      93
+1076 	bitb	rh4,#12
+             **** ERROR      93
+1077 	bitb	rh4,#13
+             **** ERROR      93
+1078 	bitb	rh4,#14
+             **** ERROR      93
+1079 	bitb	rh4,#15
+             **** ERROR      93
+1080 	bitb	rh5,#8
+             **** ERROR      93
+1081 	bitb	rh5,#9
+             **** ERROR      93
+1082 	bitb	rh5,#10
+             **** ERROR      93
+1083 	bitb	rh5,#11
+             **** ERROR      93
+1084 	bitb	rh5,#12
+             **** ERROR      93
+1085 	bitb	rh5,#13
+             **** ERROR      93
+1086 	bitb	rh5,#14
+             **** ERROR      93
+1087 	bitb	rh5,#15
+             **** ERROR      93
+1088 	bitb	rh6,#8
+             **** ERROR      93
+1089 	bitb	rh6,#9
+             **** ERROR      93
+1090 	bitb	rh6,#10
+             **** ERROR      93
+1091 	bitb	rh6,#11
+             **** ERROR      93
+1092 	bitb	rh6,#12
+             **** ERROR      93
+1093 	bitb	rh6,#13
+             **** ERROR      93
+1094 	bitb	rh6,#14
+             **** ERROR      93
+1095 	bitb	rh6,#15
+             **** ERROR      93
+1096 	bitb	rh7,#8
+             **** ERROR      93
+1097 	bitb	rh7,#9
+             **** ERROR      93
+1098 	bitb	rh7,#10
+             **** ERROR      93
+1099 	bitb	rh7,#11
+             **** ERROR      93
+1100 	bitb	rh7,#12
+             **** ERROR      93
+1101 	bitb	rh7,#13
+             **** ERROR      93
+1102 	bitb	rh7,#14
+             **** ERROR      93
+1103 	bitb	rh7,#15
+             **** ERROR      93
+1104 	bitb	rl0,#8
+             **** ERROR      93
+1105 	bitb	rl0,#9
+             **** ERROR      93
+1106 	bitb	rl0,#10
+             **** ERROR      93
+1107 	bitb	rl0,#11
+             **** ERROR      93
+1108 	bitb	rl0,#12
+             **** ERROR      93
+1109 	bitb	rl0,#13
+             **** ERROR      93
+1110 	bitb	rl0,#14
+             **** ERROR      93
+1111 	bitb	rl0,#15
+             **** ERROR      93
+1112 	bitb	rl1,#8
+             **** ERROR      93
+1113 	bitb	rl1,#9
+             **** ERROR      93
+1114 	bitb	rl1,#10
+             **** ERROR      93
+1115 	bitb	rl1,#11
+             **** ERROR      93
+1116 	bitb	rl1,#12
+             **** ERROR      93
+1117 	bitb	rl1,#13
+             **** ERROR      93
+1118 	bitb	rl1,#14
+             **** ERROR      93
+1119 	bitb	rl1,#15
+             **** ERROR      93
+1120 	bitb	rl2,#8
+             **** ERROR      93
+1121 	bitb	rl2,#9
+             **** ERROR      93
+1122 	bitb	rl2,#10
+             **** ERROR      93
+1123 	bitb	rl2,#11
+             **** ERROR      93
+1124 	bitb	rl2,#12
+             **** ERROR      93
+1125 	bitb	rl2,#13
+             **** ERROR      93
+1126 	bitb	rl2,#14
+             **** ERROR      93
+1127 	bitb	rl2,#15
+             **** ERROR      93
+1128 	bitb	rl3,#8
+             **** ERROR      93
+1129 	bitb	rl3,#9
+             **** ERROR      93
+1130 	bitb	rl3,#10
+             **** ERROR      93
+1131 	bitb	rl3,#11
+             **** ERROR      93
+1132 	bitb	rl3,#12
+             **** ERROR      93
+1133 	bitb	rl3,#13
+             **** ERROR      93
+1134 	bitb	rl3,#14
+             **** ERROR      93
+1135 	bitb	rl3,#15
+             **** ERROR      93
+1136 	bitb	rl4,#8
+             **** ERROR      93
+1137 	bitb	rl4,#9
+             **** ERROR      93
+1138 	bitb	rl4,#10
+             **** ERROR      93
+1139 	bitb	rl4,#11
+             **** ERROR      93
+1140 	bitb	rl4,#12
+             **** ERROR      93
+1141 	bitb	rl4,#13
+             **** ERROR      93
+1142 	bitb	rl4,#14
+             **** ERROR      93
+1143 	bitb	rl4,#15
+             **** ERROR      93
+1144 	bitb	rl5,#8
+             **** ERROR      93
+1145 	bitb	rl5,#9
+             **** ERROR      93
+1146 	bitb	rl5,#10
+             **** ERROR      93
+1147 	bitb	rl5,#11
+             **** ERROR      93
+1148 	bitb	rl5,#12
+             **** ERROR      93
+1149 	bitb	rl5,#13
+             **** ERROR      93
+1150 	bitb	rl5,#14
+             **** ERROR      93
+1151 	bitb	rl5,#15
+             **** ERROR      93
+1152 	bitb	rl6,#8
+             **** ERROR      93
+1153 	bitb	rl6,#9
+             **** ERROR      93
+1154 	bitb	rl6,#10
+             **** ERROR      93
+1155 	bitb	rl6,#11
+             **** ERROR      93
+1156 	bitb	rl6,#12
+             **** ERROR      93
+1157 	bitb	rl6,#13
+             **** ERROR      93
+1158 	bitb	rl6,#14
+             **** ERROR      93
+1159 	bitb	rl6,#15
+             **** ERROR      93
+1160 	bitb	rl7,#8
+             **** ERROR      93
+1161 	bitb	rl7,#9
+             **** ERROR      93
+1162 	bitb	rl7,#10
+             **** ERROR      93
+1163 	bitb	rl7,#11
+             **** ERROR      93
+1164 	bitb	rl7,#12
+             **** ERROR      93
+1165 	bitb	rl7,#13
+             **** ERROR      93
+1166 	bitb	rl7,#14
+             **** ERROR      93
+1167 	bitb	rl7,#15
+             **** ERROR      93
+1168 	tccb	f,rh0
+             **** ERROR      91
+1169 	tccb	t,rh0
+             **** ERROR      91
+1170 	tccb	f,rh1
+             **** ERROR      91
+1171 	tccb	t,rh1
+             **** ERROR      91
+1172 	tccb	f,rh2
+             **** ERROR      91
+1173 	tccb	t,rh2
+             **** ERROR      91
+1174 	tccb	f,rh3
+             **** ERROR      91
+1175 	tccb	t,rh3
+             **** ERROR      91
+1176 	tccb	f,rh4
+             **** ERROR      91
+1177 	tccb	t,rh4
+             **** ERROR      91
+1178 	tccb	f,rh5
+             **** ERROR      91
+1179 	tccb	t,rh5
+             **** ERROR      91
+1180 	tccb	f,rh6
+             **** ERROR      91
+1181 	tccb	t,rh6
+             **** ERROR      91
+1182 	tccb	f,rh7
+             **** ERROR      91
+1183 	tccb	t,rh7
+             **** ERROR      91
+1184 	tccb	f,rl0
+             **** ERROR      91
+1185 	tccb	t,rl0
+             **** ERROR      91
+1186 	tccb	f,rl1
+             **** ERROR      91
+1187 	tccb	t,rl1
+             **** ERROR      91
+1188 	tccb	f,rl2
+             **** ERROR      91
+1189 	tccb	t,rl2
+             **** ERROR      91
+1190 	tccb	f,rl3
+             **** ERROR      91
+1191 	tccb	t,rl3
+             **** ERROR      91
+1192 	tccb	f,rl4
+             **** ERROR      91
+1193 	tccb	t,rl4
+             **** ERROR      91
+1194 	tccb	f,rl5
+             **** ERROR      91
+1195 	tccb	t,rl5
+             **** ERROR      91
+1196 	tccb	f,rl6
+             **** ERROR      91
+1197 	tccb	t,rl6
+             **** ERROR      91
+1198 	tccb	f,rl7
+             **** ERROR      91
+1199 	tccb	t,rl7
+             **** ERROR      91
+1200 	tcc	f,r0
+             **** ERROR      91
+1201 	tcc	t,r0
+             **** ERROR      91
+1202 	tcc	f,r1
+             **** ERROR      91
+1203 	tcc	t,r1
+             **** ERROR      91
+1204 	tcc	f,r2
+             **** ERROR      91
+1205 	tcc	t,r2
+             **** ERROR      91
+1206 	tcc	f,r3
+             **** ERROR      91
+1207 	tcc	t,r3
+             **** ERROR      91
+1208 	tcc	f,r4
+             **** ERROR      91
+1209 	tcc	t,r4
+             **** ERROR      91
+1210 	tcc	f,r5
+             **** ERROR      91
+1211 	tcc	t,r5
+             **** ERROR      91
+1212 	tcc	f,r6
+             **** ERROR      91
+1213 	tcc	t,r6
+             **** ERROR      91
+1214 	tcc	f,r7
+             **** ERROR      91
+1215 	tcc	t,r7
+             **** ERROR      91
+1216 	tcc	f,r8
+             **** ERROR      91
+1217 	tcc	t,r8
+             **** ERROR      91
+1218 	tcc	f,r9
+             **** ERROR      91
+1219 	tcc	t,r9
+             **** ERROR      91
+1220 	tcc	f,r10
+             **** ERROR      91
+1221 	tcc	t,r10
+             **** ERROR      91
+1222 	tcc	f,r11
+             **** ERROR      91
+1223 	tcc	t,r11
+             **** ERROR      91
+1224 	tcc	f,r12
+             **** ERROR      91
+1225 	tcc	t,r12
+             **** ERROR      91
+1226 	tcc	f,r13
+             **** ERROR      91
+1227 	tcc	t,r13
+             **** ERROR      91
+1228 	tcc	f,r14
+             **** ERROR      91
+1229 	tcc	t,r14
+             **** ERROR      91
+1230 	tcc	f,r15
+             **** ERROR      91
+1231 	tcc	t,r15
+             **** ERROR      91
+1232 	sllb	rh0,#4660
+             **** ERROR      93
+1233 	slab	rh0,#4660
+             **** ERROR      93
+1234 	sllb	rh1,#4660
+             **** ERROR      93
+1235 	slab	rh1,#4660
+             **** ERROR      93
+1236 	sllb	rh2,#4660
+             **** ERROR      93
+1237 	slab	rh2,#4660
+             **** ERROR      93
+1238 	sllb	rh3,#4660
+             **** ERROR      93
+1239 	slab	rh3,#4660
+             **** ERROR      93
+1240 	sllb	rh4,#4660
+             **** ERROR      93
+1241 	slab	rh4,#4660
+             **** ERROR      93
+1242 	sllb	rh5,#4660
+             **** ERROR      93
+1243 	slab	rh5,#4660
+             **** ERROR      93
+1244 	sllb	rh6,#4660
+             **** ERROR      93
+1245 	slab	rh6,#4660
+             **** ERROR      93
+1246 	sllb	rh7,#4660
+             **** ERROR      93
+1247 	slab	rh7,#4660
+             **** ERROR      93
+1248 	sllb	rl0,#4660
+             **** ERROR      93
+1249 	slab	rl0,#4660
+             **** ERROR      93
+1250 	sllb	rl1,#4660
+             **** ERROR      93
+1251 	slab	rl1,#4660
+             **** ERROR      93
+1252 	sllb	rl2,#4660
+             **** ERROR      93
+1253 	slab	rl2,#4660
+             **** ERROR      93
+1254 	sllb	rl3,#4660
+             **** ERROR      93
+1255 	slab	rl3,#4660
+             **** ERROR      93
+1256 	sllb	rl4,#4660
+             **** ERROR      93
+1257 	slab	rl4,#4660
+             **** ERROR      93
+1258 	sllb	rl5,#4660
+             **** ERROR      93
+1259 	slab	rl5,#4660
+             **** ERROR      93
+1260 	sllb	rl6,#4660
+             **** ERROR      93
+1261 	slab	rl6,#4660
+             **** ERROR      93
+1262 	sllb	rl7,#4660
+             **** ERROR      93
+1263 	slab	rl7,#4660
+             **** ERROR      93
+1264 	sll	r0,#4660
+             **** ERROR      93
+1265 	slll	rr0,#4660
+             **** ERROR      93
+1266 	sla	r0,#4660
+             **** ERROR      93
+1267 	slal	rr0,#4660
+             **** ERROR      93
+1268 	sll	r1,#4660
+             **** ERROR      93
+1269 	sla	r1,#4660
+             **** ERROR      93
+1270 	sll	r2,#4660
+             **** ERROR      93
+1271 	slll	rr2,#4660
+             **** ERROR      93
+1272 	sla	r2,#4660
+             **** ERROR      93
+1273 	slal	rr2,#4660
+             **** ERROR      93
+1274 	sll	r3,#4660
+             **** ERROR      93
+1275 	sla	r3,#4660
+             **** ERROR      93
+1276 	sll	r4,#4660
+             **** ERROR      93
+1277 	slll	rr4,#4660
+             **** ERROR      93
+1278 	sla	r4,#4660
+             **** ERROR      93
+1279 	slal	rr4,#4660
+             **** ERROR      93
+1280 	sll	r5,#4660
+             **** ERROR      93
+1281 	sla	r5,#4660
+             **** ERROR      93
+1282 	sll	r6,#4660
+             **** ERROR      93
+1283 	slll	rr6,#4660
+             **** ERROR      93
+1284 	sla	r6,#4660
+             **** ERROR      93
+1285 	slal	rr6,#4660
+             **** ERROR      93
+1286 	sll	r7,#4660
+             **** ERROR      93
+1287 	sla	r7,#4660
+             **** ERROR      93
+1288 	sll	r8,#4660
+             **** ERROR      93
+1289 	slll	rr8,#4660
+             **** ERROR      93
+1290 	sla	r8,#4660
+             **** ERROR      93
+1291 	slal	rr8,#4660
+             **** ERROR      93
+1292 	sll	r9,#4660
+             **** ERROR      93
+1293 	sla	r9,#4660
+             **** ERROR      93
+1294 	sll	r10,#4660
+             **** ERROR      93
+1295 	slll	rr10,#4660
+             **** ERROR      93
+1296 	sla	r10,#4660
+             **** ERROR      93
+1297 	slal	rr10,#4660
+             **** ERROR      93
+1298 	sll	r11,#4660
+             **** ERROR      93
+1299 	sla	r11,#4660
+             **** ERROR      93
+1300 	sll	r12,#4660
+             **** ERROR      93
+1301 	slll	rr12,#4660
+             **** ERROR      93
+1302 	sla	r12,#4660
+             **** ERROR      93
+1303 	slal	rr12,#4660
+             **** ERROR      93
+1304 	sll	r13,#4660
+             **** ERROR      93
+1305 	sla	r13,#4660
+             **** ERROR      93
+1306 	sll	r14,#4660
+             **** ERROR      93
+1307 	slll	rr14,#4660
+             **** ERROR      93
+1308 	sla	r14,#4660
+             **** ERROR      93
+1309 	slal	rr14,#4660
+             **** ERROR      93
+1310 	sll	r15,#4660
+             **** ERROR      93
+1311 	sla	r15,#4660
+             **** ERROR      93
+
+1310 errors

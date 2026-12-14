@@ -1,0 +1,74 @@
+ 159   wval back SHL 0
+             **** ERROR     110
+ 160   wval back SHL 1
+             **** ERROR     110
+ 161   wval back SHL 5
+             **** ERROR     110
+ 162   wval back SHL 'A'
+             **** ERROR     110
+ 163   wval back SHL K
+             **** ERROR     110
+ 164   wval back SHL SIZEOF REC
+             **** ERROR     110
+ 165   wval back SHL 33
+             **** ERROR     110
+ 166   wval back SHL 16
+             **** ERROR     110
+ 167   wval back SHL 32
+             **** ERROR     110
+ 168   wval fwd SHL 0
+             **** ERROR     110
+ 169   wval fwd SHL 1
+             **** ERROR     110
+ 170   wval fwd SHL 5
+             **** ERROR     110
+ 171   wval fwd SHL 'A'
+             **** ERROR     110
+ 172   wval fwd SHL K
+             **** ERROR     110
+ 173   wval fwd SHL SIZEOF REC
+             **** ERROR     110
+ 174   wval fwd SHL 33
+             **** ERROR     110
+ 175   wval fwd SHL 16
+             **** ERROR     110
+ 176   wval fwd SHL 32
+             **** ERROR     110
+ 177   wval xdat SHL 0
+             **** ERROR     110
+ 178   wval xdat SHL 1
+             **** ERROR     110
+ 179   wval xdat SHL 5
+             **** ERROR     110
+ 180   wval xdat SHL 'A'
+             **** ERROR     110
+ 181   wval xdat SHL K
+             **** ERROR     110
+ 182   wval xdat SHL SIZEOF REC
+             **** ERROR     110
+ 183   wval xdat SHL 33
+             **** ERROR     110
+ 184   wval xdat SHL 16
+             **** ERROR     110
+ 185   wval xdat SHL 32
+             **** ERROR     110
+ 186   wval other SHL 0
+             **** ERROR     110
+ 187   wval other SHL 1
+             **** ERROR     110
+ 188   wval other SHL 5
+             **** ERROR     110
+ 189   wval other SHL 'A'
+             **** ERROR     110
+ 190   wval other SHL K
+             **** ERROR     110
+ 191   wval other SHL SIZEOF REC
+             **** ERROR     110
+ 192   wval other SHL 33
+             **** ERROR     110
+ 193   wval other SHL 16
+             **** ERROR     110
+ 194   wval other SHL 32
+             **** ERROR     110
+
+  36 errors

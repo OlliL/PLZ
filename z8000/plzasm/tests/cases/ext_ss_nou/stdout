@@ -1,0 +1,8 @@
+  30 	push @r15,xdat
+             **** ERROR      91
+  31 	ld r5,#xdat
+             **** ERROR      93
+  32 	ld r5,#xarr+4
+             **** ERROR      93
+
+   3 errors

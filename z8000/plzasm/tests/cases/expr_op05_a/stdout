@@ -1,0 +1,74 @@
+ 159   ld r5,back SHL 0
+             **** ERROR     110
+ 160   ld r5,back SHL 1
+             **** ERROR     110
+ 161   ld r5,back SHL 5
+             **** ERROR     110
+ 162   ld r5,back SHL 'A'
+             **** ERROR     110
+ 163   ld r5,back SHL K
+             **** ERROR     110
+ 164   ld r5,back SHL SIZEOF REC
+             **** ERROR     110
+ 165   ld r5,back SHL 33
+             **** ERROR     110
+ 166   ld r5,back SHL 16
+             **** ERROR     110
+ 167   ld r5,back SHL 32
+             **** ERROR     110
+ 168   ld r5,fwd SHL 0
+             **** ERROR     110
+ 169   ld r5,fwd SHL 1
+             **** ERROR     110
+ 170   ld r5,fwd SHL 5
+             **** ERROR     110
+ 171   ld r5,fwd SHL 'A'
+             **** ERROR     110
+ 172   ld r5,fwd SHL K
+             **** ERROR     110
+ 173   ld r5,fwd SHL SIZEOF REC
+             **** ERROR     110
+ 174   ld r5,fwd SHL 33
+             **** ERROR     110
+ 175   ld r5,fwd SHL 16
+             **** ERROR     110
+ 176   ld r5,fwd SHL 32
+             **** ERROR     110
+ 177   ld r5,xdat SHL 0
+             **** ERROR     110
+ 178   ld r5,xdat SHL 1
+             **** ERROR     110
+ 179   ld r5,xdat SHL 5
+             **** ERROR     110
+ 180   ld r5,xdat SHL 'A'
+             **** ERROR     110
+ 181   ld r5,xdat SHL K
+             **** ERROR     110
+ 182   ld r5,xdat SHL SIZEOF REC
+             **** ERROR     110
+ 183   ld r5,xdat SHL 33
+             **** ERROR     110
+ 184   ld r5,xdat SHL 16
+             **** ERROR     110
+ 185   ld r5,xdat SHL 32
+             **** ERROR     110
+ 186   ld r5,other SHL 0
+             **** ERROR     110
+ 187   ld r5,other SHL 1
+             **** ERROR     110
+ 188   ld r5,other SHL 5
+             **** ERROR     110
+ 189   ld r5,other SHL 'A'
+             **** ERROR     110
+ 190   ld r5,other SHL K
+             **** ERROR     110
+ 191   ld r5,other SHL SIZEOF REC
+             **** ERROR     110
+ 192   ld r5,other SHL 33
+             **** ERROR     110
+ 193   ld r5,other SHL 16
+             **** ERROR     110
+ 194   ld r5,other SHL 32
+             **** ERROR     110
+
+  36 errors

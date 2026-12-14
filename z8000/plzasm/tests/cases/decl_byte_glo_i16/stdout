@@ -1,0 +1,4 @@
+  15   var1 BYTE := glab
+             **** ERROR      93
+
+   1 error 

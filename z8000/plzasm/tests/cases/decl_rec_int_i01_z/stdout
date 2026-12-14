@@ -1,0 +1,8 @@
+  15   var1 RECORD [a b BYTE w WORD l LONG] := [1 2 ...]
+             **** ERROR      99
+  15   var1 RECORD [a b BYTE w WORD l LONG] := [1 2 ...]
+             **** ERROR      42
+  15   var1 RECORD [a b BYTE w WORD l LONG] := [1 2 ...]
+             **** ERROR      62
+
+   3 errors

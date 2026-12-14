@@ -1,0 +1,8 @@
+  16   ld r5,|ext+2
+             **** ERROR     170
+  16   ld r5,|ext+2
+             **** ERROR     171
+  16   ld r5,|ext+2
+             **** ERROR      92
+
+   3 errors

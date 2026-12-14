@@ -1,0 +1,14 @@
+u MODULE
+EXTERNAL
+ext PROCEDURE
+GLOBAL
+  dat WORD := 5
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	ld r5,#1
+	call ext
+	ld r5,dat
+	ret
+END uproc
+END u

@@ -1,0 +1,18 @@
+t MODULE
+$SEGMENTED
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	IF z THEN
+	IF z THEN
+	IF z THEN
+	IF z THEN
+	IF z THEN
+	nop
+	FI
+	FI
+	FI
+	FI
+	FI
+END tproc
+END t

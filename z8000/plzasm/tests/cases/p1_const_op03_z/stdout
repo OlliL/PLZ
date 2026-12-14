@@ -1,0 +1,550 @@
+  28   c016 := 0 / xdat
+             **** ERROR     112
+  29   c017 := 0 / other
+             **** ERROR     112
+  33   c021 := 0 / dA
+             **** ERROR     112
+  34   c022 := 0 / dB
+             **** ERROR     112
+  35   c023 := 0 / dZ
+             **** ERROR     112
+  36   c024 := 0 / SIZEOF dB
+             **** ERROR     101
+  53   c041 := 1 / xdat
+             **** ERROR     112
+  54   c042 := 1 / other
+             **** ERROR     112
+  58   c046 := 1 / dA
+             **** ERROR     112
+  59   c047 := 1 / dB
+             **** ERROR     112
+  60   c048 := 1 / dZ
+             **** ERROR     112
+  61   c049 := 1 / SIZEOF dB
+             **** ERROR     101
+  78   c066 := 5 / xdat
+             **** ERROR     112
+  79   c067 := 5 / other
+             **** ERROR     112
+  83   c071 := 5 / dA
+             **** ERROR     112
+  84   c072 := 5 / dB
+             **** ERROR     112
+  85   c073 := 5 / dZ
+             **** ERROR     112
+  86   c074 := 5 / SIZEOF dB
+             **** ERROR     101
+ 103   c091 := -5 / xdat
+             **** ERROR     112
+ 104   c092 := -5 / other
+             **** ERROR     112
+ 108   c096 := -5 / dA
+             **** ERROR     112
+ 109   c097 := -5 / dB
+             **** ERROR     112
+ 110   c098 := -5 / dZ
+             **** ERROR     112
+ 111   c099 := -5 / SIZEOF dB
+             **** ERROR     101
+ 128   c116 := %7F / xdat
+             **** ERROR     112
+ 129   c117 := %7F / other
+             **** ERROR     112
+ 133   c121 := %7F / dA
+             **** ERROR     112
+ 134   c122 := %7F / dB
+             **** ERROR     112
+ 135   c123 := %7F / dZ
+             **** ERROR     112
+ 136   c124 := %7F / SIZEOF dB
+             **** ERROR     101
+ 153   c141 := %FF / xdat
+             **** ERROR     112
+ 154   c142 := %FF / other
+             **** ERROR     112
+ 158   c146 := %FF / dA
+             **** ERROR     112
+ 159   c147 := %FF / dB
+             **** ERROR     112
+ 160   c148 := %FF / dZ
+             **** ERROR     112
+ 161   c149 := %FF / SIZEOF dB
+             **** ERROR     101
+ 178   c166 := %7FFF / xdat
+             **** ERROR     112
+ 179   c167 := %7FFF / other
+             **** ERROR     112
+ 183   c171 := %7FFF / dA
+             **** ERROR     112
+ 184   c172 := %7FFF / dB
+             **** ERROR     112
+ 185   c173 := %7FFF / dZ
+             **** ERROR     112
+ 186   c174 := %7FFF / SIZEOF dB
+             **** ERROR     101
+ 203   c191 := %FFFF / xdat
+             **** ERROR     112
+ 204   c192 := %FFFF / other
+             **** ERROR     112
+ 208   c196 := %FFFF / dA
+             **** ERROR     112
+ 209   c197 := %FFFF / dB
+             **** ERROR     112
+ 210   c198 := %FFFF / dZ
+             **** ERROR     112
+ 211   c199 := %FFFF / SIZEOF dB
+             **** ERROR     101
+ 228   c216 := %8000 / xdat
+             **** ERROR     112
+ 229   c217 := %8000 / other
+             **** ERROR     112
+ 233   c221 := %8000 / dA
+             **** ERROR     112
+ 234   c222 := %8000 / dB
+             **** ERROR     112
+ 235   c223 := %8000 / dZ
+             **** ERROR     112
+ 236   c224 := %8000 / SIZEOF dB
+             **** ERROR     101
+ 253   c241 := %12345678 / xdat
+             **** ERROR     112
+ 254   c242 := %12345678 / other
+             **** ERROR     112
+ 258   c246 := %12345678 / dA
+             **** ERROR     112
+ 259   c247 := %12345678 / dB
+             **** ERROR     112
+ 260   c248 := %12345678 / dZ
+             **** ERROR     112
+ 261   c249 := %12345678 / SIZEOF dB
+             **** ERROR     101
+ 278   c266 := %FFFFFFFF / xdat
+             **** ERROR     112
+ 279   c267 := %FFFFFFFF / other
+             **** ERROR     112
+ 283   c271 := %FFFFFFFF / dA
+             **** ERROR     112
+ 284   c272 := %FFFFFFFF / dB
+             **** ERROR     112
+ 285   c273 := %FFFFFFFF / dZ
+             **** ERROR     112
+ 286   c274 := %FFFFFFFF / SIZEOF dB
+             **** ERROR     101
+ 303   c291 := 'A' / xdat
+             **** ERROR     112
+ 304   c292 := 'A' / other
+             **** ERROR     112
+ 308   c296 := 'A' / dA
+             **** ERROR     112
+ 309   c297 := 'A' / dB
+             **** ERROR     112
+ 310   c298 := 'A' / dZ
+             **** ERROR     112
+ 311   c299 := 'A' / SIZEOF dB
+             **** ERROR     101
+ 328   c316 := 'AB' / xdat
+             **** ERROR     112
+ 329   c317 := 'AB' / other
+             **** ERROR     112
+ 333   c321 := 'AB' / dA
+             **** ERROR     112
+ 334   c322 := 'AB' / dB
+             **** ERROR     112
+ 335   c323 := 'AB' / dZ
+             **** ERROR     112
+ 336   c324 := 'AB' / SIZEOF dB
+             **** ERROR     101
+ 353   c341 := K / xdat
+             **** ERROR     112
+ 354   c342 := K / other
+             **** ERROR     112
+ 358   c346 := K / dA
+             **** ERROR     112
+ 359   c347 := K / dB
+             **** ERROR     112
+ 360   c348 := K / dZ
+             **** ERROR     112
+ 361   c349 := K / SIZEOF dB
+             **** ERROR     101
+ 378   c366 := KN / xdat
+             **** ERROR     112
+ 379   c367 := KN / other
+             **** ERROR     112
+ 383   c371 := KN / dA
+             **** ERROR     112
+ 384   c372 := KN / dB
+             **** ERROR     112
+ 385   c373 := KN / dZ
+             **** ERROR     112
+ 386   c374 := KN / SIZEOF dB
+             **** ERROR     101
+ 403   c391 := SIZEOF REC / xdat
+             **** ERROR     112
+ 404   c392 := SIZEOF REC / other
+             **** ERROR     112
+ 408   c396 := SIZEOF REC / dA
+             **** ERROR     112
+ 409   c397 := SIZEOF REC / dB
+             **** ERROR     112
+ 410   c398 := SIZEOF REC / dZ
+             **** ERROR     112
+ 411   c399 := SIZEOF REC / SIZEOF dB
+             **** ERROR     101
+ 412   c400 := xdat / 0
+             **** ERROR     112
+ 413   c401 := xdat / 1
+             **** ERROR     112
+ 414   c402 := xdat / 5
+             **** ERROR     112
+ 415   c403 := xdat / -5
+             **** ERROR     112
+ 416   c404 := xdat / %7F
+             **** ERROR     112
+ 417   c405 := xdat / %FF
+             **** ERROR     112
+ 418   c406 := xdat / %7FFF
+             **** ERROR     112
+ 419   c407 := xdat / %FFFF
+             **** ERROR     112
+ 420   c408 := xdat / %8000
+             **** ERROR     112
+ 421   c409 := xdat / %12345678
+             **** ERROR     112
+ 422   c410 := xdat / %FFFFFFFF
+             **** ERROR     112
+ 423   c411 := xdat / 'A'
+             **** ERROR     112
+ 424   c412 := xdat / 'AB'
+             **** ERROR     112
+ 425   c413 := xdat / K
+             **** ERROR     112
+ 426   c414 := xdat / KN
+             **** ERROR     112
+ 427   c415 := xdat / SIZEOF REC
+             **** ERROR     112
+ 428   c416 := xdat / xdat
+             **** ERROR     112
+ 429   c417 := xdat / other
+             **** ERROR     112
+ 430   c418 := xdat / 33
+             **** ERROR     112
+ 431   c419 := xdat / 16
+             **** ERROR     112
+ 432   c420 := xdat / 32
+             **** ERROR     112
+ 433   c421 := xdat / dA
+             **** ERROR     112
+ 434   c422 := xdat / dB
+             **** ERROR     112
+ 435   c423 := xdat / dZ
+             **** ERROR     112
+ 436   c424 := xdat / SIZEOF dB
+             **** ERROR     101
+ 436   c424 := xdat / SIZEOF dB
+             **** ERROR     112
+ 437   c425 := other / 0
+             **** ERROR     112
+ 438   c426 := other / 1
+             **** ERROR     112
+ 439   c427 := other / 5
+             **** ERROR     112
+ 440   c428 := other / -5
+             **** ERROR     112
+ 441   c429 := other / %7F
+             **** ERROR     112
+ 442   c430 := other / %FF
+             **** ERROR     112
+ 443   c431 := other / %7FFF
+             **** ERROR     112
+ 444   c432 := other / %FFFF
+             **** ERROR     112
+ 445   c433 := other / %8000
+             **** ERROR     112
+ 446   c434 := other / %12345678
+             **** ERROR     112
+ 447   c435 := other / %FFFFFFFF
+             **** ERROR     112
+ 448   c436 := other / 'A'
+             **** ERROR     112
+ 449   c437 := other / 'AB'
+             **** ERROR     112
+ 450   c438 := other / K
+             **** ERROR     112
+ 451   c439 := other / KN
+             **** ERROR     112
+ 452   c440 := other / SIZEOF REC
+             **** ERROR     112
+ 453   c441 := other / xdat
+             **** ERROR     112
+ 454   c442 := other / other
+             **** ERROR     112
+ 455   c443 := other / 33
+             **** ERROR     112
+ 456   c444 := other / 16
+             **** ERROR     112
+ 457   c445 := other / 32
+             **** ERROR     112
+ 458   c446 := other / dA
+             **** ERROR     112
+ 459   c447 := other / dB
+             **** ERROR     112
+ 460   c448 := other / dZ
+             **** ERROR     112
+ 461   c449 := other / SIZEOF dB
+             **** ERROR     101
+ 461   c449 := other / SIZEOF dB
+             **** ERROR     112
+ 478   c466 := 33 / xdat
+             **** ERROR     112
+ 479   c467 := 33 / other
+             **** ERROR     112
+ 483   c471 := 33 / dA
+             **** ERROR     112
+ 484   c472 := 33 / dB
+             **** ERROR     112
+ 485   c473 := 33 / dZ
+             **** ERROR     112
+ 486   c474 := 33 / SIZEOF dB
+             **** ERROR     101
+ 503   c491 := 16 / xdat
+             **** ERROR     112
+ 504   c492 := 16 / other
+             **** ERROR     112
+ 508   c496 := 16 / dA
+             **** ERROR     112
+ 509   c497 := 16 / dB
+             **** ERROR     112
+ 510   c498 := 16 / dZ
+             **** ERROR     112
+ 511   c499 := 16 / SIZEOF dB
+             **** ERROR     101
+ 528   c516 := 32 / xdat
+             **** ERROR     112
+ 529   c517 := 32 / other
+             **** ERROR     112
+ 533   c521 := 32 / dA
+             **** ERROR     112
+ 534   c522 := 32 / dB
+             **** ERROR     112
+ 535   c523 := 32 / dZ
+             **** ERROR     112
+ 536   c524 := 32 / SIZEOF dB
+             **** ERROR     101
+ 537   c525 := dA / 0
+             **** ERROR     112
+ 538   c526 := dA / 1
+             **** ERROR     112
+ 539   c527 := dA / 5
+             **** ERROR     112
+ 540   c528 := dA / -5
+             **** ERROR     112
+ 541   c529 := dA / %7F
+             **** ERROR     112
+ 542   c530 := dA / %FF
+             **** ERROR     112
+ 543   c531 := dA / %7FFF
+             **** ERROR     112
+ 544   c532 := dA / %FFFF
+             **** ERROR     112
+ 545   c533 := dA / %8000
+             **** ERROR     112
+ 546   c534 := dA / %12345678
+             **** ERROR     112
+ 547   c535 := dA / %FFFFFFFF
+             **** ERROR     112
+ 548   c536 := dA / 'A'
+             **** ERROR     112
+ 549   c537 := dA / 'AB'
+             **** ERROR     112
+ 550   c538 := dA / K
+             **** ERROR     112
+ 551   c539 := dA / KN
+             **** ERROR     112
+ 552   c540 := dA / SIZEOF REC
+             **** ERROR     112
+ 553   c541 := dA / xdat
+             **** ERROR     112
+ 554   c542 := dA / other
+             **** ERROR     112
+ 555   c543 := dA / 33
+             **** ERROR     112
+ 556   c544 := dA / 16
+             **** ERROR     112
+ 557   c545 := dA / 32
+             **** ERROR     112
+ 558   c546 := dA / dA
+             **** ERROR     112
+ 559   c547 := dA / dB
+             **** ERROR     112
+ 560   c548 := dA / dZ
+             **** ERROR     112
+ 561   c549 := dA / SIZEOF dB
+             **** ERROR     101
+ 561   c549 := dA / SIZEOF dB
+             **** ERROR     112
+ 562   c550 := dB / 0
+             **** ERROR     112
+ 563   c551 := dB / 1
+             **** ERROR     112
+ 564   c552 := dB / 5
+             **** ERROR     112
+ 565   c553 := dB / -5
+             **** ERROR     112
+ 566   c554 := dB / %7F
+             **** ERROR     112
+ 567   c555 := dB / %FF
+             **** ERROR     112
+ 568   c556 := dB / %7FFF
+             **** ERROR     112
+ 569   c557 := dB / %FFFF
+             **** ERROR     112
+ 570   c558 := dB / %8000
+             **** ERROR     112
+ 571   c559 := dB / %12345678
+             **** ERROR     112
+ 572   c560 := dB / %FFFFFFFF
+             **** ERROR     112
+ 573   c561 := dB / 'A'
+             **** ERROR     112
+ 574   c562 := dB / 'AB'
+             **** ERROR     112
+ 575   c563 := dB / K
+             **** ERROR     112
+ 576   c564 := dB / KN
+             **** ERROR     112
+ 577   c565 := dB / SIZEOF REC
+             **** ERROR     112
+ 578   c566 := dB / xdat
+             **** ERROR     112
+ 579   c567 := dB / other
+             **** ERROR     112
+ 580   c568 := dB / 33
+             **** ERROR     112
+ 581   c569 := dB / 16
+             **** ERROR     112
+ 582   c570 := dB / 32
+             **** ERROR     112
+ 583   c571 := dB / dA
+             **** ERROR     112
+ 584   c572 := dB / dB
+             **** ERROR     112
+ 585   c573 := dB / dZ
+             **** ERROR     112
+ 586   c574 := dB / SIZEOF dB
+             **** ERROR     101
+ 586   c574 := dB / SIZEOF dB
+             **** ERROR     112
+ 587   c575 := dZ / 0
+             **** ERROR     112
+ 588   c576 := dZ / 1
+             **** ERROR     112
+ 589   c577 := dZ / 5
+             **** ERROR     112
+ 590   c578 := dZ / -5
+             **** ERROR     112
+ 591   c579 := dZ / %7F
+             **** ERROR     112
+ 592   c580 := dZ / %FF
+             **** ERROR     112
+ 593   c581 := dZ / %7FFF
+             **** ERROR     112
+ 594   c582 := dZ / %FFFF
+             **** ERROR     112
+ 595   c583 := dZ / %8000
+             **** ERROR     112
+ 596   c584 := dZ / %12345678
+             **** ERROR     112
+ 597   c585 := dZ / %FFFFFFFF
+             **** ERROR     112
+ 598   c586 := dZ / 'A'
+             **** ERROR     112
+ 599   c587 := dZ / 'AB'
+             **** ERROR     112
+ 600   c588 := dZ / K
+             **** ERROR     112
+ 601   c589 := dZ / KN
+             **** ERROR     112
+ 602   c590 := dZ / SIZEOF REC
+             **** ERROR     112
+ 603   c591 := dZ / xdat
+             **** ERROR     112
+ 604   c592 := dZ / other
+             **** ERROR     112
+ 605   c593 := dZ / 33
+             **** ERROR     112
+ 606   c594 := dZ / 16
+             **** ERROR     112
+ 607   c595 := dZ / 32
+             **** ERROR     112
+ 608   c596 := dZ / dA
+             **** ERROR     112
+ 609   c597 := dZ / dB
+             **** ERROR     112
+ 610   c598 := dZ / dZ
+             **** ERROR     112
+ 611   c599 := dZ / SIZEOF dB
+             **** ERROR     101
+ 611   c599 := dZ / SIZEOF dB
+             **** ERROR     112
+ 612   c600 := SIZEOF dB / 0
+             **** ERROR     101
+ 613   c601 := SIZEOF dB / 1
+             **** ERROR     101
+ 614   c602 := SIZEOF dB / 5
+             **** ERROR     101
+ 615   c603 := SIZEOF dB / -5
+             **** ERROR     101
+ 616   c604 := SIZEOF dB / %7F
+             **** ERROR     101
+ 617   c605 := SIZEOF dB / %FF
+             **** ERROR     101
+ 618   c606 := SIZEOF dB / %7FFF
+             **** ERROR     101
+ 619   c607 := SIZEOF dB / %FFFF
+             **** ERROR     101
+ 620   c608 := SIZEOF dB / %8000
+             **** ERROR     101
+ 621   c609 := SIZEOF dB / %12345678
+             **** ERROR     101
+ 622   c610 := SIZEOF dB / %FFFFFFFF
+             **** ERROR     101
+ 623   c611 := SIZEOF dB / 'A'
+             **** ERROR     101
+ 624   c612 := SIZEOF dB / 'AB'
+             **** ERROR     101
+ 625   c613 := SIZEOF dB / K
+             **** ERROR     101
+ 626   c614 := SIZEOF dB / KN
+             **** ERROR     101
+ 627   c615 := SIZEOF dB / SIZEOF REC
+             **** ERROR     101
+ 628   c616 := SIZEOF dB / xdat
+             **** ERROR     101
+ 628   c616 := SIZEOF dB / xdat
+             **** ERROR     112
+ 629   c617 := SIZEOF dB / other
+             **** ERROR     101
+ 629   c617 := SIZEOF dB / other
+             **** ERROR     112
+ 630   c618 := SIZEOF dB / 33
+             **** ERROR     101
+ 631   c619 := SIZEOF dB / 16
+             **** ERROR     101
+ 632   c620 := SIZEOF dB / 32
+             **** ERROR     101
+ 633   c621 := SIZEOF dB / dA
+             **** ERROR     101
+ 633   c621 := SIZEOF dB / dA
+             **** ERROR     112
+ 634   c622 := SIZEOF dB / dB
+             **** ERROR     101
+ 634   c622 := SIZEOF dB / dB
+             **** ERROR     112
+ 635   c623 := SIZEOF dB / dZ
+             **** ERROR     101
+ 635   c623 := SIZEOF dB / dZ
+             **** ERROR     112
+ 636   c624 := SIZEOF dB / SIZEOF dB
+             **** ERROR     101
+
+ 274 errors

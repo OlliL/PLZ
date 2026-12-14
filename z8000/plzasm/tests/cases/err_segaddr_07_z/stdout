@@ -1,0 +1,10 @@
+  16   ld r5,<<3>5
+             **** ERROR     170
+  17   ret
+             **** ERROR     172
+  17   ret
+             **** ERROR     112
+  17   ret
+             **** ERROR      92
+
+   4 errors

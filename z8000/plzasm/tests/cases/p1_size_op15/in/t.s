@@ -1,0 +1,1274 @@
+t MODULE
+CONSTANT
+  K := 7
+  KN := -3
+TYPE
+  REC RECORD [a b BYTE w WORD l LONG]
+EXTERNAL
+  xdat WORD
+GLOBAL
+  other WORD
+CONSTANT
+GLOBAL
+  dA WORD
+  dB ARRAY [3 WORD]
+GLOBAL
+  a000 ARRAY [0 >= 0 BYTE]
+  a001 ARRAY [0 >= 1 BYTE]
+  a002 ARRAY [0 >= 5 BYTE]
+  a003 ARRAY [0 >= -5 BYTE]
+  a004 ARRAY [0 >= %7F BYTE]
+  a005 ARRAY [0 >= %FF BYTE]
+  a006 ARRAY [0 >= %7FFF BYTE]
+  a007 ARRAY [0 >= %FFFF BYTE]
+  a008 ARRAY [0 >= %8000 BYTE]
+  a009 ARRAY [0 >= %12345678 BYTE]
+  a010 ARRAY [0 >= %FFFFFFFF BYTE]
+  a011 ARRAY [0 >= 'A' BYTE]
+  a012 ARRAY [0 >= 'AB' BYTE]
+  a013 ARRAY [0 >= K BYTE]
+  a014 ARRAY [0 >= KN BYTE]
+  a015 ARRAY [0 >= SIZEOF REC BYTE]
+  a016 ARRAY [0 >= xdat BYTE]
+  a017 ARRAY [0 >= other BYTE]
+  a018 ARRAY [0 >= 33 BYTE]
+  a019 ARRAY [0 >= 16 BYTE]
+  a020 ARRAY [0 >= 32 BYTE]
+  a021 ARRAY [0 >= dA BYTE]
+  a022 ARRAY [0 >= dB BYTE]
+  a023 ARRAY [0 >= dZ BYTE]
+  a024 ARRAY [0 >= SIZEOF dB BYTE]
+  a025 ARRAY [1 >= 0 BYTE]
+  a026 ARRAY [1 >= 1 BYTE]
+  a027 ARRAY [1 >= 5 BYTE]
+  a028 ARRAY [1 >= -5 BYTE]
+  a029 ARRAY [1 >= %7F BYTE]
+  a030 ARRAY [1 >= %FF BYTE]
+  a031 ARRAY [1 >= %7FFF BYTE]
+  a032 ARRAY [1 >= %FFFF BYTE]
+  a033 ARRAY [1 >= %8000 BYTE]
+  a034 ARRAY [1 >= %12345678 BYTE]
+  a035 ARRAY [1 >= %FFFFFFFF BYTE]
+  a036 ARRAY [1 >= 'A' BYTE]
+  a037 ARRAY [1 >= 'AB' BYTE]
+  a038 ARRAY [1 >= K BYTE]
+  a039 ARRAY [1 >= KN BYTE]
+  a040 ARRAY [1 >= SIZEOF REC BYTE]
+  a041 ARRAY [1 >= xdat BYTE]
+  a042 ARRAY [1 >= other BYTE]
+  a043 ARRAY [1 >= 33 BYTE]
+  a044 ARRAY [1 >= 16 BYTE]
+  a045 ARRAY [1 >= 32 BYTE]
+  a046 ARRAY [1 >= dA BYTE]
+  a047 ARRAY [1 >= dB BYTE]
+  a048 ARRAY [1 >= dZ BYTE]
+  a049 ARRAY [1 >= SIZEOF dB BYTE]
+  a050 ARRAY [5 >= 0 BYTE]
+  a051 ARRAY [5 >= 1 BYTE]
+  a052 ARRAY [5 >= 5 BYTE]
+  a053 ARRAY [5 >= -5 BYTE]
+  a054 ARRAY [5 >= %7F BYTE]
+  a055 ARRAY [5 >= %FF BYTE]
+  a056 ARRAY [5 >= %7FFF BYTE]
+  a057 ARRAY [5 >= %FFFF BYTE]
+  a058 ARRAY [5 >= %8000 BYTE]
+  a059 ARRAY [5 >= %12345678 BYTE]
+  a060 ARRAY [5 >= %FFFFFFFF BYTE]
+  a061 ARRAY [5 >= 'A' BYTE]
+  a062 ARRAY [5 >= 'AB' BYTE]
+  a063 ARRAY [5 >= K BYTE]
+  a064 ARRAY [5 >= KN BYTE]
+  a065 ARRAY [5 >= SIZEOF REC BYTE]
+  a066 ARRAY [5 >= xdat BYTE]
+  a067 ARRAY [5 >= other BYTE]
+  a068 ARRAY [5 >= 33 BYTE]
+  a069 ARRAY [5 >= 16 BYTE]
+  a070 ARRAY [5 >= 32 BYTE]
+  a071 ARRAY [5 >= dA BYTE]
+  a072 ARRAY [5 >= dB BYTE]
+  a073 ARRAY [5 >= dZ BYTE]
+  a074 ARRAY [5 >= SIZEOF dB BYTE]
+  a075 ARRAY [-5 >= 0 BYTE]
+  a076 ARRAY [-5 >= 1 BYTE]
+  a077 ARRAY [-5 >= 5 BYTE]
+  a078 ARRAY [-5 >= -5 BYTE]
+  a079 ARRAY [-5 >= %7F BYTE]
+  a080 ARRAY [-5 >= %FF BYTE]
+  a081 ARRAY [-5 >= %7FFF BYTE]
+  a082 ARRAY [-5 >= %FFFF BYTE]
+  a083 ARRAY [-5 >= %8000 BYTE]
+  a084 ARRAY [-5 >= %12345678 BYTE]
+  a085 ARRAY [-5 >= %FFFFFFFF BYTE]
+  a086 ARRAY [-5 >= 'A' BYTE]
+  a087 ARRAY [-5 >= 'AB' BYTE]
+  a088 ARRAY [-5 >= K BYTE]
+  a089 ARRAY [-5 >= KN BYTE]
+  a090 ARRAY [-5 >= SIZEOF REC BYTE]
+  a091 ARRAY [-5 >= xdat BYTE]
+  a092 ARRAY [-5 >= other BYTE]
+  a093 ARRAY [-5 >= 33 BYTE]
+  a094 ARRAY [-5 >= 16 BYTE]
+  a095 ARRAY [-5 >= 32 BYTE]
+  a096 ARRAY [-5 >= dA BYTE]
+  a097 ARRAY [-5 >= dB BYTE]
+  a098 ARRAY [-5 >= dZ BYTE]
+  a099 ARRAY [-5 >= SIZEOF dB BYTE]
+  a100 ARRAY [%7F >= 0 BYTE]
+  a101 ARRAY [%7F >= 1 BYTE]
+  a102 ARRAY [%7F >= 5 BYTE]
+  a103 ARRAY [%7F >= -5 BYTE]
+  a104 ARRAY [%7F >= %7F BYTE]
+  a105 ARRAY [%7F >= %FF BYTE]
+  a106 ARRAY [%7F >= %7FFF BYTE]
+  a107 ARRAY [%7F >= %FFFF BYTE]
+  a108 ARRAY [%7F >= %8000 BYTE]
+  a109 ARRAY [%7F >= %12345678 BYTE]
+  a110 ARRAY [%7F >= %FFFFFFFF BYTE]
+  a111 ARRAY [%7F >= 'A' BYTE]
+  a112 ARRAY [%7F >= 'AB' BYTE]
+  a113 ARRAY [%7F >= K BYTE]
+  a114 ARRAY [%7F >= KN BYTE]
+  a115 ARRAY [%7F >= SIZEOF REC BYTE]
+  a116 ARRAY [%7F >= xdat BYTE]
+  a117 ARRAY [%7F >= other BYTE]
+  a118 ARRAY [%7F >= 33 BYTE]
+  a119 ARRAY [%7F >= 16 BYTE]
+  a120 ARRAY [%7F >= 32 BYTE]
+  a121 ARRAY [%7F >= dA BYTE]
+  a122 ARRAY [%7F >= dB BYTE]
+  a123 ARRAY [%7F >= dZ BYTE]
+  a124 ARRAY [%7F >= SIZEOF dB BYTE]
+  a125 ARRAY [%FF >= 0 BYTE]
+  a126 ARRAY [%FF >= 1 BYTE]
+  a127 ARRAY [%FF >= 5 BYTE]
+  a128 ARRAY [%FF >= -5 BYTE]
+  a129 ARRAY [%FF >= %7F BYTE]
+  a130 ARRAY [%FF >= %FF BYTE]
+  a131 ARRAY [%FF >= %7FFF BYTE]
+  a132 ARRAY [%FF >= %FFFF BYTE]
+  a133 ARRAY [%FF >= %8000 BYTE]
+  a134 ARRAY [%FF >= %12345678 BYTE]
+  a135 ARRAY [%FF >= %FFFFFFFF BYTE]
+  a136 ARRAY [%FF >= 'A' BYTE]
+  a137 ARRAY [%FF >= 'AB' BYTE]
+  a138 ARRAY [%FF >= K BYTE]
+  a139 ARRAY [%FF >= KN BYTE]
+  a140 ARRAY [%FF >= SIZEOF REC BYTE]
+  a141 ARRAY [%FF >= xdat BYTE]
+  a142 ARRAY [%FF >= other BYTE]
+  a143 ARRAY [%FF >= 33 BYTE]
+  a144 ARRAY [%FF >= 16 BYTE]
+  a145 ARRAY [%FF >= 32 BYTE]
+  a146 ARRAY [%FF >= dA BYTE]
+  a147 ARRAY [%FF >= dB BYTE]
+  a148 ARRAY [%FF >= dZ BYTE]
+  a149 ARRAY [%FF >= SIZEOF dB BYTE]
+  a150 ARRAY [%7FFF >= 0 BYTE]
+  a151 ARRAY [%7FFF >= 1 BYTE]
+  a152 ARRAY [%7FFF >= 5 BYTE]
+  a153 ARRAY [%7FFF >= -5 BYTE]
+  a154 ARRAY [%7FFF >= %7F BYTE]
+  a155 ARRAY [%7FFF >= %FF BYTE]
+  a156 ARRAY [%7FFF >= %7FFF BYTE]
+  a157 ARRAY [%7FFF >= %FFFF BYTE]
+  a158 ARRAY [%7FFF >= %8000 BYTE]
+  a159 ARRAY [%7FFF >= %12345678 BYTE]
+  a160 ARRAY [%7FFF >= %FFFFFFFF BYTE]
+  a161 ARRAY [%7FFF >= 'A' BYTE]
+  a162 ARRAY [%7FFF >= 'AB' BYTE]
+  a163 ARRAY [%7FFF >= K BYTE]
+  a164 ARRAY [%7FFF >= KN BYTE]
+  a165 ARRAY [%7FFF >= SIZEOF REC BYTE]
+  a166 ARRAY [%7FFF >= xdat BYTE]
+  a167 ARRAY [%7FFF >= other BYTE]
+  a168 ARRAY [%7FFF >= 33 BYTE]
+  a169 ARRAY [%7FFF >= 16 BYTE]
+  a170 ARRAY [%7FFF >= 32 BYTE]
+  a171 ARRAY [%7FFF >= dA BYTE]
+  a172 ARRAY [%7FFF >= dB BYTE]
+  a173 ARRAY [%7FFF >= dZ BYTE]
+  a174 ARRAY [%7FFF >= SIZEOF dB BYTE]
+  a175 ARRAY [%FFFF >= 0 BYTE]
+  a176 ARRAY [%FFFF >= 1 BYTE]
+  a177 ARRAY [%FFFF >= 5 BYTE]
+  a178 ARRAY [%FFFF >= -5 BYTE]
+  a179 ARRAY [%FFFF >= %7F BYTE]
+  a180 ARRAY [%FFFF >= %FF BYTE]
+  a181 ARRAY [%FFFF >= %7FFF BYTE]
+  a182 ARRAY [%FFFF >= %FFFF BYTE]
+  a183 ARRAY [%FFFF >= %8000 BYTE]
+  a184 ARRAY [%FFFF >= %12345678 BYTE]
+  a185 ARRAY [%FFFF >= %FFFFFFFF BYTE]
+  a186 ARRAY [%FFFF >= 'A' BYTE]
+  a187 ARRAY [%FFFF >= 'AB' BYTE]
+  a188 ARRAY [%FFFF >= K BYTE]
+  a189 ARRAY [%FFFF >= KN BYTE]
+  a190 ARRAY [%FFFF >= SIZEOF REC BYTE]
+  a191 ARRAY [%FFFF >= xdat BYTE]
+  a192 ARRAY [%FFFF >= other BYTE]
+  a193 ARRAY [%FFFF >= 33 BYTE]
+  a194 ARRAY [%FFFF >= 16 BYTE]
+  a195 ARRAY [%FFFF >= 32 BYTE]
+  a196 ARRAY [%FFFF >= dA BYTE]
+  a197 ARRAY [%FFFF >= dB BYTE]
+  a198 ARRAY [%FFFF >= dZ BYTE]
+  a199 ARRAY [%FFFF >= SIZEOF dB BYTE]
+  a200 ARRAY [%8000 >= 0 BYTE]
+  a201 ARRAY [%8000 >= 1 BYTE]
+  a202 ARRAY [%8000 >= 5 BYTE]
+  a203 ARRAY [%8000 >= -5 BYTE]
+  a204 ARRAY [%8000 >= %7F BYTE]
+  a205 ARRAY [%8000 >= %FF BYTE]
+  a206 ARRAY [%8000 >= %7FFF BYTE]
+  a207 ARRAY [%8000 >= %FFFF BYTE]
+  a208 ARRAY [%8000 >= %8000 BYTE]
+  a209 ARRAY [%8000 >= %12345678 BYTE]
+  a210 ARRAY [%8000 >= %FFFFFFFF BYTE]
+  a211 ARRAY [%8000 >= 'A' BYTE]
+  a212 ARRAY [%8000 >= 'AB' BYTE]
+  a213 ARRAY [%8000 >= K BYTE]
+  a214 ARRAY [%8000 >= KN BYTE]
+  a215 ARRAY [%8000 >= SIZEOF REC BYTE]
+  a216 ARRAY [%8000 >= xdat BYTE]
+  a217 ARRAY [%8000 >= other BYTE]
+  a218 ARRAY [%8000 >= 33 BYTE]
+  a219 ARRAY [%8000 >= 16 BYTE]
+  a220 ARRAY [%8000 >= 32 BYTE]
+  a221 ARRAY [%8000 >= dA BYTE]
+  a222 ARRAY [%8000 >= dB BYTE]
+  a223 ARRAY [%8000 >= dZ BYTE]
+  a224 ARRAY [%8000 >= SIZEOF dB BYTE]
+  a225 ARRAY [%12345678 >= 0 BYTE]
+  a226 ARRAY [%12345678 >= 1 BYTE]
+  a227 ARRAY [%12345678 >= 5 BYTE]
+  a228 ARRAY [%12345678 >= -5 BYTE]
+  a229 ARRAY [%12345678 >= %7F BYTE]
+  a230 ARRAY [%12345678 >= %FF BYTE]
+  a231 ARRAY [%12345678 >= %7FFF BYTE]
+  a232 ARRAY [%12345678 >= %FFFF BYTE]
+  a233 ARRAY [%12345678 >= %8000 BYTE]
+  a234 ARRAY [%12345678 >= %12345678 BYTE]
+  a235 ARRAY [%12345678 >= %FFFFFFFF BYTE]
+  a236 ARRAY [%12345678 >= 'A' BYTE]
+  a237 ARRAY [%12345678 >= 'AB' BYTE]
+  a238 ARRAY [%12345678 >= K BYTE]
+  a239 ARRAY [%12345678 >= KN BYTE]
+  a240 ARRAY [%12345678 >= SIZEOF REC BYTE]
+  a241 ARRAY [%12345678 >= xdat BYTE]
+  a242 ARRAY [%12345678 >= other BYTE]
+  a243 ARRAY [%12345678 >= 33 BYTE]
+  a244 ARRAY [%12345678 >= 16 BYTE]
+  a245 ARRAY [%12345678 >= 32 BYTE]
+  a246 ARRAY [%12345678 >= dA BYTE]
+  a247 ARRAY [%12345678 >= dB BYTE]
+  a248 ARRAY [%12345678 >= dZ BYTE]
+  a249 ARRAY [%12345678 >= SIZEOF dB BYTE]
+  a250 ARRAY [%FFFFFFFF >= 0 BYTE]
+  a251 ARRAY [%FFFFFFFF >= 1 BYTE]
+  a252 ARRAY [%FFFFFFFF >= 5 BYTE]
+  a253 ARRAY [%FFFFFFFF >= -5 BYTE]
+  a254 ARRAY [%FFFFFFFF >= %7F BYTE]
+  a255 ARRAY [%FFFFFFFF >= %FF BYTE]
+  a256 ARRAY [%FFFFFFFF >= %7FFF BYTE]
+  a257 ARRAY [%FFFFFFFF >= %FFFF BYTE]
+  a258 ARRAY [%FFFFFFFF >= %8000 BYTE]
+  a259 ARRAY [%FFFFFFFF >= %12345678 BYTE]
+  a260 ARRAY [%FFFFFFFF >= %FFFFFFFF BYTE]
+  a261 ARRAY [%FFFFFFFF >= 'A' BYTE]
+  a262 ARRAY [%FFFFFFFF >= 'AB' BYTE]
+  a263 ARRAY [%FFFFFFFF >= K BYTE]
+  a264 ARRAY [%FFFFFFFF >= KN BYTE]
+  a265 ARRAY [%FFFFFFFF >= SIZEOF REC BYTE]
+  a266 ARRAY [%FFFFFFFF >= xdat BYTE]
+  a267 ARRAY [%FFFFFFFF >= other BYTE]
+  a268 ARRAY [%FFFFFFFF >= 33 BYTE]
+  a269 ARRAY [%FFFFFFFF >= 16 BYTE]
+  a270 ARRAY [%FFFFFFFF >= 32 BYTE]
+  a271 ARRAY [%FFFFFFFF >= dA BYTE]
+  a272 ARRAY [%FFFFFFFF >= dB BYTE]
+  a273 ARRAY [%FFFFFFFF >= dZ BYTE]
+  a274 ARRAY [%FFFFFFFF >= SIZEOF dB BYTE]
+  a275 ARRAY ['A' >= 0 BYTE]
+  a276 ARRAY ['A' >= 1 BYTE]
+  a277 ARRAY ['A' >= 5 BYTE]
+  a278 ARRAY ['A' >= -5 BYTE]
+  a279 ARRAY ['A' >= %7F BYTE]
+  a280 ARRAY ['A' >= %FF BYTE]
+  a281 ARRAY ['A' >= %7FFF BYTE]
+  a282 ARRAY ['A' >= %FFFF BYTE]
+  a283 ARRAY ['A' >= %8000 BYTE]
+  a284 ARRAY ['A' >= %12345678 BYTE]
+  a285 ARRAY ['A' >= %FFFFFFFF BYTE]
+  a286 ARRAY ['A' >= 'A' BYTE]
+  a287 ARRAY ['A' >= 'AB' BYTE]
+  a288 ARRAY ['A' >= K BYTE]
+  a289 ARRAY ['A' >= KN BYTE]
+  a290 ARRAY ['A' >= SIZEOF REC BYTE]
+  a291 ARRAY ['A' >= xdat BYTE]
+  a292 ARRAY ['A' >= other BYTE]
+  a293 ARRAY ['A' >= 33 BYTE]
+  a294 ARRAY ['A' >= 16 BYTE]
+  a295 ARRAY ['A' >= 32 BYTE]
+  a296 ARRAY ['A' >= dA BYTE]
+  a297 ARRAY ['A' >= dB BYTE]
+  a298 ARRAY ['A' >= dZ BYTE]
+  a299 ARRAY ['A' >= SIZEOF dB BYTE]
+  a300 ARRAY ['AB' >= 0 BYTE]
+  a301 ARRAY ['AB' >= 1 BYTE]
+  a302 ARRAY ['AB' >= 5 BYTE]
+  a303 ARRAY ['AB' >= -5 BYTE]
+  a304 ARRAY ['AB' >= %7F BYTE]
+  a305 ARRAY ['AB' >= %FF BYTE]
+  a306 ARRAY ['AB' >= %7FFF BYTE]
+  a307 ARRAY ['AB' >= %FFFF BYTE]
+  a308 ARRAY ['AB' >= %8000 BYTE]
+  a309 ARRAY ['AB' >= %12345678 BYTE]
+  a310 ARRAY ['AB' >= %FFFFFFFF BYTE]
+  a311 ARRAY ['AB' >= 'A' BYTE]
+  a312 ARRAY ['AB' >= 'AB' BYTE]
+  a313 ARRAY ['AB' >= K BYTE]
+  a314 ARRAY ['AB' >= KN BYTE]
+  a315 ARRAY ['AB' >= SIZEOF REC BYTE]
+  a316 ARRAY ['AB' >= xdat BYTE]
+  a317 ARRAY ['AB' >= other BYTE]
+  a318 ARRAY ['AB' >= 33 BYTE]
+  a319 ARRAY ['AB' >= 16 BYTE]
+  a320 ARRAY ['AB' >= 32 BYTE]
+  a321 ARRAY ['AB' >= dA BYTE]
+  a322 ARRAY ['AB' >= dB BYTE]
+  a323 ARRAY ['AB' >= dZ BYTE]
+  a324 ARRAY ['AB' >= SIZEOF dB BYTE]
+  a325 ARRAY [K >= 0 BYTE]
+  a326 ARRAY [K >= 1 BYTE]
+  a327 ARRAY [K >= 5 BYTE]
+  a328 ARRAY [K >= -5 BYTE]
+  a329 ARRAY [K >= %7F BYTE]
+  a330 ARRAY [K >= %FF BYTE]
+  a331 ARRAY [K >= %7FFF BYTE]
+  a332 ARRAY [K >= %FFFF BYTE]
+  a333 ARRAY [K >= %8000 BYTE]
+  a334 ARRAY [K >= %12345678 BYTE]
+  a335 ARRAY [K >= %FFFFFFFF BYTE]
+  a336 ARRAY [K >= 'A' BYTE]
+  a337 ARRAY [K >= 'AB' BYTE]
+  a338 ARRAY [K >= K BYTE]
+  a339 ARRAY [K >= KN BYTE]
+  a340 ARRAY [K >= SIZEOF REC BYTE]
+  a341 ARRAY [K >= xdat BYTE]
+  a342 ARRAY [K >= other BYTE]
+  a343 ARRAY [K >= 33 BYTE]
+  a344 ARRAY [K >= 16 BYTE]
+  a345 ARRAY [K >= 32 BYTE]
+  a346 ARRAY [K >= dA BYTE]
+  a347 ARRAY [K >= dB BYTE]
+  a348 ARRAY [K >= dZ BYTE]
+  a349 ARRAY [K >= SIZEOF dB BYTE]
+  a350 ARRAY [KN >= 0 BYTE]
+  a351 ARRAY [KN >= 1 BYTE]
+  a352 ARRAY [KN >= 5 BYTE]
+  a353 ARRAY [KN >= -5 BYTE]
+  a354 ARRAY [KN >= %7F BYTE]
+  a355 ARRAY [KN >= %FF BYTE]
+  a356 ARRAY [KN >= %7FFF BYTE]
+  a357 ARRAY [KN >= %FFFF BYTE]
+  a358 ARRAY [KN >= %8000 BYTE]
+  a359 ARRAY [KN >= %12345678 BYTE]
+  a360 ARRAY [KN >= %FFFFFFFF BYTE]
+  a361 ARRAY [KN >= 'A' BYTE]
+  a362 ARRAY [KN >= 'AB' BYTE]
+  a363 ARRAY [KN >= K BYTE]
+  a364 ARRAY [KN >= KN BYTE]
+  a365 ARRAY [KN >= SIZEOF REC BYTE]
+  a366 ARRAY [KN >= xdat BYTE]
+  a367 ARRAY [KN >= other BYTE]
+  a368 ARRAY [KN >= 33 BYTE]
+  a369 ARRAY [KN >= 16 BYTE]
+  a370 ARRAY [KN >= 32 BYTE]
+  a371 ARRAY [KN >= dA BYTE]
+  a372 ARRAY [KN >= dB BYTE]
+  a373 ARRAY [KN >= dZ BYTE]
+  a374 ARRAY [KN >= SIZEOF dB BYTE]
+  a375 ARRAY [SIZEOF REC >= 0 BYTE]
+  a376 ARRAY [SIZEOF REC >= 1 BYTE]
+  a377 ARRAY [SIZEOF REC >= 5 BYTE]
+  a378 ARRAY [SIZEOF REC >= -5 BYTE]
+  a379 ARRAY [SIZEOF REC >= %7F BYTE]
+  a380 ARRAY [SIZEOF REC >= %FF BYTE]
+  a381 ARRAY [SIZEOF REC >= %7FFF BYTE]
+  a382 ARRAY [SIZEOF REC >= %FFFF BYTE]
+  a383 ARRAY [SIZEOF REC >= %8000 BYTE]
+  a384 ARRAY [SIZEOF REC >= %12345678 BYTE]
+  a385 ARRAY [SIZEOF REC >= %FFFFFFFF BYTE]
+  a386 ARRAY [SIZEOF REC >= 'A' BYTE]
+  a387 ARRAY [SIZEOF REC >= 'AB' BYTE]
+  a388 ARRAY [SIZEOF REC >= K BYTE]
+  a389 ARRAY [SIZEOF REC >= KN BYTE]
+  a390 ARRAY [SIZEOF REC >= SIZEOF REC BYTE]
+  a391 ARRAY [SIZEOF REC >= xdat BYTE]
+  a392 ARRAY [SIZEOF REC >= other BYTE]
+  a393 ARRAY [SIZEOF REC >= 33 BYTE]
+  a394 ARRAY [SIZEOF REC >= 16 BYTE]
+  a395 ARRAY [SIZEOF REC >= 32 BYTE]
+  a396 ARRAY [SIZEOF REC >= dA BYTE]
+  a397 ARRAY [SIZEOF REC >= dB BYTE]
+  a398 ARRAY [SIZEOF REC >= dZ BYTE]
+  a399 ARRAY [SIZEOF REC >= SIZEOF dB BYTE]
+  a400 ARRAY [xdat >= 0 BYTE]
+  a401 ARRAY [xdat >= 1 BYTE]
+  a402 ARRAY [xdat >= 5 BYTE]
+  a403 ARRAY [xdat >= -5 BYTE]
+  a404 ARRAY [xdat >= %7F BYTE]
+  a405 ARRAY [xdat >= %FF BYTE]
+  a406 ARRAY [xdat >= %7FFF BYTE]
+  a407 ARRAY [xdat >= %FFFF BYTE]
+  a408 ARRAY [xdat >= %8000 BYTE]
+  a409 ARRAY [xdat >= %12345678 BYTE]
+  a410 ARRAY [xdat >= %FFFFFFFF BYTE]
+  a411 ARRAY [xdat >= 'A' BYTE]
+  a412 ARRAY [xdat >= 'AB' BYTE]
+  a413 ARRAY [xdat >= K BYTE]
+  a414 ARRAY [xdat >= KN BYTE]
+  a415 ARRAY [xdat >= SIZEOF REC BYTE]
+  a416 ARRAY [xdat >= xdat BYTE]
+  a417 ARRAY [xdat >= other BYTE]
+  a418 ARRAY [xdat >= 33 BYTE]
+  a419 ARRAY [xdat >= 16 BYTE]
+  a420 ARRAY [xdat >= 32 BYTE]
+  a421 ARRAY [xdat >= dA BYTE]
+  a422 ARRAY [xdat >= dB BYTE]
+  a423 ARRAY [xdat >= dZ BYTE]
+  a424 ARRAY [xdat >= SIZEOF dB BYTE]
+  a425 ARRAY [other >= 0 BYTE]
+  a426 ARRAY [other >= 1 BYTE]
+  a427 ARRAY [other >= 5 BYTE]
+  a428 ARRAY [other >= -5 BYTE]
+  a429 ARRAY [other >= %7F BYTE]
+  a430 ARRAY [other >= %FF BYTE]
+  a431 ARRAY [other >= %7FFF BYTE]
+  a432 ARRAY [other >= %FFFF BYTE]
+  a433 ARRAY [other >= %8000 BYTE]
+  a434 ARRAY [other >= %12345678 BYTE]
+  a435 ARRAY [other >= %FFFFFFFF BYTE]
+  a436 ARRAY [other >= 'A' BYTE]
+  a437 ARRAY [other >= 'AB' BYTE]
+  a438 ARRAY [other >= K BYTE]
+  a439 ARRAY [other >= KN BYTE]
+  a440 ARRAY [other >= SIZEOF REC BYTE]
+  a441 ARRAY [other >= xdat BYTE]
+  a442 ARRAY [other >= other BYTE]
+  a443 ARRAY [other >= 33 BYTE]
+  a444 ARRAY [other >= 16 BYTE]
+  a445 ARRAY [other >= 32 BYTE]
+  a446 ARRAY [other >= dA BYTE]
+  a447 ARRAY [other >= dB BYTE]
+  a448 ARRAY [other >= dZ BYTE]
+  a449 ARRAY [other >= SIZEOF dB BYTE]
+  a450 ARRAY [33 >= 0 BYTE]
+  a451 ARRAY [33 >= 1 BYTE]
+  a452 ARRAY [33 >= 5 BYTE]
+  a453 ARRAY [33 >= -5 BYTE]
+  a454 ARRAY [33 >= %7F BYTE]
+  a455 ARRAY [33 >= %FF BYTE]
+  a456 ARRAY [33 >= %7FFF BYTE]
+  a457 ARRAY [33 >= %FFFF BYTE]
+  a458 ARRAY [33 >= %8000 BYTE]
+  a459 ARRAY [33 >= %12345678 BYTE]
+  a460 ARRAY [33 >= %FFFFFFFF BYTE]
+  a461 ARRAY [33 >= 'A' BYTE]
+  a462 ARRAY [33 >= 'AB' BYTE]
+  a463 ARRAY [33 >= K BYTE]
+  a464 ARRAY [33 >= KN BYTE]
+  a465 ARRAY [33 >= SIZEOF REC BYTE]
+  a466 ARRAY [33 >= xdat BYTE]
+  a467 ARRAY [33 >= other BYTE]
+  a468 ARRAY [33 >= 33 BYTE]
+  a469 ARRAY [33 >= 16 BYTE]
+  a470 ARRAY [33 >= 32 BYTE]
+  a471 ARRAY [33 >= dA BYTE]
+  a472 ARRAY [33 >= dB BYTE]
+  a473 ARRAY [33 >= dZ BYTE]
+  a474 ARRAY [33 >= SIZEOF dB BYTE]
+  a475 ARRAY [16 >= 0 BYTE]
+  a476 ARRAY [16 >= 1 BYTE]
+  a477 ARRAY [16 >= 5 BYTE]
+  a478 ARRAY [16 >= -5 BYTE]
+  a479 ARRAY [16 >= %7F BYTE]
+  a480 ARRAY [16 >= %FF BYTE]
+  a481 ARRAY [16 >= %7FFF BYTE]
+  a482 ARRAY [16 >= %FFFF BYTE]
+  a483 ARRAY [16 >= %8000 BYTE]
+  a484 ARRAY [16 >= %12345678 BYTE]
+  a485 ARRAY [16 >= %FFFFFFFF BYTE]
+  a486 ARRAY [16 >= 'A' BYTE]
+  a487 ARRAY [16 >= 'AB' BYTE]
+  a488 ARRAY [16 >= K BYTE]
+  a489 ARRAY [16 >= KN BYTE]
+  a490 ARRAY [16 >= SIZEOF REC BYTE]
+  a491 ARRAY [16 >= xdat BYTE]
+  a492 ARRAY [16 >= other BYTE]
+  a493 ARRAY [16 >= 33 BYTE]
+  a494 ARRAY [16 >= 16 BYTE]
+  a495 ARRAY [16 >= 32 BYTE]
+  a496 ARRAY [16 >= dA BYTE]
+  a497 ARRAY [16 >= dB BYTE]
+  a498 ARRAY [16 >= dZ BYTE]
+  a499 ARRAY [16 >= SIZEOF dB BYTE]
+  a500 ARRAY [32 >= 0 BYTE]
+  a501 ARRAY [32 >= 1 BYTE]
+  a502 ARRAY [32 >= 5 BYTE]
+  a503 ARRAY [32 >= -5 BYTE]
+  a504 ARRAY [32 >= %7F BYTE]
+  a505 ARRAY [32 >= %FF BYTE]
+  a506 ARRAY [32 >= %7FFF BYTE]
+  a507 ARRAY [32 >= %FFFF BYTE]
+  a508 ARRAY [32 >= %8000 BYTE]
+  a509 ARRAY [32 >= %12345678 BYTE]
+  a510 ARRAY [32 >= %FFFFFFFF BYTE]
+  a511 ARRAY [32 >= 'A' BYTE]
+  a512 ARRAY [32 >= 'AB' BYTE]
+  a513 ARRAY [32 >= K BYTE]
+  a514 ARRAY [32 >= KN BYTE]
+  a515 ARRAY [32 >= SIZEOF REC BYTE]
+  a516 ARRAY [32 >= xdat BYTE]
+  a517 ARRAY [32 >= other BYTE]
+  a518 ARRAY [32 >= 33 BYTE]
+  a519 ARRAY [32 >= 16 BYTE]
+  a520 ARRAY [32 >= 32 BYTE]
+  a521 ARRAY [32 >= dA BYTE]
+  a522 ARRAY [32 >= dB BYTE]
+  a523 ARRAY [32 >= dZ BYTE]
+  a524 ARRAY [32 >= SIZEOF dB BYTE]
+  a525 ARRAY [dA >= 0 BYTE]
+  a526 ARRAY [dA >= 1 BYTE]
+  a527 ARRAY [dA >= 5 BYTE]
+  a528 ARRAY [dA >= -5 BYTE]
+  a529 ARRAY [dA >= %7F BYTE]
+  a530 ARRAY [dA >= %FF BYTE]
+  a531 ARRAY [dA >= %7FFF BYTE]
+  a532 ARRAY [dA >= %FFFF BYTE]
+  a533 ARRAY [dA >= %8000 BYTE]
+  a534 ARRAY [dA >= %12345678 BYTE]
+  a535 ARRAY [dA >= %FFFFFFFF BYTE]
+  a536 ARRAY [dA >= 'A' BYTE]
+  a537 ARRAY [dA >= 'AB' BYTE]
+  a538 ARRAY [dA >= K BYTE]
+  a539 ARRAY [dA >= KN BYTE]
+  a540 ARRAY [dA >= SIZEOF REC BYTE]
+  a541 ARRAY [dA >= xdat BYTE]
+  a542 ARRAY [dA >= other BYTE]
+  a543 ARRAY [dA >= 33 BYTE]
+  a544 ARRAY [dA >= 16 BYTE]
+  a545 ARRAY [dA >= 32 BYTE]
+  a546 ARRAY [dA >= dA BYTE]
+  a547 ARRAY [dA >= dB BYTE]
+  a548 ARRAY [dA >= dZ BYTE]
+  a549 ARRAY [dA >= SIZEOF dB BYTE]
+  a550 ARRAY [dB >= 0 BYTE]
+  a551 ARRAY [dB >= 1 BYTE]
+  a552 ARRAY [dB >= 5 BYTE]
+  a553 ARRAY [dB >= -5 BYTE]
+  a554 ARRAY [dB >= %7F BYTE]
+  a555 ARRAY [dB >= %FF BYTE]
+  a556 ARRAY [dB >= %7FFF BYTE]
+  a557 ARRAY [dB >= %FFFF BYTE]
+  a558 ARRAY [dB >= %8000 BYTE]
+  a559 ARRAY [dB >= %12345678 BYTE]
+  a560 ARRAY [dB >= %FFFFFFFF BYTE]
+  a561 ARRAY [dB >= 'A' BYTE]
+  a562 ARRAY [dB >= 'AB' BYTE]
+  a563 ARRAY [dB >= K BYTE]
+  a564 ARRAY [dB >= KN BYTE]
+  a565 ARRAY [dB >= SIZEOF REC BYTE]
+  a566 ARRAY [dB >= xdat BYTE]
+  a567 ARRAY [dB >= other BYTE]
+  a568 ARRAY [dB >= 33 BYTE]
+  a569 ARRAY [dB >= 16 BYTE]
+  a570 ARRAY [dB >= 32 BYTE]
+  a571 ARRAY [dB >= dA BYTE]
+  a572 ARRAY [dB >= dB BYTE]
+  a573 ARRAY [dB >= dZ BYTE]
+  a574 ARRAY [dB >= SIZEOF dB BYTE]
+  a575 ARRAY [dZ >= 0 BYTE]
+  a576 ARRAY [dZ >= 1 BYTE]
+  a577 ARRAY [dZ >= 5 BYTE]
+  a578 ARRAY [dZ >= -5 BYTE]
+  a579 ARRAY [dZ >= %7F BYTE]
+  a580 ARRAY [dZ >= %FF BYTE]
+  a581 ARRAY [dZ >= %7FFF BYTE]
+  a582 ARRAY [dZ >= %FFFF BYTE]
+  a583 ARRAY [dZ >= %8000 BYTE]
+  a584 ARRAY [dZ >= %12345678 BYTE]
+  a585 ARRAY [dZ >= %FFFFFFFF BYTE]
+  a586 ARRAY [dZ >= 'A' BYTE]
+  a587 ARRAY [dZ >= 'AB' BYTE]
+  a588 ARRAY [dZ >= K BYTE]
+  a589 ARRAY [dZ >= KN BYTE]
+  a590 ARRAY [dZ >= SIZEOF REC BYTE]
+  a591 ARRAY [dZ >= xdat BYTE]
+  a592 ARRAY [dZ >= other BYTE]
+  a593 ARRAY [dZ >= 33 BYTE]
+  a594 ARRAY [dZ >= 16 BYTE]
+  a595 ARRAY [dZ >= 32 BYTE]
+  a596 ARRAY [dZ >= dA BYTE]
+  a597 ARRAY [dZ >= dB BYTE]
+  a598 ARRAY [dZ >= dZ BYTE]
+  a599 ARRAY [dZ >= SIZEOF dB BYTE]
+  a600 ARRAY [SIZEOF dB >= 0 BYTE]
+  a601 ARRAY [SIZEOF dB >= 1 BYTE]
+  a602 ARRAY [SIZEOF dB >= 5 BYTE]
+  a603 ARRAY [SIZEOF dB >= -5 BYTE]
+  a604 ARRAY [SIZEOF dB >= %7F BYTE]
+  a605 ARRAY [SIZEOF dB >= %FF BYTE]
+  a606 ARRAY [SIZEOF dB >= %7FFF BYTE]
+  a607 ARRAY [SIZEOF dB >= %FFFF BYTE]
+  a608 ARRAY [SIZEOF dB >= %8000 BYTE]
+  a609 ARRAY [SIZEOF dB >= %12345678 BYTE]
+  a610 ARRAY [SIZEOF dB >= %FFFFFFFF BYTE]
+  a611 ARRAY [SIZEOF dB >= 'A' BYTE]
+  a612 ARRAY [SIZEOF dB >= 'AB' BYTE]
+  a613 ARRAY [SIZEOF dB >= K BYTE]
+  a614 ARRAY [SIZEOF dB >= KN BYTE]
+  a615 ARRAY [SIZEOF dB >= SIZEOF REC BYTE]
+  a616 ARRAY [SIZEOF dB >= xdat BYTE]
+  a617 ARRAY [SIZEOF dB >= other BYTE]
+  a618 ARRAY [SIZEOF dB >= 33 BYTE]
+  a619 ARRAY [SIZEOF dB >= 16 BYTE]
+  a620 ARRAY [SIZEOF dB >= 32 BYTE]
+  a621 ARRAY [SIZEOF dB >= dA BYTE]
+  a622 ARRAY [SIZEOF dB >= dB BYTE]
+  a623 ARRAY [SIZEOF dB >= dZ BYTE]
+  a624 ARRAY [SIZEOF dB >= SIZEOF dB BYTE]
+tproc PROCEDURE
+ENTRY
+back:
+  ld r5,#SIZEOF a000
+  ld r5,#SIZEOF a001
+  ld r5,#SIZEOF a002
+  ld r5,#SIZEOF a003
+  ld r5,#SIZEOF a004
+  ld r5,#SIZEOF a005
+  ld r5,#SIZEOF a006
+  ld r5,#SIZEOF a007
+  ld r5,#SIZEOF a008
+  ld r5,#SIZEOF a009
+  ld r5,#SIZEOF a010
+  ld r5,#SIZEOF a011
+  ld r5,#SIZEOF a012
+  ld r5,#SIZEOF a013
+  ld r5,#SIZEOF a014
+  ld r5,#SIZEOF a015
+  ld r5,#SIZEOF a016
+  ld r5,#SIZEOF a017
+  ld r5,#SIZEOF a018
+  ld r5,#SIZEOF a019
+  ld r5,#SIZEOF a020
+  ld r5,#SIZEOF a021
+  ld r5,#SIZEOF a022
+  ld r5,#SIZEOF a023
+  ld r5,#SIZEOF a024
+  ld r5,#SIZEOF a025
+  ld r5,#SIZEOF a026
+  ld r5,#SIZEOF a027
+  ld r5,#SIZEOF a028
+  ld r5,#SIZEOF a029
+  ld r5,#SIZEOF a030
+  ld r5,#SIZEOF a031
+  ld r5,#SIZEOF a032
+  ld r5,#SIZEOF a033
+  ld r5,#SIZEOF a034
+  ld r5,#SIZEOF a035
+  ld r5,#SIZEOF a036
+  ld r5,#SIZEOF a037
+  ld r5,#SIZEOF a038
+  ld r5,#SIZEOF a039
+  ld r5,#SIZEOF a040
+  ld r5,#SIZEOF a041
+  ld r5,#SIZEOF a042
+  ld r5,#SIZEOF a043
+  ld r5,#SIZEOF a044
+  ld r5,#SIZEOF a045
+  ld r5,#SIZEOF a046
+  ld r5,#SIZEOF a047
+  ld r5,#SIZEOF a048
+  ld r5,#SIZEOF a049
+  ld r5,#SIZEOF a050
+  ld r5,#SIZEOF a051
+  ld r5,#SIZEOF a052
+  ld r5,#SIZEOF a053
+  ld r5,#SIZEOF a054
+  ld r5,#SIZEOF a055
+  ld r5,#SIZEOF a056
+  ld r5,#SIZEOF a057
+  ld r5,#SIZEOF a058
+  ld r5,#SIZEOF a059
+  ld r5,#SIZEOF a060
+  ld r5,#SIZEOF a061
+  ld r5,#SIZEOF a062
+  ld r5,#SIZEOF a063
+  ld r5,#SIZEOF a064
+  ld r5,#SIZEOF a065
+  ld r5,#SIZEOF a066
+  ld r5,#SIZEOF a067
+  ld r5,#SIZEOF a068
+  ld r5,#SIZEOF a069
+  ld r5,#SIZEOF a070
+  ld r5,#SIZEOF a071
+  ld r5,#SIZEOF a072
+  ld r5,#SIZEOF a073
+  ld r5,#SIZEOF a074
+  ld r5,#SIZEOF a075
+  ld r5,#SIZEOF a076
+  ld r5,#SIZEOF a077
+  ld r5,#SIZEOF a078
+  ld r5,#SIZEOF a079
+  ld r5,#SIZEOF a080
+  ld r5,#SIZEOF a081
+  ld r5,#SIZEOF a082
+  ld r5,#SIZEOF a083
+  ld r5,#SIZEOF a084
+  ld r5,#SIZEOF a085
+  ld r5,#SIZEOF a086
+  ld r5,#SIZEOF a087
+  ld r5,#SIZEOF a088
+  ld r5,#SIZEOF a089
+  ld r5,#SIZEOF a090
+  ld r5,#SIZEOF a091
+  ld r5,#SIZEOF a092
+  ld r5,#SIZEOF a093
+  ld r5,#SIZEOF a094
+  ld r5,#SIZEOF a095
+  ld r5,#SIZEOF a096
+  ld r5,#SIZEOF a097
+  ld r5,#SIZEOF a098
+  ld r5,#SIZEOF a099
+  ld r5,#SIZEOF a100
+  ld r5,#SIZEOF a101
+  ld r5,#SIZEOF a102
+  ld r5,#SIZEOF a103
+  ld r5,#SIZEOF a104
+  ld r5,#SIZEOF a105
+  ld r5,#SIZEOF a106
+  ld r5,#SIZEOF a107
+  ld r5,#SIZEOF a108
+  ld r5,#SIZEOF a109
+  ld r5,#SIZEOF a110
+  ld r5,#SIZEOF a111
+  ld r5,#SIZEOF a112
+  ld r5,#SIZEOF a113
+  ld r5,#SIZEOF a114
+  ld r5,#SIZEOF a115
+  ld r5,#SIZEOF a116
+  ld r5,#SIZEOF a117
+  ld r5,#SIZEOF a118
+  ld r5,#SIZEOF a119
+  ld r5,#SIZEOF a120
+  ld r5,#SIZEOF a121
+  ld r5,#SIZEOF a122
+  ld r5,#SIZEOF a123
+  ld r5,#SIZEOF a124
+  ld r5,#SIZEOF a125
+  ld r5,#SIZEOF a126
+  ld r5,#SIZEOF a127
+  ld r5,#SIZEOF a128
+  ld r5,#SIZEOF a129
+  ld r5,#SIZEOF a130
+  ld r5,#SIZEOF a131
+  ld r5,#SIZEOF a132
+  ld r5,#SIZEOF a133
+  ld r5,#SIZEOF a134
+  ld r5,#SIZEOF a135
+  ld r5,#SIZEOF a136
+  ld r5,#SIZEOF a137
+  ld r5,#SIZEOF a138
+  ld r5,#SIZEOF a139
+  ld r5,#SIZEOF a140
+  ld r5,#SIZEOF a141
+  ld r5,#SIZEOF a142
+  ld r5,#SIZEOF a143
+  ld r5,#SIZEOF a144
+  ld r5,#SIZEOF a145
+  ld r5,#SIZEOF a146
+  ld r5,#SIZEOF a147
+  ld r5,#SIZEOF a148
+  ld r5,#SIZEOF a149
+  ld r5,#SIZEOF a150
+  ld r5,#SIZEOF a151
+  ld r5,#SIZEOF a152
+  ld r5,#SIZEOF a153
+  ld r5,#SIZEOF a154
+  ld r5,#SIZEOF a155
+  ld r5,#SIZEOF a156
+  ld r5,#SIZEOF a157
+  ld r5,#SIZEOF a158
+  ld r5,#SIZEOF a159
+  ld r5,#SIZEOF a160
+  ld r5,#SIZEOF a161
+  ld r5,#SIZEOF a162
+  ld r5,#SIZEOF a163
+  ld r5,#SIZEOF a164
+  ld r5,#SIZEOF a165
+  ld r5,#SIZEOF a166
+  ld r5,#SIZEOF a167
+  ld r5,#SIZEOF a168
+  ld r5,#SIZEOF a169
+  ld r5,#SIZEOF a170
+  ld r5,#SIZEOF a171
+  ld r5,#SIZEOF a172
+  ld r5,#SIZEOF a173
+  ld r5,#SIZEOF a174
+  ld r5,#SIZEOF a175
+  ld r5,#SIZEOF a176
+  ld r5,#SIZEOF a177
+  ld r5,#SIZEOF a178
+  ld r5,#SIZEOF a179
+  ld r5,#SIZEOF a180
+  ld r5,#SIZEOF a181
+  ld r5,#SIZEOF a182
+  ld r5,#SIZEOF a183
+  ld r5,#SIZEOF a184
+  ld r5,#SIZEOF a185
+  ld r5,#SIZEOF a186
+  ld r5,#SIZEOF a187
+  ld r5,#SIZEOF a188
+  ld r5,#SIZEOF a189
+  ld r5,#SIZEOF a190
+  ld r5,#SIZEOF a191
+  ld r5,#SIZEOF a192
+  ld r5,#SIZEOF a193
+  ld r5,#SIZEOF a194
+  ld r5,#SIZEOF a195
+  ld r5,#SIZEOF a196
+  ld r5,#SIZEOF a197
+  ld r5,#SIZEOF a198
+  ld r5,#SIZEOF a199
+  ld r5,#SIZEOF a200
+  ld r5,#SIZEOF a201
+  ld r5,#SIZEOF a202
+  ld r5,#SIZEOF a203
+  ld r5,#SIZEOF a204
+  ld r5,#SIZEOF a205
+  ld r5,#SIZEOF a206
+  ld r5,#SIZEOF a207
+  ld r5,#SIZEOF a208
+  ld r5,#SIZEOF a209
+  ld r5,#SIZEOF a210
+  ld r5,#SIZEOF a211
+  ld r5,#SIZEOF a212
+  ld r5,#SIZEOF a213
+  ld r5,#SIZEOF a214
+  ld r5,#SIZEOF a215
+  ld r5,#SIZEOF a216
+  ld r5,#SIZEOF a217
+  ld r5,#SIZEOF a218
+  ld r5,#SIZEOF a219
+  ld r5,#SIZEOF a220
+  ld r5,#SIZEOF a221
+  ld r5,#SIZEOF a222
+  ld r5,#SIZEOF a223
+  ld r5,#SIZEOF a224
+  ld r5,#SIZEOF a225
+  ld r5,#SIZEOF a226
+  ld r5,#SIZEOF a227
+  ld r5,#SIZEOF a228
+  ld r5,#SIZEOF a229
+  ld r5,#SIZEOF a230
+  ld r5,#SIZEOF a231
+  ld r5,#SIZEOF a232
+  ld r5,#SIZEOF a233
+  ld r5,#SIZEOF a234
+  ld r5,#SIZEOF a235
+  ld r5,#SIZEOF a236
+  ld r5,#SIZEOF a237
+  ld r5,#SIZEOF a238
+  ld r5,#SIZEOF a239
+  ld r5,#SIZEOF a240
+  ld r5,#SIZEOF a241
+  ld r5,#SIZEOF a242
+  ld r5,#SIZEOF a243
+  ld r5,#SIZEOF a244
+  ld r5,#SIZEOF a245
+  ld r5,#SIZEOF a246
+  ld r5,#SIZEOF a247
+  ld r5,#SIZEOF a248
+  ld r5,#SIZEOF a249
+  ld r5,#SIZEOF a250
+  ld r5,#SIZEOF a251
+  ld r5,#SIZEOF a252
+  ld r5,#SIZEOF a253
+  ld r5,#SIZEOF a254
+  ld r5,#SIZEOF a255
+  ld r5,#SIZEOF a256
+  ld r5,#SIZEOF a257
+  ld r5,#SIZEOF a258
+  ld r5,#SIZEOF a259
+  ld r5,#SIZEOF a260
+  ld r5,#SIZEOF a261
+  ld r5,#SIZEOF a262
+  ld r5,#SIZEOF a263
+  ld r5,#SIZEOF a264
+  ld r5,#SIZEOF a265
+  ld r5,#SIZEOF a266
+  ld r5,#SIZEOF a267
+  ld r5,#SIZEOF a268
+  ld r5,#SIZEOF a269
+  ld r5,#SIZEOF a270
+  ld r5,#SIZEOF a271
+  ld r5,#SIZEOF a272
+  ld r5,#SIZEOF a273
+  ld r5,#SIZEOF a274
+  ld r5,#SIZEOF a275
+  ld r5,#SIZEOF a276
+  ld r5,#SIZEOF a277
+  ld r5,#SIZEOF a278
+  ld r5,#SIZEOF a279
+  ld r5,#SIZEOF a280
+  ld r5,#SIZEOF a281
+  ld r5,#SIZEOF a282
+  ld r5,#SIZEOF a283
+  ld r5,#SIZEOF a284
+  ld r5,#SIZEOF a285
+  ld r5,#SIZEOF a286
+  ld r5,#SIZEOF a287
+  ld r5,#SIZEOF a288
+  ld r5,#SIZEOF a289
+  ld r5,#SIZEOF a290
+  ld r5,#SIZEOF a291
+  ld r5,#SIZEOF a292
+  ld r5,#SIZEOF a293
+  ld r5,#SIZEOF a294
+  ld r5,#SIZEOF a295
+  ld r5,#SIZEOF a296
+  ld r5,#SIZEOF a297
+  ld r5,#SIZEOF a298
+  ld r5,#SIZEOF a299
+  ld r5,#SIZEOF a300
+  ld r5,#SIZEOF a301
+  ld r5,#SIZEOF a302
+  ld r5,#SIZEOF a303
+  ld r5,#SIZEOF a304
+  ld r5,#SIZEOF a305
+  ld r5,#SIZEOF a306
+  ld r5,#SIZEOF a307
+  ld r5,#SIZEOF a308
+  ld r5,#SIZEOF a309
+  ld r5,#SIZEOF a310
+  ld r5,#SIZEOF a311
+  ld r5,#SIZEOF a312
+  ld r5,#SIZEOF a313
+  ld r5,#SIZEOF a314
+  ld r5,#SIZEOF a315
+  ld r5,#SIZEOF a316
+  ld r5,#SIZEOF a317
+  ld r5,#SIZEOF a318
+  ld r5,#SIZEOF a319
+  ld r5,#SIZEOF a320
+  ld r5,#SIZEOF a321
+  ld r5,#SIZEOF a322
+  ld r5,#SIZEOF a323
+  ld r5,#SIZEOF a324
+  ld r5,#SIZEOF a325
+  ld r5,#SIZEOF a326
+  ld r5,#SIZEOF a327
+  ld r5,#SIZEOF a328
+  ld r5,#SIZEOF a329
+  ld r5,#SIZEOF a330
+  ld r5,#SIZEOF a331
+  ld r5,#SIZEOF a332
+  ld r5,#SIZEOF a333
+  ld r5,#SIZEOF a334
+  ld r5,#SIZEOF a335
+  ld r5,#SIZEOF a336
+  ld r5,#SIZEOF a337
+  ld r5,#SIZEOF a338
+  ld r5,#SIZEOF a339
+  ld r5,#SIZEOF a340
+  ld r5,#SIZEOF a341
+  ld r5,#SIZEOF a342
+  ld r5,#SIZEOF a343
+  ld r5,#SIZEOF a344
+  ld r5,#SIZEOF a345
+  ld r5,#SIZEOF a346
+  ld r5,#SIZEOF a347
+  ld r5,#SIZEOF a348
+  ld r5,#SIZEOF a349
+  ld r5,#SIZEOF a350
+  ld r5,#SIZEOF a351
+  ld r5,#SIZEOF a352
+  ld r5,#SIZEOF a353
+  ld r5,#SIZEOF a354
+  ld r5,#SIZEOF a355
+  ld r5,#SIZEOF a356
+  ld r5,#SIZEOF a357
+  ld r5,#SIZEOF a358
+  ld r5,#SIZEOF a359
+  ld r5,#SIZEOF a360
+  ld r5,#SIZEOF a361
+  ld r5,#SIZEOF a362
+  ld r5,#SIZEOF a363
+  ld r5,#SIZEOF a364
+  ld r5,#SIZEOF a365
+  ld r5,#SIZEOF a366
+  ld r5,#SIZEOF a367
+  ld r5,#SIZEOF a368
+  ld r5,#SIZEOF a369
+  ld r5,#SIZEOF a370
+  ld r5,#SIZEOF a371
+  ld r5,#SIZEOF a372
+  ld r5,#SIZEOF a373
+  ld r5,#SIZEOF a374
+  ld r5,#SIZEOF a375
+  ld r5,#SIZEOF a376
+  ld r5,#SIZEOF a377
+  ld r5,#SIZEOF a378
+  ld r5,#SIZEOF a379
+  ld r5,#SIZEOF a380
+  ld r5,#SIZEOF a381
+  ld r5,#SIZEOF a382
+  ld r5,#SIZEOF a383
+  ld r5,#SIZEOF a384
+  ld r5,#SIZEOF a385
+  ld r5,#SIZEOF a386
+  ld r5,#SIZEOF a387
+  ld r5,#SIZEOF a388
+  ld r5,#SIZEOF a389
+  ld r5,#SIZEOF a390
+  ld r5,#SIZEOF a391
+  ld r5,#SIZEOF a392
+  ld r5,#SIZEOF a393
+  ld r5,#SIZEOF a394
+  ld r5,#SIZEOF a395
+  ld r5,#SIZEOF a396
+  ld r5,#SIZEOF a397
+  ld r5,#SIZEOF a398
+  ld r5,#SIZEOF a399
+  ld r5,#SIZEOF a400
+  ld r5,#SIZEOF a401
+  ld r5,#SIZEOF a402
+  ld r5,#SIZEOF a403
+  ld r5,#SIZEOF a404
+  ld r5,#SIZEOF a405
+  ld r5,#SIZEOF a406
+  ld r5,#SIZEOF a407
+  ld r5,#SIZEOF a408
+  ld r5,#SIZEOF a409
+  ld r5,#SIZEOF a410
+  ld r5,#SIZEOF a411
+  ld r5,#SIZEOF a412
+  ld r5,#SIZEOF a413
+  ld r5,#SIZEOF a414
+  ld r5,#SIZEOF a415
+  ld r5,#SIZEOF a416
+  ld r5,#SIZEOF a417
+  ld r5,#SIZEOF a418
+  ld r5,#SIZEOF a419
+  ld r5,#SIZEOF a420
+  ld r5,#SIZEOF a421
+  ld r5,#SIZEOF a422
+  ld r5,#SIZEOF a423
+  ld r5,#SIZEOF a424
+  ld r5,#SIZEOF a425
+  ld r5,#SIZEOF a426
+  ld r5,#SIZEOF a427
+  ld r5,#SIZEOF a428
+  ld r5,#SIZEOF a429
+  ld r5,#SIZEOF a430
+  ld r5,#SIZEOF a431
+  ld r5,#SIZEOF a432
+  ld r5,#SIZEOF a433
+  ld r5,#SIZEOF a434
+  ld r5,#SIZEOF a435
+  ld r5,#SIZEOF a436
+  ld r5,#SIZEOF a437
+  ld r5,#SIZEOF a438
+  ld r5,#SIZEOF a439
+  ld r5,#SIZEOF a440
+  ld r5,#SIZEOF a441
+  ld r5,#SIZEOF a442
+  ld r5,#SIZEOF a443
+  ld r5,#SIZEOF a444
+  ld r5,#SIZEOF a445
+  ld r5,#SIZEOF a446
+  ld r5,#SIZEOF a447
+  ld r5,#SIZEOF a448
+  ld r5,#SIZEOF a449
+  ld r5,#SIZEOF a450
+  ld r5,#SIZEOF a451
+  ld r5,#SIZEOF a452
+  ld r5,#SIZEOF a453
+  ld r5,#SIZEOF a454
+  ld r5,#SIZEOF a455
+  ld r5,#SIZEOF a456
+  ld r5,#SIZEOF a457
+  ld r5,#SIZEOF a458
+  ld r5,#SIZEOF a459
+  ld r5,#SIZEOF a460
+  ld r5,#SIZEOF a461
+  ld r5,#SIZEOF a462
+  ld r5,#SIZEOF a463
+  ld r5,#SIZEOF a464
+  ld r5,#SIZEOF a465
+  ld r5,#SIZEOF a466
+  ld r5,#SIZEOF a467
+  ld r5,#SIZEOF a468
+  ld r5,#SIZEOF a469
+  ld r5,#SIZEOF a470
+  ld r5,#SIZEOF a471
+  ld r5,#SIZEOF a472
+  ld r5,#SIZEOF a473
+  ld r5,#SIZEOF a474
+  ld r5,#SIZEOF a475
+  ld r5,#SIZEOF a476
+  ld r5,#SIZEOF a477
+  ld r5,#SIZEOF a478
+  ld r5,#SIZEOF a479
+  ld r5,#SIZEOF a480
+  ld r5,#SIZEOF a481
+  ld r5,#SIZEOF a482
+  ld r5,#SIZEOF a483
+  ld r5,#SIZEOF a484
+  ld r5,#SIZEOF a485
+  ld r5,#SIZEOF a486
+  ld r5,#SIZEOF a487
+  ld r5,#SIZEOF a488
+  ld r5,#SIZEOF a489
+  ld r5,#SIZEOF a490
+  ld r5,#SIZEOF a491
+  ld r5,#SIZEOF a492
+  ld r5,#SIZEOF a493
+  ld r5,#SIZEOF a494
+  ld r5,#SIZEOF a495
+  ld r5,#SIZEOF a496
+  ld r5,#SIZEOF a497
+  ld r5,#SIZEOF a498
+  ld r5,#SIZEOF a499
+  ld r5,#SIZEOF a500
+  ld r5,#SIZEOF a501
+  ld r5,#SIZEOF a502
+  ld r5,#SIZEOF a503
+  ld r5,#SIZEOF a504
+  ld r5,#SIZEOF a505
+  ld r5,#SIZEOF a506
+  ld r5,#SIZEOF a507
+  ld r5,#SIZEOF a508
+  ld r5,#SIZEOF a509
+  ld r5,#SIZEOF a510
+  ld r5,#SIZEOF a511
+  ld r5,#SIZEOF a512
+  ld r5,#SIZEOF a513
+  ld r5,#SIZEOF a514
+  ld r5,#SIZEOF a515
+  ld r5,#SIZEOF a516
+  ld r5,#SIZEOF a517
+  ld r5,#SIZEOF a518
+  ld r5,#SIZEOF a519
+  ld r5,#SIZEOF a520
+  ld r5,#SIZEOF a521
+  ld r5,#SIZEOF a522
+  ld r5,#SIZEOF a523
+  ld r5,#SIZEOF a524
+  ld r5,#SIZEOF a525
+  ld r5,#SIZEOF a526
+  ld r5,#SIZEOF a527
+  ld r5,#SIZEOF a528
+  ld r5,#SIZEOF a529
+  ld r5,#SIZEOF a530
+  ld r5,#SIZEOF a531
+  ld r5,#SIZEOF a532
+  ld r5,#SIZEOF a533
+  ld r5,#SIZEOF a534
+  ld r5,#SIZEOF a535
+  ld r5,#SIZEOF a536
+  ld r5,#SIZEOF a537
+  ld r5,#SIZEOF a538
+  ld r5,#SIZEOF a539
+  ld r5,#SIZEOF a540
+  ld r5,#SIZEOF a541
+  ld r5,#SIZEOF a542
+  ld r5,#SIZEOF a543
+  ld r5,#SIZEOF a544
+  ld r5,#SIZEOF a545
+  ld r5,#SIZEOF a546
+  ld r5,#SIZEOF a547
+  ld r5,#SIZEOF a548
+  ld r5,#SIZEOF a549
+  ld r5,#SIZEOF a550
+  ld r5,#SIZEOF a551
+  ld r5,#SIZEOF a552
+  ld r5,#SIZEOF a553
+  ld r5,#SIZEOF a554
+  ld r5,#SIZEOF a555
+  ld r5,#SIZEOF a556
+  ld r5,#SIZEOF a557
+  ld r5,#SIZEOF a558
+  ld r5,#SIZEOF a559
+  ld r5,#SIZEOF a560
+  ld r5,#SIZEOF a561
+  ld r5,#SIZEOF a562
+  ld r5,#SIZEOF a563
+  ld r5,#SIZEOF a564
+  ld r5,#SIZEOF a565
+  ld r5,#SIZEOF a566
+  ld r5,#SIZEOF a567
+  ld r5,#SIZEOF a568
+  ld r5,#SIZEOF a569
+  ld r5,#SIZEOF a570
+  ld r5,#SIZEOF a571
+  ld r5,#SIZEOF a572
+  ld r5,#SIZEOF a573
+  ld r5,#SIZEOF a574
+  ld r5,#SIZEOF a575
+  ld r5,#SIZEOF a576
+  ld r5,#SIZEOF a577
+  ld r5,#SIZEOF a578
+  ld r5,#SIZEOF a579
+  ld r5,#SIZEOF a580
+  ld r5,#SIZEOF a581
+  ld r5,#SIZEOF a582
+  ld r5,#SIZEOF a583
+  ld r5,#SIZEOF a584
+  ld r5,#SIZEOF a585
+  ld r5,#SIZEOF a586
+  ld r5,#SIZEOF a587
+  ld r5,#SIZEOF a588
+  ld r5,#SIZEOF a589
+  ld r5,#SIZEOF a590
+  ld r5,#SIZEOF a591
+  ld r5,#SIZEOF a592
+  ld r5,#SIZEOF a593
+  ld r5,#SIZEOF a594
+  ld r5,#SIZEOF a595
+  ld r5,#SIZEOF a596
+  ld r5,#SIZEOF a597
+  ld r5,#SIZEOF a598
+  ld r5,#SIZEOF a599
+  ld r5,#SIZEOF a600
+  ld r5,#SIZEOF a601
+  ld r5,#SIZEOF a602
+  ld r5,#SIZEOF a603
+  ld r5,#SIZEOF a604
+  ld r5,#SIZEOF a605
+  ld r5,#SIZEOF a606
+  ld r5,#SIZEOF a607
+  ld r5,#SIZEOF a608
+  ld r5,#SIZEOF a609
+  ld r5,#SIZEOF a610
+  ld r5,#SIZEOF a611
+  ld r5,#SIZEOF a612
+  ld r5,#SIZEOF a613
+  ld r5,#SIZEOF a614
+  ld r5,#SIZEOF a615
+  ld r5,#SIZEOF a616
+  ld r5,#SIZEOF a617
+  ld r5,#SIZEOF a618
+  ld r5,#SIZEOF a619
+  ld r5,#SIZEOF a620
+  ld r5,#SIZEOF a621
+  ld r5,#SIZEOF a622
+  ld r5,#SIZEOF a623
+  ld r5,#SIZEOF a624
+fwd:
+  ret
+END tproc
+GLOBAL
+  dZ WORD
+END t

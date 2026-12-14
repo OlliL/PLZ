@@ -1,0 +1,6 @@
+  15   var1 RECORD [r REC z BYTE]
+             **** ERROR      42
+  15   var1 RECORD [r REC z BYTE]
+             **** ERROR      62
+
+   2 errors

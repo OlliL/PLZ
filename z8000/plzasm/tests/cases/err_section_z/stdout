@@ -1,0 +1,18 @@
+  17   $SECTION wv
+             **** ERROR      99
+  17   $SECTION wv
+             **** ERROR      91
+  18   $SECTION ext
+             **** ERROR      99
+  18   $SECTION ext
+             **** ERROR      91
+  19   $SECTION K
+             **** ERROR      99
+  19   $SECTION K
+             **** ERROR      91
+  20   $SECTION tproc
+             **** ERROR      99
+  20   $SECTION tproc
+             **** ERROR      91
+
+   8 errors

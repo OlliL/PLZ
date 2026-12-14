@@ -1,0 +1,98 @@
+t MODULE
+$SEGMENTED
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	lab:
+	jr f,lab
+	jr lt,lab
+	jr le,lab
+	jr ule,lab
+	jr ov,lab
+	jr pe,lab
+	jr mi,lab
+	jr eq,lab
+	jr z,lab
+	jr c,lab
+	jr ult,lab
+	jr t,lab
+	jr ge,lab
+	jr gt,lab
+	jr ugt,lab
+	jr nov,lab
+	jr po,lab
+	jr pl,lab
+	jr ne,lab
+	jr nz,lab
+	jr nc,lab
+	jr uge,lab
+	jpr f,lab
+	jpr lt,lab
+	jpr le,lab
+	jpr ule,lab
+	jpr ov,lab
+	jpr pe,lab
+	jpr mi,lab
+	jpr eq,lab
+	jpr z,lab
+	jpr c,lab
+	jpr ult,lab
+	jpr t,lab
+	jpr ge,lab
+	jpr gt,lab
+	jpr ugt,lab
+	jpr nov,lab
+	jpr po,lab
+	jpr pl,lab
+	jpr ne,lab
+	jpr nz,lab
+	jpr nc,lab
+	jpr uge,lab
+	jp f,lab
+	jp lt,lab
+	jp le,lab
+	jp ule,lab
+	jp ov,lab
+	jp pe,lab
+	jp mi,lab
+	jp eq,lab
+	jp z,lab
+	jp c,lab
+	jp ult,lab
+	jp t,lab
+	jp ge,lab
+	jp gt,lab
+	jp ugt,lab
+	jp nov,lab
+	jp po,lab
+	jp pl,lab
+	jp ne,lab
+	jp nz,lab
+	jp nc,lab
+	jp uge,lab
+	jp f,@rr4
+	jp lt,@rr4
+	jp le,@rr4
+	jp ule,@rr4
+	jp ov,@rr4
+	jp pe,@rr4
+	jp mi,@rr4
+	jp eq,@rr4
+	jp z,@rr4
+	jp c,@rr4
+	jp ult,@rr4
+	jp t,@rr4
+	jp ge,@rr4
+	jp gt,@rr4
+	jp ugt,@rr4
+	jp nov,@rr4
+	jp po,@rr4
+	jp pl,@rr4
+	jp ne,@rr4
+	jp nz,@rr4
+	jp nc,@rr4
+	jp uge,@rr4
+	call lab
+	ret
+END tproc
+END t

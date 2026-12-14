@@ -1,0 +1,10 @@
+  17   var1 ARRAY [* WORD] := 'ab'
+             **** ERROR     141
+  17   var1 ARRAY [* WORD] := 'ab'
+             **** ERROR     100
+  17   var1 ARRAY [* WORD] := 'ab'
+             **** ERROR      70
+  20   ld r5,var1[1]
+             **** ERROR      62
+
+   4 errors

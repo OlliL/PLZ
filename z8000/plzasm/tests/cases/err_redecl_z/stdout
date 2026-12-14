@@ -1,0 +1,10 @@
+  13   wv WORD
+             **** ERROR      99
+  14   arr BYTE
+             **** ERROR      99
+  16   REC WORD
+             **** ERROR      62
+  19   K WORD
+             **** ERROR      99
+
+   4 errors

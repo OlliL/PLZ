@@ -1,0 +1,6 @@
+  17   var1 var2 var3 LONG := [1 ...]
+             **** ERROR      70
+  20   ldl rr4,var2
+             **** ERROR      62
+
+   2 errors

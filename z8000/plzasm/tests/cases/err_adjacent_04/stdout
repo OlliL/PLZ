@@ -1,0 +1,6 @@
+  16   ld r5,#1 ^
+             **** ERROR      11
+  16   ld r5,#1 ^
+             **** ERROR      91
+
+   2 errors

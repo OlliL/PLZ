@@ -1,0 +1,16 @@
+  16   ld r5,#SIZEOF 5
+             **** ERROR     101
+  17   ld r5,#SIZEOF wv
+             **** ERROR     101
+  18   ld r5,#SIZEOF [
+             **** ERROR     101
+  19   ld r5,#SIZEOF ]
+             **** ERROR     101
+  21   ld r5,#SIZEOF K
+             **** ERROR     101
+  21   ld r5,#SIZEOF K
+             **** ERROR      91
+  22   ld r5,#SIZEOF ext
+             **** ERROR     101
+
+   7 errors

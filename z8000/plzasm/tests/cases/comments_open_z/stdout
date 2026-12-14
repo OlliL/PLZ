@@ -1,0 +1,8 @@
+  16   nop
+             **** ERROR     199
+  16   nop
+             **** ERROR      90
+  20 END t
+             **** ERROR       5
+
+   3 errors

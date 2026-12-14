@@ -1,0 +1,5 @@
+-u
+-z
+-o
+nodir/t.o
+t.s

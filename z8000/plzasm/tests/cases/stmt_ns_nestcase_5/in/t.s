@@ -1,0 +1,22 @@
+t MODULE
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	IF r1
+	CASE 0 THEN
+	IF r2
+	CASE 1 THEN
+	IF r3
+	CASE 2 THEN
+	IF r4
+	CASE 3 THEN
+	IF r5
+	CASE 4 THEN
+	nop
+	FI
+	FI
+	FI
+	FI
+	FI
+END tproc
+END t

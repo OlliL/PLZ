@@ -1,0 +1,6 @@
+  15   var1 ARRAY [4 WORD] := [7 ...]
+             **** ERROR      42
+  15   var1 ARRAY [4 WORD] := [7 ...]
+             **** ERROR      62
+
+   2 errors

@@ -1,0 +1,18 @@
+t MODULE
+CONSTANT
+K := 7
+GLOBAL
+tproc PROCEDURE
+ENTRY
+	IF rl5
+	CASE 0 THEN
+	  inc r3,#1
+	CASE 1000 2000 %FFFF THEN
+	  nop
+	CASE K K+1 THEN
+	  nop
+	ELSE
+	  dec r3
+	FI
+END tproc
+END t

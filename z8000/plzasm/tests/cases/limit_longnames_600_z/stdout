@@ -1,0 +1,9 @@
+Symbol Table Overflow
+ 369   nm356xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx WORD
+             **** ERROR     231
+ 619 END t
+             **** ERROR      60
+ 619 END t
+             **** ERROR       5
+
+   3 errors

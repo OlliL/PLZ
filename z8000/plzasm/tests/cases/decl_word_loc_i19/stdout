@@ -1,0 +1,8 @@
+  17   var1 WORD := ?
+             **** ERROR     112
+  17   var1 WORD := ?
+             **** ERROR      70
+  20   ld r5,var1
+             **** ERROR      62
+
+   3 errors

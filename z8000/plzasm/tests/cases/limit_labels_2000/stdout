@@ -1,0 +1,13 @@
+Symbol Table Overflow
+1707   lb1691: nop
+             **** ERROR     241
+1707   lb1691: nop
+             **** ERROR     231
+2019 END t
+             **** ERROR      91
+2019 END t
+             **** ERROR      90
+2019 END t
+             **** ERROR       5
+
+   5 errors

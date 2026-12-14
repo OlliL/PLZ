@@ -1,0 +1,4 @@
+  16   ld r5,arr[
+             **** ERROR     114
+
+   1 error 

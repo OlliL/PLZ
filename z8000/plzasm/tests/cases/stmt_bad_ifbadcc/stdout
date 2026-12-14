@@ -1,0 +1,8 @@
+   5 	IF q THEN
+             **** ERROR      90
+   5 	IF q THEN
+             **** ERROR      91
+   6 	FI
+             **** ERROR      91
+
+   3 errors

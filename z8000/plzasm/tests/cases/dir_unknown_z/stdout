@@ -1,0 +1,10 @@
+   9 	$FOO
+             **** ERROR     100
+   9 	$FOO
+             **** ERROR      91
+  10 	$
+             **** ERROR      91
+  13 	$REL fwd
+             **** ERROR      91
+
+   4 errors

@@ -1,0 +1,4 @@
+  17   var1 SHORT_INTEGER := 256
+             **** ERROR     120
+
+   1 error 
