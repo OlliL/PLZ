@@ -15,6 +15,7 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0000                  9  ENTRY
 0000 6101  0000      10   ld r1,x_g
 0004                 11  END x_p
+             **** ERROR  255/0000
                      12  x_s PROCEDURE
                      13  LOCAL
 0006                 14   x_g BYTE
@@ -23,5 +24,5 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0008                 17  END x_s
                      18 END pm
 
-   1 error 
+   2 errors
 Assembly complete

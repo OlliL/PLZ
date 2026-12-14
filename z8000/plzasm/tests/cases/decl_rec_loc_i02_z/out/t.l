@@ -29,7 +29,11 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0000 6105  0004'     20   ld r5,var1.w
 0004 9E08            21   ret
 0006                 22 END tproc
+             **** ERROR  255/0000
+             **** ERROR  255/0000
+             **** ERROR  255/0000
+             **** ERROR  255/0000
                      23 END t
 
-   4 errors
+   8 errors
 Assembly complete

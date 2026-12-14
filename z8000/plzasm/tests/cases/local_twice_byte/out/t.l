@@ -12,7 +12,8 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
              **** ERROR   99
 0000                  7  ENTRY
 0000                  8  END x_p
+             **** ERROR  255/0000
                       9 END pm
 
-   1 error 
+   2 errors
 Assembly complete

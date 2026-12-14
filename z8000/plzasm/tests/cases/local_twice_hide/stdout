@@ -1,4 +1,6 @@
    8   x_q WORD
              **** ERROR      99
+  12  END x_p
+             **** ERROR     255/      0
 
-   1 error 
+   2 errors

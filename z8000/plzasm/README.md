@@ -71,7 +71,7 @@ copy of the original with the same fixes.
 | `IF reg` whose first line is no CASE jumps to a label never made: its address from unset memory, error 50 | the labels made as for a CASE: the jump goes to the end of the IF |
 | the overlay loader names the code file (/lib/as2) also when the data file (/lib/as2d) is missing or wrong | the file that failed (here only reached through a bad name in the table of the loader) |
 | getmem gives the whole data space up to %F000 at its first call (its test is the wrong way round): the stack keeps 4 KiB, IF .. CASE nested 20 deep or very long tokens end in "Memory fault" | blocks of %2000 as needed (this program has no such stack limit anyway) |
-| a name declared again in a LOCAL block: in a later declaration (`LOCAL x BYTE  x WORD`) pass 1 never ends (the copy of the block is linked to itself); in one declaration, or a field name declared already, error 99 and one error 255 per name at the END of the procedure | error 99 only |
+| a name declared again in a LOCAL block: in a later declaration (`LOCAL x BYTE  x WORD`) pass 1 never ends (the copy of the block is linked to itself) | taken as a name defined before: error 99 (and error 255 at the END, as the original gives it for a name defined before) |
 
 Measured on the way (the original under the Z8000 emulator):
 

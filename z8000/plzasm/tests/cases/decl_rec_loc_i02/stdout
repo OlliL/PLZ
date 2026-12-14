@@ -6,5 +6,13 @@
              **** ERROR     255/      0
   17   var1 RECORD [a b BYTE w WORD l LONG] := [1]
              **** ERROR     255/      0
+  22 END tproc
+             **** ERROR     255/      0
+  22 END tproc
+             **** ERROR     255/      0
+  22 END tproc
+             **** ERROR     255/      0
+  22 END tproc
+             **** ERROR     255/      0
 
-   4 errors
+   8 errors
