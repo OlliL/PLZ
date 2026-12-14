@@ -28,7 +28,8 @@ carries its name, so the tools for several processors can be installed side by s
 
 - [doc/plz.md](doc/plz.md): the kernel the members share: lexical rules, modules and declaration classes, constants,
   types, variables and initial values, procedures, IF, CASE, DO, EXIT, REPEAT.
-- doc/plzasm.md (to come): PLZ/ASM for the Z8000.
+- [doc/plzasm.md](doc/plzasm.md): PLZ/ASM for the Z8000: statements, operands, expressions, sections and directives,
+  the instructions.
 - doc/plzsys.md (to come): PLZ/SYS.
 
 ## Building
