@@ -1,17 +1,21 @@
 # z8000/plzasm: plzasmz8000
 
-PLZ/ASM for the Z8000: the assembler of WEGA, `/bin/as` (plzasm 1.6) with its pass 2 (`/lib/as2` for a.out, `/lib/asz2`
-for zobj), as one host program.
+The PLZ/ASM assembler for the Z8000 (Z8001 segmented, Z8002 non-segmented): a source file into an s.out object (the
+input of `plzld`) or, with `-z`, a Zilog object; on request a listing and the intermediate file.
+
+Its language and its output are those of plzasm 1.6, the PLZ/ASM assembler of ZEUS in the version of WEGA (P8000):
+for the same source it writes the same object, listing and messages, except where a bug of that program is fixed
+(below). This keeps it usable as a cross assembler for the PLZ/ASM sources of that system.
 
 ## Command line
 
-As the original (WEGA Dienstprogramme Band A, part 5): the source file first, then the options.
+The source file first, then the options (described in WEGA Dienstprogramme Band A, part 5, for plzasm 1.6).
 
     plzasmz8000 file.s [-d string] [-f] [-i] [-l] [-o file] [-p] [-r] [-u] [-v] [-z] [-^]
 
 ## Source
 
-Ported from the reconstructed sources of the P8000 project (`WEGA/src/cmd/plz/asm`, byte-identical to the originals);
+The C code is ported from the reconstructed sources of the P8000 project (`WEGA/src/cmd/plz/asm`, byte-identical to the originals);
 the modules keep the names of the original modules (those of u8as, the U881 assembler built by Zilog from the same
 sources), the procedures their names. The overlays of the original (pass 1 in `/bin/as`, pass 2 in `/lib/as2`,
 `/lib/asz2` and their data files) become one program; the intermediate file between the passes is kept, since it is
@@ -45,8 +49,8 @@ Rules of the port:
 
 ## Bugs of the original fixed here
 
-The same fixes as the shipped build of the P8000 project (its step 3.5 of increment 170); the tests expect the fixed
-result.
+Each fix is code of its own, without a switch back; the tests expect the fixed result. The P8000 project builds its
+copy of the original with the same fixes.
 
 | Bug of the original | Fixed |
 |---|---|
