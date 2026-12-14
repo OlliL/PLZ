@@ -502,30 +502,78 @@ source, `r` a counting register, `cc` a condition code. Instructions marked † 
 | RESFLG | flags | Clear the flags named. |
 | SETFLG | flags | Set the flags named. |
 
-### 7.10 The extended processing unit (EPU, option -f)
+### 7.10 The floating point unit (EPU, option -f)
 
-With `-f` the assembler accepts the instructions of the Z8070 floating point unit (on WEGA carried out by the
-kernel's emulator when no EPU is present). Their registers are `F0` … `F7`; a memory operand is addressed `@Rn`
-(segmented `@RRn`), a CPU register operand `Rn`. The repository has no Zilog description of the EPU: the operand
-forms below are those plzasmz8000 accepts; the actions are read from the names and were not checked one by one.
+With `-f` the assembler accepts the instructions of the Z8070 floating point unit, an *extended processing unit*
+(EPU) of the Z8000. When the system has no Z8070, the CPU traps on them and software carries them out; on WEGA the
+kernel's floating point emulator does. The source of this section is Zilog's description of the Z8070 and of its
+software emulation package (*1983/84 Components Data Book*, pp. 665 and 831–837); the operand forms are those
+plzasmz8000 accepts.
 
-| Mnemonics | Operand forms | Action |
+The unit has eight 80-bit registers `F0` … `F7`, holding numbers in the extended (80-bit) format in which it computes.
+An instruction `Fxxx` takes an extended source, `FxxxS` a single (32-bit) and `FxxxD` a double (64-bit) precision one;
+the source may be an F register, a CPU register (`Rn`, `RRn`, `RQn`) or memory (`@Rn`, segmented `@RRn`), the
+destination is an F register unless the table says otherwise.
+
+| Mnemonics | Operands | Action |
 |---|---|---|
-| FADD FSUB FMUL FDIV | f,f f,r f,@r | Add, subtract, multiply, divide (extended operands). |
-| FADDS FSUBS FMULS FDIVS, FADDD FSUBD FMULD FDIVD | f,r f,@r | The same with a single (S) or double (D) precision source. |
-| FABS FNEG FSQR FINT FNORM (also with S, D) | f,f f,r f,@r | Absolute value, negation, square root, round to an integer value, normalize. |
-| FCP FCPX (also with S, D) | f,f f,r f,@r | Compare (FCPX also signals unordered operands). |
-| FCPF FCPFX | f,f | Compare two EPU registers (flag form). |
-| FCPZ FCPZX | f | Compare an EPU register with zero. |
-| FLD FLDS FLDD | f,f f,r r,f f,@r @r,f | Load or store in extended, single or double precision. |
-| FLDBCD | f,r r,f f,@r @r,f | Load or store a packed BCD value. |
-| FLDIL FLDIQ | f,@r @r,f | Load or store a long (quad) integer. |
-| FLDTL FLDTQ | f,@r @r,f | Store a long (quad) integer, truncated. |
-| FLDM FLDCTL FLDCTLB | | Load or store several registers, a control register. |
-| FCLR | f | Set an EPU register to zero. |
-| FEXM | f | Examine an EPU register (its class into the flags). |
-| FREMSTEP | f,f | One step of a partial remainder. |
-| FSETFLG FRESFLG FSETMODE FSETTRAP FRESTRAP | | Set or clear the EPU flags, the mode, the traps. |
+| FADD FADDS FADDD | dst,src | dst := dst + src. |
+| FSUB FSUBS FSUBD | dst,src | dst := dst − src. |
+| FMUL FMULS FMULD | dst,src | dst := dst × src. |
+| FDIV FDIVS FDIVD | dst,src | dst := dst / src. |
+| FSQR FSQRS FSQRD | dst,src | dst := the square root of src. |
+| FREMSTEP | dst,src | One step of the remainder dst REM src (both F); a flag in the CPU's FCW tells whether more steps are needed. |
+| FABS FABSS FABSD | dst,src | dst := the absolute value of src. |
+| FNEG FNEGS FNEGD | dst,src | dst := −src. |
+| FINT FINTS FINTD | dst,src | dst := src rounded to an integer, kept in floating point. |
+| FCLR | dst | dst := +0. |
+| FLD FLDS FLDD | dst,src | Load an F register, or store one into a CPU register or memory (with conversion to single or double). |
+| FLDBCD | dst,src | Load a decimal integer (80-bit BCD) converting it to floating point, or store an F register as BCD. |
+| FLDIL FLDIQ | dst,src | Load a binary long (quad) integer converting it to floating point, or store an F register as such an integer (rounded by the rounding mode). |
+| FLDTL FLDTQ | dst,src | Store an F register as a long (quad) integer, truncated. |
+| FLDM | dst,src,n | Load or store n F registers. |
+| FCP FCPS FCPD | dst,src | Compare dst with src; set the unit's compare flags. |
+| FCPX FCPXS FCPXD | dst,src | As FCP, and raise the invalid exception when the operands are unordered (a NaN). |
+| FCPF | dst,src | Compare two F registers and put the result into the flags of the CPU's FCW. |
+| FCPFX | dst,src | As FCPF, raising the invalid exception when unordered. |
+| FCPZ | dst | Compare an F register with 0 and put the result into the CPU's flags. |
+| FCPZX | dst | As FCPZ, raising the invalid exception when unordered. |
+| FLDCTL | dst,src | Load a control or status register of the unit from a CPU register or memory, or store it. |
+| FLDCTLB | dst | Load the compare flags into the flags of the CPU's FCW. |
+| FSETFLG FRESFLG | flags | Set (clear) the named exception flags. |
+| FSETTRAP FRESTRAP | traps | Enable (disable) the traps of the named exceptions. |
+| FSETMODE | modes | Set the arithmetic modes. |
+| FNORM FNORMS FNORMD | dst,src | Normalize src into dst (read from the name; not in Zilog's tables). |
+| FEXM | dst | Examine an F register (read from the name; not in Zilog's tables). |
+
+Further names the assembler knows for these instructions:
+
+- control and status registers (FLDCTL): `FFLAGS` (the flags), `USER` (the user control register: modes and trap
+  enables), `PC1` (the address of the instruction that trapped), `FOP1`, `FOP2` (the operand registers of the
+  emulator); the assembler also knows `PC2`, `SCON` and the register pairs `FF0`, `FF2`, `FF4`, `FF6`, which the data
+  book does not describe;
+- exceptions (FSETFLG, FSETTRAP, …): `INV` invalid, `FOV` overflow, `UN` underflow, `DZ` division by zero, `INX`
+  inexact result, `DE` denormalized operand, `NAN` signalling NaN, `IX` integer overflow; the assembler also knows
+  `INVFLG`, `OUFLG`, `INTFLG`, `SYSFLG`, `CMPFLG`, `TRAPS`, which the data book does not describe;
+- modes (FSETMODE): rounding `RN` (to nearest), `RZ` (toward zero), `RP` (toward +infinity), `RM` (toward
+  −infinity); infinity `AFF` (affine) or `PROJ` (projective); `SGL` and `DBL`, which name single and double
+  precision;
+- condition codes for the result of FCPF, FCPZ and FLDCTLB in the CPU's flags, usable with JP, JR, IF:
+
+| Code | Same as | True when |
+|---|---|---|
+| `FEQ` | EQ | equal |
+| `FNEU` | NE | not equal or unordered |
+| `FLT` | ULT | less than |
+| `FLE` | ULE | less than or equal |
+| `FGT` | GT | greater than |
+| `FGE` | GE | greater than or equal |
+| `FLU` | LT | less than or unordered |
+| `FLEU` | LE | less, equal or unordered |
+| `FGU` | UGT | greater than or unordered |
+| `FGEU` | UGE | greater, equal or unordered |
+| `FORD` | NOV | ordered |
+| `FUN` | OV | unordered |
 
 ## 8. Differences from the Zilog manual
 
