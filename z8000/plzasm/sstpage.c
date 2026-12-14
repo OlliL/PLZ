@@ -2,10 +2,10 @@
  * sstpage.c: sstpage.s of /bin/as (PLZ/ASM): the memory of as by brk (getmem; stpage: the block getmem gave becomes
  * the current one); the names are those of u8as.
  *
- * getmem means to give blocks of %2000 up to %F000, but its test is the wrong way round (`cp r5,#%F000; jr c`): as
- * long as curtop + %2000 lies below %F000 it gives all the rest up to %F000 at once (and nothing after), so from _end
- * (0x7106) the first call gives %7EFA bytes, every later one none (measured: brk(%F000), length %7EFA). The memory
- * is the data space of dmem; brk itself has nothing to do here.
+ * getmem gives blocks of %2000 while they end below %F000, then the rest up to %F000, then none. The original's
+ * test is the wrong way round (`cp r5,#%F000; jr c`): it gave all the rest from _end (0x7106, %7EFA bytes) at the
+ * first call, so its stack kept only the 4 KiB above %F000. The memory is the data space of dmem; brk itself has
+ * nothing to do here.
  */
 #include "plzasm.h"
 
@@ -22,7 +22,7 @@ void getmem(void)
 	if (r5 == 0)
 		return;
 	chunk1 = r5;
-	if ((LONG)r5 + 0x2000 > 0xFFFF || (WORD)(r5 + 0x2000) < 0xF000) {
+	if ((LONG)r5 + 0x2000 > 0xFFFF || (WORD)(r5 + 0x2000) >= 0xF000) {
 		chlen1 = (WORD)(0xF000 - curtop);
 		curtop = 0;
 	} else {

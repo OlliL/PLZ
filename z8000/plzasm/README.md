@@ -65,6 +65,7 @@ result.
 | the shifts: a count of 0 gives 0 in pass 1; a long count runs bit by bit (%FFFFFFFF: hours); 31 meets the wrong division below; SHR by 32 or more leaves x unchanged | logical over 32 bits: x for 0, 0 for 32 or more, at once |
 | the LONG division by 2^31 or more (plzcg jumps into the middle of an instruction): a / b is a for a < b | the quotient 1 or 0, the rest a - b or a; a / 0 = a and a MOD 0 = 0 kept |
 | `IF reg` whose first line is no CASE jumps to a label never made: its address from unset memory, error 50 | the labels made as for a CASE: the jump goes to the end of the IF |
+| getmem gives the whole data space up to %F000 at its first call (its test is the wrong way round): the stack keeps 4 KiB, IF .. CASE nested 20 deep or very long tokens end in "Memory fault" | blocks of %2000 as needed (this program has no such stack limit anyway) |
 
 Measured on the way (the original under the Z8000 emulator):
 
@@ -74,7 +75,6 @@ Measured on the way (the original under the Z8000 emulator):
 - plzcg compiles an INTEGER divided by 2 as `sra`, rounded down (the distance of a jump, ofile.c: half);
 - the command line of zdriver.p is cut at 100 characters, the name of the program counted: this program counts it
   as `as`, the name the original is called by;
-- getmem gives the whole rest up to %F000 at the first call (%7EFA bytes from _end; its test is the wrong way round);
 - DIVL by 0 leaves the registers as they are: a / 0 is a, a MOD 0 is 0 (kept, longmath.c).
 
 ## Tests
@@ -82,17 +82,11 @@ Measured on the way (the original under the Z8000 emulator):
 `make check` runs plzasmz8000 on every case of tests/cases and compares stdout, the exit status and the files
 afterwards; the format of a case: tests/README.md.
 
-## Open
-
-- **The stack of the original.** getmem takes the data space up to %F000, so the stack of /bin/as has the 4 KiB
-  above it: a deep recursion (IF .. CASE nested 20 deep, an expression in 60 parentheses) ends in "Memory fault"
-  (status 139) there. This program does not count its stack yet (the corpus: stmt_*_nestcase_*, err_longtok*).
-
 ## State
 
 | Part | State |
 |---|---|
 | the resident part: zdriver, plzio, unixio, sstpage, soverlay, fio, cmdline, cmdio, longmath, cpu, main, the data of version, pst, tables | ported; the command line and its errors as the original (missing source, bad option, long names, -d, -o, -v) |
-| pass 1 (p1main .. end.one) | ported; the intermediate file (-i) of 1694 of the 1707 cases of the corpus (without the -z variants) byte-identical (2026-12-14); open: below |
+| pass 1 (p1main .. end.one) | ported; the intermediate file (-i) of 1694 of the 1707 cases of the corpus (without the -z variants) byte-identical (2026-12-14) |
 | pass 2 (p2main .. end.two, a.out and zobj) | ported |
-| the whole program | 2026-12-14: every case of the corpus compare/as (3269 with the -z variants, the state of that day) gives the object, the listing, stdout, stderr and the status of the original, but the stack overflows and the endless loop (Open) |
+| the whole program | 2026-12-14: `make check` 4058 of 4058 cases (gcc and clang): the result of the original with its bugs fixed (above) |
