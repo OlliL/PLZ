@@ -63,67 +63,56 @@ LOC    OBJ CODE    STMT SOURCE STATEMENT
 0000                 58     __pow10 procedure
                      59       entry
 0000 ABF3            60 	dec	r15,#4
-                     61 	fldctl	@rr14,fflags
-             **** ERROR   91
-                     62 	fsetmode	rn
-             **** ERROR   91
-0002 1402  3F80      63 	ldl	rr2,#%3f800000
-0006 0000  
-0008 0B07  1388      64 	cp	r7,#%1388
-000C E703            65 	jr	c,L1
-000E A52E            66 	set	r2,#14
-                     67 	flds	f0,r2
-             **** ERROR   91
-0010 A9F3            68 	inc	r15,#4
-0012 9E08            69 	ret
+0002 0FEC  C401      61 	fldctl	@rr14,fflags
+0006 8E04  C640      62 	fsetmode	rn
+000A 1402  3F80      63 	ldl	rr2,#%3f800000
+000E 0000  
+0010 0B07  1388      64 	cp	r7,#%1388
+0014 E705            65 	jr	c,L1
+0016 A52E            66 	set	r2,#14
+0018 8F08  8201      67 	flds	f0,r2
+001C A9F3            68 	inc	r15,#4
+001E 9E08            69 	ret
                      70 L1:
-                     71 	flds	f0,r2
-             **** ERROR   91
-0014 0B07  001B      72 	cp	r7,#%001b
-0018 E20A            73 	jr	le,L4
-001A 7602  8100'     74 	lda	rr2,MAP
-001E 0000' 
-0020 BD18            75 	ldk	r1,#8
+0020 8F08  8201      71 	flds	f0,r2
+0024 0B07  001B      72 	cp	r7,#%001b
+0028 E20C            73 	jr	le,L4
+002A 7602  8100'     74 	lda	rr2,MAP
+002E 0000' 
+0030 BD18            75 	ldk	r1,#8
                      76 L2:
-0022 9720            77 	pop	r0,@rr2
-0024 8B07            78 	cp	r7,r0
-0026 E701            79 	jr	ult,L3
-                     80 	fmul	f0,@rr2
-             **** ERROR   91
-0028 8307            81 	sub	r7,r0
+0032 9720            77 	pop	r0,@rr2
+0034 8B07            78 	cp	r7,r0
+0036 E703            79 	jr	ult,L3
+0038 0F24  40B4      80 	fmul	f0,@rr2
+003C 8307            81 	sub	r7,r0
                      82 L3:
-002A A939            83 	inc	r3,#10
-002C F186            84 	djnz	r1,L2
+003E A939            83 	inc	r3,#10
+0040 F188            84 	djnz	r1,L2
                      85 L4:
-002E 1402  3F80      86 	ldl	rr2,#%3f800000
-0032 0000  
-                     87 	flds	f1,r2
-             **** ERROR   91
-0034 2102  4120      88 	ld	r2,#%4120
-                     89 	flds	f2,r2
-             **** ERROR   91
-0038 8577            90 	or	r7,r7
-003A E605            91 	jr	eq,L7
+0042 1402  3F80      86 	ldl	rr2,#%3f800000
+0046 0000  
+0048 8F18  8201      87 	flds	f1,r2
+004C 2102  4120      88 	ld	r2,#%4120
+0050 8F28  8201      89 	flds	f2,r2
+0054 8577            90 	or	r7,r7
+0056 E609            91 	jr	eq,L7
                      92 L5:
-003C A770            93 	bit	r7,#0
-003E E600            94 	jr	eq,L6
-                     95 	fmul	f1,f2
-             **** ERROR   91
+0058 A770            93 	bit	r7,#0
+005A E602            94 	jr	eq,L6
+005C 8E14  42B0      95 	fmul	f1,f2
                      96 L6:
-                     97 	fmul	f2,f2
-             **** ERROR   91
-0040 A370            98 	res	r7,#0
-0042 B374            99 	rr	r7
-0044 EEFB           100 	jr	ne,L5
+0060 8E24  42B0      97 	fmul	f2,f2
+0064 A370            98 	res	r7,#0
+0066 B374            99 	rr	r7
+0068 EEF7           100 	jr	ne,L5
                     101 L7:
-                    102 	fldctl	fflags,@rr14
-             **** ERROR   91
-0046 A9F3           103 	inc	r15,#4
-                    104 	fmul	f0,f1
-             **** ERROR   91
-0048 9E08           105 	ret
-004A                106     end __pow10
+006A 0FE4  C401     102 	fldctl	fflags,@rr14
+006E A9F3           103 	inc	r15,#4
+0070 8E04  41B0     104 	fmul	f0,f1
+0074 9E08           105 	ret
+0076                106     end __pow10
                     107 end pow10
 
-  11 errors
+   0 errors
 Assembly complete
