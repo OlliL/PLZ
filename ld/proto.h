@@ -56,3 +56,7 @@ void unlock_rlbuf(void);
 void limit_msg(void);
 int16_t unpack_run(char *src, char *dst);
 void cp8c(char *from, char *to);
+/* image.c (plzld) */
+int image_opt(int c, const char *arg);
+int image_wanted(void);
+int image_out(char *name);

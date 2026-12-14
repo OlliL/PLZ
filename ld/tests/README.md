@@ -24,4 +24,6 @@ of `out/` that is missing, or any other file, is a difference. Every file of `ba
 The expected results are those of the original program, `/bin/ld` of WEGA, on the cases of the corpus of the P8000
 project (github.com/OlliL/P8000, `WEGA/compare/ld`: fixed command lines and random ones), run under its Z8000
 emulator; `base/` was made there by the original tools (cc, ar, ranlib), `root/` holds files of the WEGA system.
-They are written by a tool of that project (`WEGA/host/tools/plzldcases.py`).
+They are written by a tool of that project (`WEGA/host/tools/plzldcases.py`). The cases `img_*` test the image of
+plzld (`-F`, `-W`, `-P`, `-Z`, `-D`), which the original does not have: their expected files are made by a model of
+those options in that tool from the load module the original wrote, not by plzld.

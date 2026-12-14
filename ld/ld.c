@@ -245,6 +245,18 @@ body:
 			case 'w':
 				wflag++;
 				break;
+			case 'F':	/* plzld: the image (image.c) */
+			case 'W':
+			case 'P':
+			case 'Z':
+				c++;
+				if (c >= argc)
+					error(2, "-%c: arg missing", ap[i]);
+				image_opt(ap[i], *p++);
+				break;
+			case 'D':
+				image_opt('D', 0);
+				break;
 			case 'N':
 				i++;
 				switch (ap[i]) {
@@ -271,6 +283,11 @@ test:
 		goto body;
 	if (rflag && secspec)
 		fprintf(stderr, "%s: warning, -r option overrides -t, -b\n", pname);
+	if (rflag && image_wanted()) {
+		fprintf(stderr, "%s: -F: not with -r\n", pname);
+		delarg = 4;
+		delexit();
+	}
 	endload(argc, argv);
 }
 
@@ -351,6 +368,10 @@ int16_t endload(int16_t argc, char **argv)
 				case 'o':
 				case 'u':
 				case 'v':
+				case 'F':	/* plzld: the options of the image with an argument */
+				case 'W':
+				case 'P':
+				case 'Z':
 					c++;
 					p++;
 					break;
@@ -1181,6 +1202,8 @@ test2:
 			delarg = 4;	/* the original does not test it */
 		ofilename = aoutnam;
 	}
+	if (!errlev && image_wanted() && image_out(ofilename))	/* plzld: the image instead of the load module */
+		errlev = 4;
 	delarg = errlev;
 	delexit();
 }
