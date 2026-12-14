@@ -1,5 +1,7 @@
 # PLZ: the common kernel of the language family
 
+*Deutsche Fassung: [plz.de.md](plz.de.md)*
+
 PLZ (Programming Language Zilog) is a family of languages Zilog designed for its microprocessors around 1978–1981.
 Every member shares one *kernel*: the way a program is written down (its lexical rules), the module and its
 declaration classes, constants, data types, variables with their initial values, procedures, and the structured
@@ -87,7 +89,7 @@ directives. In PLZ/ASM these are reserved in lower case too: a variable cannot b
             =>  '%(8)' oct_digit+              octal         (ASM only)
 
 `255`, `%FF`, `%ff`, `%(2)11111111` and `%(8)377` are the same value. A number has no sign; `-1` is the expression
-minus one (see 3.2).
+minus one (see 3.1).
 
 ### 2.5 Character sequences
 
@@ -104,7 +106,7 @@ A character sequence is written between single quotes: `'Hello'`. Inside it, `%`
 | `%hh` | the character with the hexadecimal code hh, e.g. `%1B` for ESC |
 
 A character sequence of one character is a number (its character code); how a sequence of two characters becomes a
-number, and where longer ones may stand, is told in 3.1 and 5.4.
+number, and where longer ones may stand, is told in 3.1 and 6.3.
 
 ### 2.6 Lists and the minus sign
 
@@ -118,8 +120,8 @@ element, use parentheses or a difference: `[4 (-2) 1]` or `[4 0-2 1]`. The same 
 A constant is a value known when the module is translated:
 
 - a number or a character sequence;
-- the name of a constant (3.3);
-- `SIZEOF` of a type or variable (5.6);
+- the name of a constant (3.2);
+- `SIZEOF` of a type or variable (6.5);
 - an expression combining constants with operators.
 
 The width and the operators of constant expressions belong to the member:
@@ -241,7 +243,7 @@ indices of a dimension of size n run from 0 to n−1.
 
 The elements lie in ascending memory in *row-major* order: the last index varies fastest (`[0 0] [0 1] … [0 7]
 [1 0] …`). The element type may be any type, including arrays and records. `ARRAY [8 8 BYTE]` and `ARRAY [8 ARRAY
-[8 BYTE]]` occupy the same storage but are written and initialized differently (5.4).
+[8 BYTE]]` occupy the same storage but are written and initialized differently (6.3).
 
 ### 5.3 Records
 

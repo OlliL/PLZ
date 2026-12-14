@@ -32,6 +32,8 @@ carries its name, so the tools for several processors can be installed side by s
   the instructions.
 - doc/plzsys.md (to come): PLZ/SYS.
 
+German versions beside them: [doc/plz.de.md](doc/plz.de.md), [doc/plzasm.de.md](doc/plzasm.de.md).
+
 ## Building
 
 You need a C99 compiler, make and a POSIX system.

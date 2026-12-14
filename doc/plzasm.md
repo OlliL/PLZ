@@ -1,5 +1,7 @@
 # PLZ/ASM for the Z8000
 
+*Deutsche Fassung: [plzasm.de.md](plzasm.de.md)*
+
 PLZ/ASM is the assembler member of the PLZ family: Z8000 machine instructions written inside the structure of the PLZ
 kernel (doc/plz.md), with its modules, declarations, procedures and structured statements. This document describes
 what PLZ/ASM adds to the kernel: the statements and operands of the processor, assembly-time expressions, the
@@ -140,7 +142,7 @@ reached by the indexed or based modes, `table(r3)`.
 
 ### 3.3 Condition codes
 
-JP, JR, CALL (no), RET, TCC and the kernel's IF take a condition code:
+JP, JR, RET, TCC and the kernel's IF take a condition code (CALL takes none):
 
 | Code | True when | | Code | True when |
 |---|---|---|---|---|
