@@ -1,0 +1,9 @@
+pm MODULE
+INTERNAL
+ x_p PROCEDURE
+ LOCAL
+  x_g BYTE
+  x_g WORD
+ ENTRY
+ END x_p
+END pm

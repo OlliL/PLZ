@@ -1,0 +1,27 @@
+
+
+plzasm    1.6                                  
+LOC    OBJ CODE    STMT SOURCE STATEMENT
+
+                      1 pm MODULE
+                      2 GLOBAL
+0000                  3  x_q WORD
+                      4 INTERNAL
+                      5  x_p PROCEDURE
+                      6  LOCAL
+0002                  7   x_g WORD
+0004                  8   x_g ARRAY [2 BYTE]
+             **** ERROR   99
+0000                  9  ENTRY
+0000 6101  0002'     10   ld r1,x_g
+0004                 11  END x_p
+                     12  x_s PROCEDURE
+                     13  LOCAL
+0006                 14   x_g BYTE
+0004                 15  ENTRY
+0004 6009  0006'     16   ldb rl1,x_g
+0008                 17  END x_s
+                     18 END pm
+
+   1 error 
+Assembly complete

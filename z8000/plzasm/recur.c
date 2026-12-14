@@ -16,6 +16,10 @@ void localdelete(void)
 			break;
 		symptr = symaddr(lastlocal);
 		lastlocal = S_VHI(symptr);
+		/* A nameless symbol (a name declared twice, mchecksame) is in no slot of the hashtab (the original: error
+		   %FF). */
+		if ((S_LEN(symptr) & 0x7F) == 0)
+			continue;
 		len = (BYTE)((S_LEN(symptr) & 0x7F) + 1);
 		copy(S_LENP(symptr), tokstr, len);
 		found = find(tokstr, &h);

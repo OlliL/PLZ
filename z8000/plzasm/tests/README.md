@@ -26,4 +26,6 @@ The expected results are those of the original program, `/bin/as` of WEGA (plzas
 of the P8000 project (github.com/OlliL/P8000, `WEGA/compare/as`), run under its Z8000 emulator, with the bugs of the original
 that this program fixes taken out (the `fixed:` lines of those cases: the result the fixed program gives, made from
 the original's result; ../README.md, "Bugs of the original fixed here"); they are written by a tool of that project
-(`WEGA/host/tools/plzcases.py`). A case may as well be written by hand: a directory as above.
+(`WEGA/host/tools/plzcases.py`). A case may as well be written by hand: a directory as above. Written by hand: `local_twice_*` (a LOCAL name declared
+again in a later declaration: the original never ends there, so the corpus has no result of it; the expected result
+is that of the shipped build of the P8000 project, which gives the same).

@@ -100,6 +100,15 @@ WORD mchecksame(WORD n, BYTE m)
 		}
 		break;
 	}
+	/* A name declared before in this LOCAL block (its copy, kind %6A %6C %70 %72): warning %63 and a fresh symbol,
+	   as for a name defined before (the original links the copy to itself in lastlocal: localdelete never ends). */
+	if (localdecl != 0) {
+		switch (S_KIND(symptr)) {
+		case 0x6A: case 0x6C: case 0x70: case 0x72:
+			eolerror(0x63);
+			return getsym();
+		}
+	}
 	f = flagsof(n);
 	if (f != 0) {
 		if (m == 8 && (f & 8) == 0)
