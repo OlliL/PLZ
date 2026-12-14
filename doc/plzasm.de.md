@@ -181,7 +181,7 @@ einem Offset unter 256, in der kurzen Form eines Wortes `ss oo`, wenn der Operan
 
 ### 4.1 Werte und Operatoren
 
-Jeder Ausdruck, den der Assembler berechnet (Konstanten, unmittelbare Werte, Adressen mit Abstand, Feldgrößen), ist
+Jeder Ausdruck, den der Assembler berechnet (Konstanten, unmittelbare Werte, Adressen mit Abstand, Arraygrößen), ist
 ein 32-Bit-Wert, vorzeichenlos modulo 2^32 berechnet; der Befehl nimmt davon die unteren 4, 8, 16 oder 32 Bit und
 meldet einen Wert, der nicht passt (Fehler 120 für einen zu großen Anfangswert).
 
@@ -207,7 +207,7 @@ Anmerkungen zu den Operatoren, gemessen mit plzasmz8000:
   0 (plzasm 1.6 selbst behandelt Zähler von 0 und von 32 oder mehr falsch; z8000/plzasm/README.md führt auf, was
   plzasmz8000 behebt).
 - Ein Vergleich ergibt 0, wenn er falsch ist. Wahr ist −1 (alle Bits gesetzt) in dem, was beim Lesen der Quelle
-  berechnet wird (CONSTANT-Definitionen, Feldgrößen), aber `%00FF00FF` in einem Anfangswert oder Operanden
+  berechnet wird (CONSTANT-Definitionen, Arraygrößen), aber `%00FF00FF` in einem Anfangswert oder Operanden
   (`x LONG := (2 < 5)` speichert `00FF 00FF`).
 - Die Schlüsselwörter AND, OR, XOR und NOT von PLZ/SYS sind hier Befehlsmnemoniks, keine Operatoren (`3 AND 1` ist ein
   Fehler).

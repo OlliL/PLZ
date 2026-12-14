@@ -238,19 +238,19 @@ Wie viel der Typ bedeutet, hängt vom Mitglied ab:
 
 Jedes Mitglied hat einen weiteren einfachen Typ: **SYS** Zeiger (`^typ`), **ASM** `LABEL` (doc/plzasm.de.md).
 
-### 5.2 Felder (ARRAY)
+### 5.2 Arrays
 
-    feldtyp  =>  ARRAY '[' konstanter_ausdruck+ typ ']'
+    arraytyp  =>  ARRAY '[' konstanter_ausdruck+ typ ']'
 
-Ein Feld hat eine feste Anzahl von Elementen eines Typs. Jeder konstante Ausdruck gibt die Größe einer Dimension an;
+Ein Array hat eine feste Anzahl von Elementen eines Typs. Jeder konstante Ausdruck gibt die Größe einer Dimension an;
 die Indizes einer Dimension der Größe n laufen von 0 bis n−1.
 
     ARRAY [128 BYTE]          eine Dimension, Elemente 0 … 127
     ARRAY [8 8 BYTE]          zwei Dimensionen, 64 Elemente
-    ARRAY [3 ARRAY [4 WORD]]  ein Feld aus drei Feldern
+    ARRAY [3 ARRAY [4 WORD]]  ein Array aus drei Arrays
 
 Die Elemente liegen aufsteigend im Speicher, *zeilenweise*: Der letzte Index läuft am schnellsten (`[0 0] [0 1] …
-[0 7] [1 0] …`). Der Elementtyp darf jeder Typ sein, auch Felder und Records. `ARRAY [8 8 BYTE]` und `ARRAY [8 ARRAY
+[0 7] [1 0] …`). Der Elementtyp darf jeder Typ sein, auch Arrays und Records. `ARRAY [8 8 BYTE]` und `ARRAY [8 ARRAY
 [8 BYTE]]` belegen denselben Speicher, werden aber verschieden geschrieben und initialisiert (6.3).
 
 ### 5.3 Records
@@ -264,7 +264,7 @@ eines Typs können sich eine Vereinbarung teilen.
             hour minute BYTE
             seconds WORD]
 
-Eine Komponente wird mit einem Punkt ausgewählt: `date.month`. Komponenten dürfen selbst Felder oder Records sein:
+Eine Komponente wird mit einem Punkt ausgewählt: `date.month`. Komponenten dürfen selbst Arrays oder Records sein:
 `patient.birth.year`, `table[3].name[0]`.
 
 Ausrichtung: Der Report überlässt die Anordnung der Komponenten der Implementierung, das PLZ/ASM-Handbuch dem
@@ -286,7 +286,7 @@ dürfen keine gleichnamige Komponente haben, und eine Komponente darf nicht wie 
       POINT    RECORD [x y INTEGER]
       SEGMENT  RECORD [from to POINT]
 
-Eine Typdefinition gibt einem Typ einen Namen. Der Typ darf ein einfacher Typ, ein Feld, ein Record oder ein anderer
+Eine Typdefinition gibt einem Typ einen Namen. Der Typ darf ein einfacher Typ, ein Array, ein Record oder ein anderer
 Typname sein. Typnamen sind nur in ihrem Modul bekannt. Typen können sich nicht selbst enthalten (eine
 Recordkomponente vom Typ des eigenen Records).
 
@@ -308,7 +308,7 @@ BYTE lassen sich nicht mischen); in **ASM** ist ein Typname nur eine Abkürzung.
 
 Eine Vereinbarung benennt eine oder mehrere Variablen eines Typs. Die Klasse (4.2) bestimmt, wo sie bekannt ist.
 GLOBAL- und INTERNAL-Variablen haben statischen Speicher. **ASM** (gemessen) legt sie in der Reihenfolge der
-Vereinbarung ab: BYTE-Variablen und Felder eines 8-Bit-Typs folgen einander auf beliebigen Adressen, WORD, LONG und
+Vereinbarung ab: BYTE-Variablen und Arrays eines 8-Bit-Typs folgen einander auf beliebigen Adressen, WORD, LONG und
 die übrigen strukturierten Variablen beginnen auf einer geraden Adresse, davor bleibt bei Bedarf ein Byte frei.
 **SYS**: doc/plzsys.de.md.
 
@@ -347,33 +347,33 @@ Ein Wert, der für seine Variable zu groß ist, ist Fehler 120 (`b BYTE := 300`)
 ### 6.3 Anfangswerte von Strukturen
 
 Eine strukturierte Variable erhält einen *Konstruktor*, eine Liste in eckigen Klammern. Seine Werte füllen die
-Komponenten in Speicherreihenfolge (zeilenweise bei Feldern, in Komponentenreihenfolge bei Records); eine kurze Liste
+Komponenten in Speicherreihenfolge (zeilenweise bei Arrays, in Komponentenreihenfolge bei Records); eine kurze Liste
 lässt den Rest undefiniert.
 
     table ARRAY [4 WORD] := [10 20 30 40]
     grid  ARRAY [2 3 BYTE] := [1 2 3 4 5 6]
     date  RECORD [day month year BYTE] := [24 12 81]
 
-Eine Komponente, die selbst ein Feld oder Record ist, erhält einen eigenen Konstruktor in Klammern:
+Eine Komponente, die selbst ein Array oder Record ist, erhält einen eigenen Konstruktor in Klammern:
 
     rows  ARRAY [2 ARRAY [3 BYTE]] := [[1 2 3] [4 5 6]]
     item  RECORD [code BYTE pos RECORD [x y BYTE] size WORD] := [1 [2 3] 4]
     list  ARRAY [2 RECORD [a BYTE b WORD]] := [[1 2] [3 4]]
 
-Ein mehrdimensionales Feld ist eine einzige Struktur: `ARRAY [2 3 BYTE]` erhält eine flache Liste von sechs Werten;
+Ein mehrdimensionales Array ist eine einzige Struktur: `ARRAY [2 3 BYTE]` erhält eine flache Liste von sechs Werten;
 `[[1 2 3] [4 5 6]]` ist dort ein Fehler (**ASM** 42, **SYS** 80).
 
 Ein leerer Konstruktor `[]` lässt eine strukturierte Komponente undefiniert: `[1 []]` setzt die erste Komponente und
 lässt den folgenden Record unberührt.
 
-Ein Feld eines 8-Bit-Typs mit `*` als Größe erhält die Länge seines Anfangswerts, geschrieben als Liste oder als eine
+Ein Array eines 8-Bit-Typs mit `*` als Größe erhält die Länge seines Anfangswerts, geschrieben als Liste oder als eine
 oder mehrere Zeichenfolgen (die aneinandergehängt werden):
 
     digits ARRAY [* BYTE] := [0 1 2 3 4 5 6 7 8 9]     ! 10 Byte !
     title  ARRAY [* BYTE] := 'PLZ ' 'kernel%R'         ! 11 Byte !
     powers ARRAY [* WORD] := [1 10 100 1000]           ! eine Liste jedes einfachen Typs !
 
-Zeichenfolgen füllen nur Felder eines 8-Bit-Typs (sonst **ASM** Fehler 141, **SYS** 140).
+Zeichenfolgen füllen nur Arrays eines 8-Bit-Typs (sonst **ASM** Fehler 141, **SYS** 140).
 
 Zwei Arten von Anfangswerten sind mitgliedsspezifisch:
 
@@ -391,11 +391,11 @@ ein durch Ausrichtung frei gebliebenes Byte ist `%FF`.
 Eine Variable wird mit ihrem Namen geschrieben, gefolgt von Selektoren für ihre Komponenten:
 
     count                  eine einfache Variable
-    table[3]               ein Feldelement
-    grid[1 2]              ein Element eines zweidimensionalen Feldes (eine Klammer, beide Indizes)
-    rows[1][2]             ein Element eines Feldes aus Feldern
+    table[3]               ein Arrayelement
+    grid[1 2]              ein Element eines zweidimensionalen Arrays (eine Klammer, beide Indizes)
+    rows[1][2]             ein Element eines Arrays aus Arrays
     today.month            eine Recordkomponente
-    list[1].b              eine Komponente eines Records in einem Feld
+    list[1].b              eine Komponente eines Records in einem Array
 
 **SYS** Indizes dürfen beliebige Ausdrücke eines arithmetischen Typs sein; **ASM** sind es konstante Ausdrücke (die
 Adresse berechnet der Assembler; Indizierung zur Laufzeit geschieht über die Adressierungsarten der Befehle,
@@ -409,7 +409,7 @@ doc/plzasm.de.md).
     SIZEOF LINE            80 (mit LINE ARRAY [80 CHAR])
     SIZEOF today           3
     SIZEOF today.month     1
-    SIZEOF title           11 (die Größe, die ein [* ...]-Feld von seinem Wert erhielt)
+    SIZEOF title           11 (die Größe, die ein [* ...]-Array von seinem Wert erhielt)
 
 **ASM** `SIZEOF` des Namens einer Konstanten ist Fehler 101 (mit dem Wert 0).
 
@@ -592,9 +592,9 @@ kurz (JR), wie die Entfernung erlaubt.
                            =>  EXTERNAL externe_vereinbarung*
     konstantendefinition   =>  bezeichner ':=' konstanter_ausdruck
     typdefinition          =>  bezeichner typ
-    typ                    =>  einfacher_typ | feldtyp | recordtyp | typname
+    typ                    =>  einfacher_typ | arraytyp | recordtyp | typname
     einfacher_typ          =>  BYTE | SHORT_INTEGER | WORD | INTEGER | LONG | LONG_INTEGER
-    feldtyp                =>  ARRAY '[' (konstanter_ausdruck+ | '*') typ ']'
+    arraytyp               =>  ARRAY '[' (konstanter_ausdruck+ | '*') typ ']'
     recordtyp              =>  RECORD '[' (bezeichner+ typ)+ ']'
     var_oder_proz          =>  variablenvereinbarung | prozedurvereinbarung
     variablenvereinbarung  =>  bezeichner+ typ [':=' anfang]
