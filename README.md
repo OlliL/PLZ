@@ -24,6 +24,13 @@ Planned: PLZ/SYS for the Z8000, then the tools for other Zilog processors (Z8, Z
 carries its name, so the tools for several processors can be installed side by side; a tool for every processor
 (the loader) has none.
 
+## The languages
+
+- [doc/plz.md](doc/plz.md): the kernel the members share: lexical rules, modules and declaration classes, constants,
+  types, variables and initial values, procedures, IF, CASE, DO, EXIT, REPEAT.
+- doc/plzasm.md (to come): PLZ/ASM for the Z8000.
+- doc/plzsys.md (to come): PLZ/SYS.
+
 ## Building
 
 You need a C99 compiler, make and a POSIX system.
@@ -40,8 +47,7 @@ You need a C99 compiler, make and a POSIX system.
     ld/plzld -o prog a.o b.o                    # binds a.o and b.o into the load module prog
     ld/plzld -F ihex -o prog.hex a.o b.o        # the same as Intel-Hex
 
-The README of each tool lists its options; the Zilog manuals describe the language (Z8000 PLZ/ASM Assembly Language
-Programming Manual).
+The README of each tool lists its options; doc/ describes the languages (above).
 
 ## Tests
 
