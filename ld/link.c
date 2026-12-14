@@ -148,6 +148,76 @@ static int overlap(unsigned long a, unsigned long an, unsigned long b, unsigned 
 	return an && bn && a < b + bn && b < a + an;
 }
 
+/* the word *w of o at off with the relocation word r; 0 (an error counted) when r is of no non-segmented object */
+static int relocate(struct obj *o, unsigned long *w, unsigned long r, unsigned long off)
+{
+	struct sym *s;
+
+	if (r & 8) {
+		if ((r & 7) != 0 || (s = (r >> 4) < (unsigned long)o->nslot ? o->slot[r >> 4] : 0) == 0) {
+			warn("%s: relocation 0x%04lx at 0x%lx: not of a non-segmented object", o->name, r, off);
+			nerr++;
+			return 0;
+		}
+		*w += s->value;
+	} else if (r & 0xFFF1) {
+		warn("%s: relocation 0x%04lx at 0x%lx: not of a non-segmented object", o->name, r, off);
+		nerr++;
+		return 0;
+	} else if (r == 2)
+		*w += o->base[TEXT] - o->origin[TEXT];
+	else if (r == 4)
+		*w += o->base[DATA] - o->origin[DATA];
+	else if (r == 6)
+		*w += o->base[BSS] - o->origin[BSS];
+	*w &= 0xFFFF;
+	return 1;
+}
+
+/* the bytes of o at absolute addresses ($ABS): relocated into their address space; an error where they leave it,
+   meet an area of the program or bytes already there */
+static void place_abs(struct obj *o)
+{
+	struct absblk *k;
+	unsigned long i, w, lo, hi;
+	int sp, a, clash;
+
+	for (k = o->abs; k; k = k->next) {
+		sp = k->area == DATA ? separate : 0;
+		lo = k->addr;
+		hi = k->addr + k->n;
+		if (hi > SPACE) {
+			warn("%s: absolute 0x%lx..0x%lx goes beyond 64 KiB", o->name, lo, hi - 1);
+			nerr++;
+			continue;
+		}
+		clash = 0;
+		for (a = TEXT; a < NAREA; a++)
+			if ((a == TEXT ? 0 : separate) == sp && overlap(lo, hi - lo, start[a], end[a] - start[a]))
+				clash = 1;
+		for (i = lo; i < hi; i++)
+			if (defined[sp][i])
+				clash = 1;
+		if (clash) {
+			warn("%s: absolute 0x%lx..0x%lx overlaps the program", o->name, lo, hi - 1);
+			nerr++;
+			continue;
+		}
+		for (i = 0; i < k->n; i++) {
+			space[sp][lo + i] = k->img[i];
+			defined[sp][lo + i] = 1;
+		}
+		for (i = 0; i + 1 < k->n; i++)
+			if (k->rel[i]) {
+				w = (unsigned long)k->img[i] << 8 | k->img[i + 1];
+				if (relocate(o, &w, k->rel[i], lo + i)) {
+					space[sp][lo + i] = (uint8_t)(w >> 8);
+					space[sp][lo + i + 1] = (uint8_t)w;
+				}
+			}
+	}
+}
+
 void link_program(void)
 {
 	struct obj *o;
@@ -228,23 +298,8 @@ void link_program(void)
 		for (off = 0; off < o->size[TEXT] + o->size[DATA]; off += 2) {
 			w = (unsigned long)img[off] << 8 | img[off + 1];
 			r = (unsigned long)o->reloc[off] << 8 | o->reloc[off + 1];
-			if (r & 8) {
-				if ((r & 7) != 0 || (s = (r >> 4) < (unsigned long)o->nslot ? o->slot[r >> 4] : 0) == 0) {
-					warn("%s: relocation 0x%04lx at 0x%lx: not of a non-segmented object", o->name, r, off);
-					nerr++;
-					continue;
-				}
-				w += s->value;
-			} else if (r & 0xFFF1) {
-				warn("%s: relocation 0x%04lx at 0x%lx: not of a non-segmented object", o->name, r, off);
-				nerr++;
+			if (!relocate(o, &w, r, off))
 				continue;
-			} else if (r == 2)
-				w += o->base[TEXT] - o->origin[TEXT];
-			else if (r == 4)
-				w += o->base[DATA] - o->origin[DATA];
-			else if (r == 6)
-				w += o->base[BSS] - o->origin[BSS];
 			if (off < o->size[TEXT]) {
 				sp = 0;
 				i = o->base[TEXT] + off;
@@ -257,6 +312,8 @@ void link_program(void)
 			defined[sp][i] = defined[sp][i + 1] = 1;
 		}
 	}
+	for (o = objs; o; o = o->next)
+		place_abs(o);
 	if (nerr)
 		fatal("%d error%s, no output", nerr, nerr > 1 ? "s" : "");
 	if (entrysym) {

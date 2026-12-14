@@ -20,6 +20,14 @@ enum { TEXT, DATA, BSS, NAREA };
 #define S_EXT	0x20
 
 struct sym;	/* a global symbol (link.c) */
+/* bytes at an absolute address ($ABS of the Zilog format) */
+struct absblk {
+	int area;			/* TEXT or DATA: the address space (DATA: the data space with -i) */
+	unsigned long addr, n, cap;	/* the address, the number of bytes, the room */
+	uint8_t *img;
+	unsigned *rel;			/* per byte: the relocation word of the word that starts there, or 0 */
+	struct absblk *next;
+};
 
 /* an object: one file or one member of an archive */
 struct obj {
@@ -32,6 +40,7 @@ struct obj {
 	uint8_t *reloc;			/* a relocation word per word of image */
 	int nslot;			/* the entries of its symbol table (a long name takes several) */
 	struct sym **slot;		/* per entry: its global symbol, or 0 (link.c) */
+	struct absblk *abs;		/* its bytes at absolute addresses */
 	struct osym *osyms;		/* its symbols */
 	int nosym;
 	struct obj *next;

@@ -225,6 +225,12 @@ static int write_image(const char *name, const struct outopt *o)
 
 int write_output(const char *name, const struct outopt *o)
 {
+	struct obj *ob;
+
+	if (o->fmt == 0)
+		for (ob = objs; ob; ob = ob->next)
+			if (ob->abs)
+				return fail(ob->name, "bytes at absolute addresses ($ABS) need -F bin or -F ihex");
 	return o->fmt == 0 ? write_aout(name, o) : write_image(name, o);
 }
 
@@ -259,9 +265,15 @@ int write_map(const char *name)
 	fprintf(f, "bss   %04lX   %04lX   %04lX%s\n", start[BSS], end[BSS], end[BSS] - start[BSS],
 	        separate ? "   (data space)" : "");
 	fprintf(f, "entry %04lX\n\nOBJECT                          CODE       DATA       BSS\n", (unsigned long)entryaddr);
-	for (o = objs; o; o = o->next)
+	for (o = objs; o; o = o->next) {
+		struct absblk *k;
+
 		fprintf(f, "%-30s  %04lX %04lX  %04lX %04lX  %04lX %04lX\n", o->name, o->base[TEXT], o->size[TEXT],
 		        o->base[DATA], o->size[DATA], o->base[BSS], o->size[BSS]);
+		for (k = o->abs; k; k = k->next)
+			fprintf(f, "  absolute %04lX %04lX%s\n", k->addr, k->n,
+			        k->area == DATA && separate ? "   (data space)" : "");
+	}
 	for (s = syms; s; s = s->next)
 		n++;
 	v = xmalloc(sizeof *v * (n + 1));

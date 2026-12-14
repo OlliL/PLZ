@@ -6,7 +6,10 @@ in both formats of `plzasmz8000`, mixed as they come, and archives of them:
 
 - s.out (magic E707, with separate code and data E711);
 - the Zilog format (`plzasmz8000 -z`): its sections go by the end of their names (`_p` code, `_b` bss, any other
-  data) into the areas of the program, in the order of the sections; zobj.c describes the records.
+  data) into the areas of the program, in the order of the sections; zobj.c describes the records. What `$ABS`
+  puts at absolute addresses stays there (in the code space, or for a data section with `-i` in the data space),
+  relocated like the rest; it must not meet the program or another absolute part. Only the image formats (`-F bin`,
+  `-F ihex`) can hold it.
 
     plzld -o prog crt0.o prog.o -L lib -l c              # a load module
     plzld -F bin -o MON16 p.init.o p.term.o ...          # the image, from the lowest address the program writes
@@ -67,8 +70,8 @@ other options may stand anywhere.
 ## Not supported yet
 
 - segmented objects (Z8001) and 8-bit objects (Z8, Z80);
-- in the Zilog format: `$ABS` (code at an absolute address), the parts of an address (the high or low byte of a
-  relocatable value) and the records of segmented objects;
+- in the Zilog format: the parts of an address (the high or low byte of a relocatable value) and the records of
+  segmented objects;
 - a relocatable output (an object made from objects).
 
 ## Tests

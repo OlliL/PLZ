@@ -13,8 +13,9 @@
  *            5 len sec(2) off(2) 0 0(2) name  a global: offset off in section sec
  *            6 len sec(2) val(2) 0 0(2) name  a global constant: the value val
  *   body     0x0F s                           the following goes to section s
- *            0x10 v                           its location counter (0x11, an absolute address of $ABS: not
- *                                             supported yet)
+ *            0x10 v                           its location counter
+ *            0x11 v                           an absolute address ($ABS): the values from here to the next 0x10
+ *                                             of this section go to address v on (struct absblk, link.c)
  *            ' ' b, '!' w, '"' w w            a byte, a word, a long
  *            'A' n ' '|'!'|'"' values         n of them
  *            '@' n                            the next value n times
@@ -95,12 +96,41 @@ static int area_of(const char *s)
 	return DATA;
 }
 
+/* w bytes b at the absolute address a of area ar of o; rw the relocation word of the last two of them */
+static void abs_put(struct obj *o, int ar, unsigned long a, const uint8_t *b, unsigned long w, unsigned rw)
+{
+	struct absblk *k = o->abs, **kp;
+
+	for (kp = &o->abs; *kp; kp = &(*kp)->next)
+		k = *kp;
+	if (!o->abs || k->area != ar || k->addr + k->n != a) {
+		k = xmalloc(sizeof *k);
+		memset(k, 0, sizeof *k);
+		k->area = ar;
+		k->addr = a;
+		*kp = k;
+	}
+	if (k->n + w > k->cap) {
+		k->cap = (k->n + w) * 2 + 64;
+		k->img = realloc(k->img, k->cap);
+		k->rel = realloc(k->rel, sizeof *k->rel * k->cap);
+		if (!k->img || !k->rel)
+			fatal("out of memory");
+	}
+	memcpy(k->img + k->n, b, w);
+	memset(k->rel + k->n, 0, sizeof *k->rel * w);
+	if (w > 1)
+		k->rel[k->n + w - 2] = rw;
+	k->n += w;
+}
+
 struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 {
 	struct zr z;
 	struct obj *o;
 	int nsect = 0, area[MAXSECT], cur = -1, k, t, len, nslot = 0, rep, rel, ext;
-	unsigned long ssize[MAXSECT], sbase[MAXSECT], pc[MAXSECT], at, n, i, v, hi;
+	unsigned long ssize[MAXSECT], sbase[MAXSECT], pc[MAXSECT], abspc[MAXSECT], at, n, i, v, hi;
+	int absmode[MAXSECT];
 	unsigned sec, off, op, cnt, vop;
 	struct osym *os;
 
@@ -143,6 +173,7 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 			sbase[nsect] = o->size[area[nsect]];
 			o->size[area[nsect]] += ssize[nsect];
 			pc[nsect] = 0;
+			absmode[nsect] = 0;
 			nsect++;
 			break;
 		case 7:
@@ -212,6 +243,13 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 			if (cur < 0)
 				bad(&z, "no section");
 			pc[cur] = zw(&z);
+			absmode[cur] = 0;
+			continue;
+		case 0x11:
+			if (cur < 0)
+				bad(&z, "no section");
+			abspc[cur] = zw(&z);
+			absmode[cur] = 1;
 			continue;
 		case '@':
 			rep = (int)zb(&z);
@@ -234,8 +272,7 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 			vop = op;
 			break;
 		default:
-			bad(&z, op == 0x11 ? "an absolute address ($ABS, not supported yet)" :
-			    (op >= 'F' && op <= 'J') || (op >= '$' && op <= '&') ? "a record not supported yet" :
+			bad(&z, (op >= 'F' && op <= 'J') || (op >= '$' && op <= '&') ? "a record not supported yet" :
 			    "an unknown record");
 			return 0;
 		}
@@ -261,45 +298,52 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 			for (r = 0; r < rep; r++)
 				for (j = 0; j < nv; j++) {
 					unsigned long w = vop == ' ' ? 1 : vop == '"' ? 4 : 2;
+					uint8_t b[4];
+					unsigned rw = 0;	/* the relocation word of the last word */
 
+					if (vop == ' ')
+						b[0] = (uint8_t)vals[j][0];
+					else {
+						v = vop == '"' ? vals[j][1] : vals[j][0];
+						if (vop == '#') {
+							k = 0;
+							for (i = 0; i < (unsigned long)o->nosym; i++)
+								if ((o->osyms[i].type & S_TYPE) == S_UNDF && k++ == (int)v)
+									break;
+							if (i == (unsigned long)o->nosym)
+								bad(&z, "an unknown external");
+							rw = (unsigned)o->osyms[i].slot << 4 | 8;
+							v = ext ? hi : 0;
+						} else if (rel >= 0) {
+							v += sbase[rel] + o->origin[area[rel]];
+							rw = area[rel] == TEXT ? 2 : area[rel] == DATA ? 4 : 6;
+						}
+						if (vop == '"') {
+							b[0] = (uint8_t)(vals[j][0] >> 8);
+							b[1] = (uint8_t)vals[j][0];
+						}
+						b[w - 2] = (uint8_t)(v >> 8);
+						b[w - 1] = (uint8_t)v;
+					}
+					if (absmode[cur]) {
+						if (area[cur] != BSS)
+							abs_put(o, area[cur], abspc[cur], b, w, rw);
+						abspc[cur] += w;
+						continue;
+					}
 					if (pc[cur] + w > ssize[cur])
 						bad(&z, "beyond the end of its section");
 					if (w > 1 && (pc[cur] & 1))
 						bad(&z, "a word at an odd address");
-					if (area[cur] == BSS) {
-						pc[cur] += w;	/* a bss section has no bytes: dropped (as in s.out) */
-						continue;
-					}
 					at = sbase[cur] + pc[cur] + (area[cur] == DATA ? o->size[TEXT] : 0);
 					pc[cur] += w;
-					if (vop == ' ') {
-						o->image[at] = (uint8_t)vals[j][0];
-						continue;
+					if (area[cur] == BSS)
+						continue;	/* a bss section has no bytes: dropped (as in s.out) */
+					memcpy(o->image + at, b, w);
+					if (w > 1) {
+						o->reloc[at + w - 2] = (uint8_t)(rw >> 8);
+						o->reloc[at + w - 1] = (uint8_t)rw;
 					}
-					if (vop == '"') {
-						o->image[at] = (uint8_t)(vals[j][0] >> 8);
-						o->image[at + 1] = (uint8_t)vals[j][0];
-						at += 2;
-						v = vals[j][1];
-					} else
-						v = vals[j][0];
-					if (vop == '#') {
-						k = 0;
-						for (i = 0; i < (unsigned long)o->nosym; i++)
-							if ((o->osyms[i].type & S_TYPE) == S_UNDF && k++ == (int)v)
-								break;
-						if (i == (unsigned long)o->nosym)
-							bad(&z, "an unknown external");
-						v = (unsigned long)o->osyms[i].slot << 4 | 8;
-						o->reloc[at] = (uint8_t)(v >> 8);
-						o->reloc[at + 1] = (uint8_t)v;
-						v = ext ? hi : 0;
-					} else if (rel >= 0) {
-						v += sbase[rel] + o->origin[area[rel]];
-						o->reloc[at + 1] = (uint8_t)(area[rel] == TEXT ? 2 : area[rel] == DATA ? 4 : 6);
-					}
-					o->image[at] = (uint8_t)(v >> 8);
-					o->image[at + 1] = (uint8_t)v;
 				}
 		}
 		rep = 1;

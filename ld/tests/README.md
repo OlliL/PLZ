@@ -24,4 +24,5 @@ emulator, in the P8000 project, github.com/OlliL/P8000, `WEGA/host/tools/plzldca
 reduced to what plzld writes (the code and data without padding, only the defined global symbols); the image
 cases (`-F`, `-W`, `-P`, `-Z`, `-D`) apply a model of those options to that load module. The cases `z*` give plzld
 the objects of the Zilog format and the original ld the s.out objects of the same sources (`zm*`: both formats
-mixed). The cases `err_*` have hand-written messages.
+mixed). The cases `err_*` have hand-written messages, the cases `zabs_*` (`$ABS`, which no original links)
+hand-written files, checked against the listing of the module.
