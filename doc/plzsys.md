@@ -1,5 +1,7 @@
 # PLZ/SYS
 
+*Deutsche Fassung: [plzsys.de.md](plzsys.de.md)*
+
 **Contents**
 
 - [1. A first module](#1-a-first-module)

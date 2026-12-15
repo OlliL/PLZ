@@ -36,7 +36,8 @@ carries its name, so the tools for several processors can be installed side by s
 - [doc/plzsys.md](doc/plzsys.md): PLZ/SYS: types and pointers, expressions, conditions, procedures, the messages of the
   compiler.
 
-German versions beside the first two: [doc/plz.de.md](doc/plz.de.md), [doc/plzasm.de.md](doc/plzasm.de.md).
+German versions beside them: [doc/plz.de.md](doc/plz.de.md), [doc/plzasm.de.md](doc/plzasm.de.md),
+[doc/plzsys.de.md](doc/plzsys.de.md).
 
 ## Building
 

@@ -21,8 +21,8 @@ lexikalischen Regeln), das Modul mit seinen Vereinbarungsklassen, Konstanten, Da
 Anfangswerten, Prozeduren sowie die strukturierten Anweisungen IF, CASE, DO, EXIT und REPEAT. Was ein Mitglied
 hinzufügt, ist die Art der *Aktionen*, die diesen Rahmen füllen:
 
-- **PLZ/SYS** (doc/plzsys.de.md, folgt) ist eine höhere Programmiersprache für Systemprogramme: Ausdrücke über
-  Variablen, Zuweisungen, Zeiger, Prozeduren mit Parametern und Ergebnissen; ihre Bedingungen sind logische Ausdrücke.
+- **PLZ/SYS** (doc/plzsys.de.md) ist eine höhere Programmiersprache für Systemprogramme: Ausdrücke über Variablen,
+  Zuweisungen, Zeiger, Prozeduren mit Parametern und Ergebnissen; ihre Bedingungen sind logische Ausdrücke.
 - **PLZ/ASM** (doc/plzasm.de.md) ist ein strukturierter Assembler: Die Aktionen sind Maschinenbefehle des Prozessors,
   die Bedingungen von IF sind die Flags, der Selektor von CASE ist ein Register.
 
