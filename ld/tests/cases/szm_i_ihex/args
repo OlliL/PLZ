@@ -1,0 +1,7 @@
+-i
+-F
+ihex
+-o
+t
+sm1.z
+sm2.o

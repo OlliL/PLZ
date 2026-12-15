@@ -1,0 +1,7 @@
+-D
+-F
+bin
+-o
+t
+sb.o
+su.o

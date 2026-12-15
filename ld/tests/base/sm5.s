@@ -1,0 +1,8 @@
+sm5 MODULE
+$SEGMENTED
+GLOBAL
+_subr PROCEDURE
+ENTRY
+  ret
+END _subr
+END sm5

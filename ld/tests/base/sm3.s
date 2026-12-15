@@ -1,0 +1,8 @@
+sm3 MODULE
+$SEGMENTED
+GLOBAL
+_main PROCEDURE
+ENTRY
+  ret
+END _main
+END sm3

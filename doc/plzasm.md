@@ -279,7 +279,7 @@ inside a procedure body the code. Labels placed under $ABS are absolute.
     END vectors
 
 Only the Zilog object format (`plzasmz8000 -z`) can hold bytes at absolute addresses; plzld places them
-(ld/README.md). With the s.out format a statement that makes bytes under $ABS is error 8, and its bytes are written
+(ld/README.md), but not those of a segmented module (the record has no segment). With the s.out format a statement that makes bytes under $ABS is error 8, and its bytes are written
 anyway at that offset of the section, over what is there (measured: `$ABS %0000` with WVALs in a procedure
 overwrites the first words of the module's code).
 

@@ -1,0 +1,10 @@
+-i
+-o
+t
+scrt0.o
+sa.o
+sd.o
+-L
+.
+-ls1
+-lc

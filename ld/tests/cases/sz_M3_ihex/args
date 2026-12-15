@@ -1,0 +1,9 @@
+-M3
+-Md5
+-Mb6
+-F
+ihex
+-o
+t
+sm1.z
+sm2.z

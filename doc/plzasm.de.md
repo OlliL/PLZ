@@ -286,7 +286,7 @@ ausführbaren Teil einer Prozedur der Code. Unter $ABS gesetzte Marken sind abso
     END vectors
 
 Nur das Zilog-Objektformat (`plzasmz8000 -z`) kann Bytes auf absoluten Adressen aufnehmen; plzld legt sie ab
-(ld/README.md). Mit dem s.out-Format ist eine Anweisung, die unter $ABS Bytes erzeugt, Fehler 8, und ihre Bytes
+(ld/README.md), nicht aber die eines segmentierten Moduls (der Satz enthält kein Segment). Mit dem s.out-Format ist eine Anweisung, die unter $ABS Bytes erzeugt, Fehler 8, und ihre Bytes
 werden trotzdem auf diesem Offset der Sektion geschrieben, über das, was dort steht (gemessen: `$ABS %0000` mit
 WVALs in einer Prozedur überschreibt die ersten Wörter des Codes des Moduls).
 

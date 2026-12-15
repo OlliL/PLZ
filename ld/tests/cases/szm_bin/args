@@ -1,0 +1,6 @@
+-F
+bin
+-o
+t
+sm1.z
+sm2.o

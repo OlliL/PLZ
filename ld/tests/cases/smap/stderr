@@ -1,0 +1,1 @@
+plzld: the program does not use _stkseg, the number of the stack segment

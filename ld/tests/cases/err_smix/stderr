@@ -1,0 +1,1 @@
+plzld: b.o: a non-segmented object, but sb.o is segmented

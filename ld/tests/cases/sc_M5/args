@@ -1,0 +1,8 @@
+-M5
+-o
+t
+scrt0.o
+sa.o
+sb.o
+su.o
+slibc.a

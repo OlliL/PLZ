@@ -1,0 +1,2 @@
+plzld: segment 2: the code and the data overlap: an overlay
+plzld: t: an image cannot hold an overlay (two areas at the same address)

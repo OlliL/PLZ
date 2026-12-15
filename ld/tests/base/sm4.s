@@ -1,0 +1,10 @@
+sm4 MODULE
+$SEGMENTED
+GLOBAL
+vec PROCEDURE
+ENTRY
+  $ABS %200
+  ld r2,r3
+  $REL
+END vec
+END sm4

@@ -1,0 +1,32 @@
+SEG  AREA  START  END    SIZE
+  1  reserved
+  3  code  0000   0100   0100
+  4  data  0000   0016   0016
+  4  bss   0016   0100   00EA
+  9  stack
+entry 5:1234
+
+OBJECT                          CODE           DATA           BSS
+sgx1.o                            3:0000 0026    -              -
+sgx1.o                            -              4:0000 0010    -
+sgx2.o                            3:0026 000A    -              -
+sgx2.o                            -              4:0010 0006    -
+(commons)                         -              -              4:0016 0014
+
+SYMBOLS BY ADDRESS
+  3:0000  code   _x1                              sgx1.o
+  3:0026  code   _xf                              sgx2.o
+  3:002C  code   _xf2                             sgx2.o
+  4:0000  data   _x1d                             sgx1.o
+  4:0010  data   _xd                              sgx2.o
+  4:0016  bss    _xc                              (common)
+  4:001A  bss    _xb                              (common)
+
+SYMBOLS BY NAME
+  3:0000  code   _x1                              sgx1.o
+  4:0000  data   _x1d                             sgx1.o
+  4:001A  bss    _xb                              (common)
+  4:0016  bss    _xc                              (common)
+  4:0010  data   _xd                              sgx2.o
+  3:0026  code   _xf                              sgx2.o
+  3:002C  code   _xf2                             sgx2.o

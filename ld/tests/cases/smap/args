@@ -1,0 +1,16 @@
+-i
+-M3
+-Ms9
+-R1
+-e
+5:0x1234
+-m
+m
+-F
+bin
+-S
+4
+-o
+t
+sgx1.o
+sgx2.o

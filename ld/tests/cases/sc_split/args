@@ -1,0 +1,16 @@
+-i
+-F
+bin
+-S
+0
+-W
+0:0x1fff
+-Z
+2048:2
+-o
+t
+scrt0.o
+sa.o
+sb.o
+su.o
+slibc.a

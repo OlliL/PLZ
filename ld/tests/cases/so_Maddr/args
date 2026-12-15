@@ -1,0 +1,10 @@
+-Mt3:b
+0x800
+-Md4:b0x1200
+-Mb4:b0x3000
+-o
+t
+sb.o
+su.o
+sc.o
+se.o

@@ -1,0 +1,39 @@
+AREA  START  END    SIZE
+code  0000   003C   003C
+data  0100   011A   001A
+bss   011A   0126   000C
+entry 0000
+
+OBJECT                          CODE       DATA       BSS
+m1.z                            0000 0028  0100 000E  011A 000C
+m2.z                            0028 000E  010E 000C  0126 0000
+m3.z                            0036 0006  011A 0000  0126 0000
+  absolute 0200 0012
+
+SYMBOLS BY ADDRESS
+0000  code   main                             m1.z
+0028  code   subr                             m2.z
+0036  code   m3go                             m3.z
+0100  data   gw                               m1.z
+0102  data   ptr                              m1.z
+0104  data   lp                               m1.z
+010E  data   tab                              m2.z
+0116  data   cnt                              m2.z
+0118  data   back                             m2.z
+011A  bss    buf                              m1.z
+011C  bss    big                              m1.z
+0200  abs    vec                              m3.z
+
+SYMBOLS BY NAME
+0118  data   back                             m2.z
+011C  bss    big                              m1.z
+011A  bss    buf                              m1.z
+0116  data   cnt                              m2.z
+0100  data   gw                               m1.z
+0104  data   lp                               m1.z
+0036  code   m3go                             m3.z
+0000  code   main                             m1.z
+0102  data   ptr                              m1.z
+0028  code   subr                             m2.z
+010E  data   tab                              m2.z
+0200  abs    vec                              m3.z

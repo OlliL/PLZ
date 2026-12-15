@@ -19,10 +19,14 @@ of `out/` that is missing, or any other file, is a difference.
 
 ## Where the expected results come from
 
-Not from plzld: a link of the cases is made by an independent loader of the same objects (`ld` of WEGA under a Z8000
+Not from plzld: a link of the cases is made by an independent loader of the same objects (`ld` of WEGA, for segmented objects `sld`, under a Z8000
 emulator, in the P8000 project, github.com/OlliL/P8000, `WEGA/host/tools/plzldcases.py`). Its load module is
 reduced to what plzld writes (the code and data without padding, only the defined global symbols); the image
 cases (`-F`, `-W`, `-P`, `-Z`, `-D`) apply a model of those options to that load module. The cases `z*` give plzld
 the objects of the Zilog format and the original ld the s.out objects of the same sources (`zm*`: both formats
 mixed). The cases `err_*` have hand-written messages, the cases `zabs_*` (`$ABS`, which no original links)
-hand-written files, checked against the listing of the module.
+hand-written files, checked against the listing of the module; the maps (`map_abs`, `smap`) and the short addresses sld
+gets wrong (`ssh_*`) are checked by reading, too.
+
+The segmented cases: `sc_*`, `so_*`, `sl_*`, `sg_*`, `sabs_*`, `spsec_*`, `sbig_*` objects of C and assembler, `sz*` PLZ/ASM,
+`sp_*`, `spm_*`, `sps_*` PLZ/SYS. They avoid the links where `sld` has an error (ld/README.md, "Segmented programs").

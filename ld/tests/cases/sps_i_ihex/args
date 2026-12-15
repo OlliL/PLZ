@@ -1,0 +1,8 @@
+-i
+-F
+ihex
+-o
+t
+sp3s.z
+sb.o
+su.o

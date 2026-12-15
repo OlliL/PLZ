@@ -294,7 +294,7 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 	}
 	o->origin[TEXT] = 0;
 	o->origin[DATA] = 0;
-	o->origin[BSS] = o->size[DATA];
+	o->origin[BSS] = o->seg ? 0 : o->size[DATA];
 	for (i = 0; i < (unsigned long)o->nosym; i++)
 		if ((o->osyms[i].type & S_TYPE) == S_BSS)
 			o->osyms[i].value += o->origin[BSS];

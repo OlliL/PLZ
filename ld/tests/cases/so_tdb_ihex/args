@@ -1,0 +1,15 @@
+-i
+-t
+0x400
+-d
+0x1000
+-b
+0x2000
+-F
+ihex
+-o
+t
+sb.o
+su.o
+sc.o
+se.o

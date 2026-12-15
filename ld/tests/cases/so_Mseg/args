@@ -1,0 +1,8 @@
+-M3:b
+0x500
+-o
+t
+sb.o
+su.o
+sc.o
+se.o
