@@ -29,6 +29,13 @@ struct absblk {
 	struct absblk *next;
 };
 
+/* an entry of the segment table of a segmented object: its code, data and bss go into segments of their own choice */
+struct ent {
+	unsigned long size[NAREA];	/* even */
+	unsigned long origin[NAREA];	/* where they start in the offsets the object uses for them */
+	unsigned long image[2];		/* where the code and the data start in the image of the object */
+};
+
 /* an object: one file or one member of an archive */
 struct obj {
 	char *name;			/* the file, or "archive(member)" */
@@ -38,6 +45,10 @@ struct obj {
 	unsigned long base[NAREA];	/* where they start in the program (link.c) */
 	uint8_t *image;			/* code then data (size[TEXT] + size[DATA] bytes) */
 	uint8_t *reloc;			/* a relocation word per word of image */
+	int seg;			/* a segmented object (Z8001): nent, ent; not size, origin, base */
+	int nent;
+	struct ent *ent;
+	unsigned long imsize;		/* the bytes of image */
 	int nslot;			/* the entries of its symbol table (a long name takes several) */
 	struct sym **slot;		/* per entry: its global symbol, or 0 (link.c) */
 	struct absblk *abs;		/* its bytes at absolute addresses */
@@ -52,6 +63,7 @@ struct osym {
 	int type;			/* S_* with S_EXT */
 	unsigned long value;		/* in the object's own addresses; of an undefined one: its size (a common) */
 	int slot;			/* the entry of the symbol table it starts at */
+	int ent;			/* segmented: the entry of the segment table; the value is the offset in the segment */
 };
 
 /* a global symbol */

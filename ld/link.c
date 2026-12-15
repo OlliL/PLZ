@@ -81,6 +81,9 @@ void add_obj(struct obj *o)
 	struct osym *os;
 	struct sym *s;
 
+	if (objs && objs->seg != o->seg)
+		fatal("%s: a %ssegmented object, but %s is %ssegmented", o->name, o->seg ? "" : "non-", objs->name,
+		    objs->seg ? "" : "non-");
 	*objtail = o;
 	objtail = &o->next;
 	o->slot = xmalloc(sizeof *o->slot * (o->nslot + 1));
@@ -226,6 +229,8 @@ void link_program(void)
 	int sp;
 	uint8_t *img;
 
+	if (objs && objs->seg)
+		fatal("%s: a segmented object: they are read, but not yet bound", objs->name);
 	/* the layout */
 	a = start[TEXT] != (unsigned long)-1 ? start[TEXT] : 0;
 	for (o = objs; o; o = o->next) {

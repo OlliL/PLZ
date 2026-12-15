@@ -1,11 +1,25 @@
 /*
  * input.c: the files of the command line: objects (s.out of the non-segmented Z8000: E707, and E711 with separate
- * code and data; the Zilog format: zobj.c) and archives of them (ar: FF65).
+ * code and data; s.out of the segmented Z8000: E607, E611; the Zilog format: zobj.c) and archives of them (ar: FF65).
  *
  * An object: a header of 24 bytes, a segment table of one entry (16 bytes: the sizes of code, data and bss), the
  * image (code, then data), a relocation word per word of the image, the symbol table (entries of 14 bytes: a long
  * value, the type, a byte, 8 bytes of name; a name of more than 8 characters has 0x80 | its length + 1 in the first
  * byte and goes on over the next entries, 14 bytes each). All numbers are big endian.
+ *
+ * A segmented object has several entries in its segment table, each with code, data and bss of its own (scc and cas:
+ * entry 0 the code, 1 the data, 2 the bss); the image has the code and the data of each in the order of the table. A
+ * symbol says its entry in the byte behind the type; its value is the offset in the segment (the upper word, the
+ * number of the segment, does not count). In E607 the data of an entry are numbered behind its code, the bss behind the
+ * data. Relocation words:
+ *
+ *   0                     absolute (bits 3 to 1 are 0)
+ *   E << 8 | K << 4 | A   an address of entry E, A 3 its code, 5 its data, 7 its bss
+ *   N << 4 | 8 + K        an address of the symbol at entry N of the symbol table
+ *
+ * with K 0 the offset, 1 the segment word of a long address (0x8000 | segment << 8): the next word is its offset and
+ * has a relocation word of the same symbol or entry, or none (only the segment is meant); 2 a short address
+ * (segment << 8 | offset below 256).
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -46,8 +60,9 @@ static void read_syms(struct obj *o, const uint8_t *p, unsigned long n)
 		const uint8_t *e = p + 14L * k;
 		struct osym *s = &o->osyms[o->nosym++];
 
-		s->value = w32(e);
-		s->type = e[4];
+		s->value = o->seg ? w16(e + 2) : w32(e);
+		s->type = o->seg ? e[4] & ~0x40 : e[4];	/* 0x40: the sign of the segmented assembler, no meaning here */
+		s->ent = o->seg ? e[5] : 0;
 		s->slot = k;
 		if (e[6] & 0x80) {
 			len = (e[6] & 0x7F) - 1;
@@ -69,6 +84,92 @@ static void read_syms(struct obj *o, const uint8_t *p, unsigned long n)
 	}
 }
 
+/* 1 when the relocation words of a segmented object are of the kinds above; their entries and symbols exist */
+static void check_seg_reloc(const struct obj *o)
+{
+	unsigned long i;
+	unsigned r, next;
+	int ok, k;
+
+	for (i = 0; i < o->imsize; i += 2) {
+		r = w16(o->reloc + i);
+		k = r & 8 ? (int)(r & 7) : (int)(r >> 4 & 7);
+		if (r & 8)
+			ok = k <= 2 && (int)(r >> 4) < o->nslot;
+		else if ((r & 0xE) == 0)
+			ok = 1;
+		else
+			ok = (r & 0x81) == 1 && k <= 2 && (int)(r >> 8) < o->nent;
+		if (ok && k == 1 && (r & 0xE) != 0) {	/* its offset follows */
+			next = i + 2 < o->imsize ? w16(o->reloc + i + 2) : 0;
+			ok = (next & 0xE) == 0 || next == (r & 8 ? r - 1 : (r & 0xFF0F));
+		}
+		if (!ok)
+			fatal("%s: relocation 0x%04x at 0x%lx: not of a segmented object", o->name, r, i);
+		if (k == 1 && (r & 0xE) != 0)
+			i += 2;
+	}
+}
+
+/* a segmented object (s.out: E607, E611) */
+static struct obj *read_seg(const char *name, const uint8_t *d, unsigned long size)
+{
+	struct obj *o;
+	struct osym *s;
+	struct ent *e;
+	unsigned long imsize = w32(d + 2), segt = w16(d + 10), nsyms = w16(d + 12), a = 0;
+	int sep = w16(d) == 0xE611, i, t;
+
+	if (segt == 0 || segt % 16 != 0)
+		fatal("%s: bad segment table", name);
+	if (w16(d + 18) & 1)
+		fatal("%s: has no relocation (a load module, or stripped)", name);
+	if (24 + segt + 2 * imsize + nsyms > size)
+		fatal("%s: too short", name);
+	o = xmalloc(sizeof *o);
+	memset(o, 0, sizeof *o);
+	o->name = xstrdup(name);
+	o->seg = 1;
+	o->sep = sep;
+	o->nent = (int)(segt / 16);
+	o->ent = xmalloc(sizeof *o->ent * (size_t)o->nent);
+	for (i = 0; i < o->nent; i++) {
+		const uint8_t *p = d + 24 + 16L * i;
+
+		e = &o->ent[i];
+		if (p[11] & 0xF8)
+			fatal("%s: an area with an address", name);
+		for (t = 0; t < NAREA; t++)
+			e->size[t] = w16(p + 4 + 2 * t);
+		if ((e->size[TEXT] | e->size[DATA]) & 1)
+			fatal("%s: an area of an odd size", name);
+		e->size[BSS] = (e->size[BSS] + 1) & ~1UL;
+		e->origin[TEXT] = 0;
+		e->origin[DATA] = sep ? 0 : e->size[TEXT];
+		e->origin[BSS] = sep ? 0 : e->size[TEXT] + e->size[DATA];
+		e->image[0] = a;
+		a += e->size[TEXT];
+		e->image[1] = a;
+		a += e->size[DATA];
+	}
+	if (a != imsize)
+		fatal("%s: the segment table does not fit the image", name);
+	o->imsize = imsize;
+	o->image = xmalloc(imsize + 1);
+	memcpy(o->image, d + 24 + segt, imsize);
+	o->reloc = xmalloc(imsize + 1);
+	memcpy(o->reloc, d + 24 + segt + imsize, imsize);
+	read_syms(o, d + 24 + segt + 2 * imsize, nsyms);
+	for (i = 0; i < o->nosym; i++) {
+		s = &o->osyms[i];
+		t = s->type & S_TYPE;
+		if ((s->type & S_EXT) && (t == S_CODE || t == S_DATA || t == S_BSS) && s->ent >= o->nent)
+			fatal("%s: %s: in an unknown segment", name, s->name);
+	}
+	check_seg_reloc(o);
+	return o;
+}
+
 /* an object from data (size bytes); name for the messages */
 struct obj *read_obj(const char *name, const uint8_t *d, unsigned long size)
 {
@@ -81,8 +182,10 @@ struct obj *read_obj(const char *name, const uint8_t *d, unsigned long size)
 	if (size < 40)
 		fatal("%s: not an object", name);
 	magic = w16(d);
-	if (magic == 0xE607 || magic == 0xE611 || magic == 0xE605)
-		fatal("%s: a segmented object (not supported yet)", name);
+	if (magic == 0xE607 || magic == 0xE611)
+		return read_seg(name, d, size);
+	if (magic == 0xE605)
+		fatal("%s: not an object", name);
 	if (magic == 0xE507 || magic == 0xE511 || magic == 0xE505)
 		fatal("%s: an 8-bit object (not supported yet)", name);
 	if (magic != 0xE707 && magic != 0xE711)
@@ -142,7 +245,7 @@ int load_archive(const char *name, const uint8_t *d, unsigned long size)
 			msize = w32(d + p + 22);
 			if (p + 26 + msize > size)
 				fatal("%s: bad archive", name);
-			if (!strcmp(mname, "__.SYMDEF") || msize < 2 || (d[p + 26] != 0xE7 && !is_zobj(d + p + 26, msize)))
+			if (!strcmp(mname, "__.SYMDEF") || msize < 2 || (d[p + 26] != 0xE7 && d[p + 26] != 0xE6 && !is_zobj(d + p + 26, msize)))
 				continue;	/* the table of contents, or no object (a text of the archive) */
 			full = xmalloc(strlen(name) + strlen(mname) + 3);
 			sprintf(full, "%s(%s)", name, mname);
