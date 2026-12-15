@@ -60,6 +60,7 @@ own; their size is counted as in the original, so error 5 comes at the same prog
 |---|---|
 | after an error the object file should be emptied, but the procedure that does it is empty | it is emptied |
 | the names of the operators `sll` and `srl` are missing in the listing of `-t` (what lies behind the table is printed) | added |
+| `-o` without a name behind it is accepted, the object goes to a file that is removed | error 3 |
 | the command line is cut at 100 characters | no limit |
 | the messages are read from /usr/lib/plzcg.errs | they are in the program |
 

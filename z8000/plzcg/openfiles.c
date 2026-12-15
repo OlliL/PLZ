@@ -59,6 +59,8 @@ void skipblanks(void)
 static void getname(BYTE lu)
 {
 	skipblanks();
+	if (isend(*cmdptr) == 1)
+		fatal(3); /* -o without a name */
 	files[lu] = nameptr;
 	cmdptr = copyname(cmdptr, nameptr, &nameptr);
 }
