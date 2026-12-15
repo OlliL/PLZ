@@ -1,0 +1,13 @@
+m MODULE
+EXTERNAL
+  f3 PROCEDURE RETURNS (WORD BYTE LONG)
+  f1 PROCEDURE (WORD)
+GLOBAL
+  w v WORD
+  b BYTE
+  l j LONG
+  p PROCEDURE
+  ENTRY
+    IF l = 1 ORIF l = 0 ORIF l = 1 ORIF l = 2 ORIF l = 3 ORIF l = 4 ORIF l = 5 ORIF l = 6 ORIF l = 7 ORIF l = 8 ORIF l = 9 ORIF l = 10 ORIF l = 11 ORIF l = 12 ORIF l = 13 ORIF l = 14 ORIF l = 15 ORIF l = 16 ORIF l = 17 ORIF l = 18 ORIF l = 19 THEN w := 1 FI
+  END p
+END m

@@ -1,0 +1,3 @@
+  35   1      x PROCEDURE LOCAL a BYTE := 1 ENTRY END x
+                                        ^       ^
+***error(S)    71  90

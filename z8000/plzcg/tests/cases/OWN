@@ -1,0 +1,13 @@
+cg_elses26_u8000s: abort
+cg_elses26: abort
+cg_elses40_u8000s: abort
+cg_elses40: abort
+cg_elses49_u8000s: abort
+cg_elses49: abort
+cg_elses50_u8000s: abort
+cg_elses50: abort
+cg_jumps51_u8000s: abort
+cg_jumps51: abort
+err_nest_if100: abort
+err_bigcase54: abort
+err_bigcase55: abort

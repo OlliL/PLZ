@@ -1,0 +1,6 @@
+  35          CONSTANT X := X
+                            ^
+***error(S)    80
+  36        END m
+              ^
+***error(S)    44

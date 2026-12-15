@@ -1,0 +1,3 @@
+  27          x RECORD [a ARRAY [* BYTE]]
+                                 ^
+***error(S)    63

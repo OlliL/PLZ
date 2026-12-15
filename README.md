@@ -18,11 +18,14 @@ EPROM parts.
 | Program | Directory | What it is |
 |---|---|---|
 | `plzasmz8000` | `z8000/plzasm` | the PLZ/ASM assembler for the Z8000 (Z8001, Z8002): s.out objects, segmented or not, or Zilog objects with `-z` |
+| `plzsys` | `sys` | the PLZ/SYS compiler: a source into Z code for the Z8002, the Z8001 or the Z80 |
+| `plzcgz8000` | `z8000/plzcg` | the code generator of PLZ/SYS for the Z8000: Z code into Zilog objects |
 | `plzld` | `ld` | the loader: binds the objects of the non-segmented Z8000 (s.out or the Zilog format) into a load module, a memory image, Intel-Hex or EPROM parts |
 
-Planned: PLZ/SYS for the Z8000, then the tools for other Zilog processors (Z8, Z80). A program for one processor
+`plzld` cannot yet bind the objects of `plzcgz8000`: it does not know some of their records. This is the next step, then
+the tools for other Zilog processors (Z8, Z80). A program for one processor
 carries its name, so the tools for several processors can be installed side by side; a tool for every processor
-(the loader) has none.
+(the loader, the PLZ/SYS compiler) has none.
 
 ## The languages
 
@@ -30,9 +33,10 @@ carries its name, so the tools for several processors can be installed side by s
   types, variables and initial values, procedures, IF, CASE, DO, EXIT, REPEAT.
 - [doc/plzasm.md](doc/plzasm.md): PLZ/ASM for the Z8000: statements, operands, expressions, sections and directives,
   the instructions.
-- doc/plzsys.md (to come): PLZ/SYS.
+- [doc/plzsys.md](doc/plzsys.md): PLZ/SYS: types and pointers, expressions, conditions, procedures, the messages of the
+  compiler.
 
-German versions beside them: [doc/plz.de.md](doc/plz.de.md), [doc/plzasm.de.md](doc/plzasm.de.md).
+German versions beside the first two: [doc/plz.de.md](doc/plz.de.md), [doc/plzasm.de.md](doc/plzasm.de.md).
 
 ## Building
 
@@ -47,6 +51,8 @@ You need a C99 compiler, make and a POSIX system.
 
     z8000/plzasm/plzasmz8000 prog.s -l          # prog.s -> a.out, the listing prog.l
     z8000/plzasm/plzasmz8000 prog.s -u -o prog.o
+    sys/plzsys -l prog.p                        # prog.p -> prog.z, the listing prog.l
+    z8000/plzcg/plzcgz8000 -o prog.o prog.z     # prog.z -> the Zilog object prog.o
     ld/plzld -o prog a.o b.o                    # binds a.o and b.o into the load module prog
     ld/plzld -F ihex -o prog.hex a.o b.o        # the same as Intel-Hex
 
@@ -63,7 +69,8 @@ described in the `tests/README.md` of the tool.
 The assembler is ported from the PLZ/ASM assembler of ZEUS, Zilog's UNIX for the Z8000, in the version of WEGA
 (the operating system of the P8000), as the P8000 project reconstructed its source (github.com/OlliL/P8000). It
 writes the same objects as that program, so it can also serve to build the PLZ/ASM sources of that system; its
-README lists the bugs it fixes. The loader is written for this repository.
+README lists the bugs it fixes. The PLZ/SYS compiler and its code generator are ported in the same way from plzsys 4.2 and
+plzcg 2.3. The loader is written for this repository.
 
 ## Layout
 
@@ -71,6 +78,9 @@ One directory per processor family, one per tool below it; a tool for every proc
 
 ```
 z8000/plzasm/   PLZ/ASM for the Z8000
+z8000/plzcg/    the code generator of PLZ/SYS for the Z8000
+sys/            the PLZ/SYS compiler (every processor)
+plzio/          the PLZ I/O package and the types, shared by sys and z8000/plzcg
 ld/             the loader
 ```
 

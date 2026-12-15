@@ -1,0 +1,3 @@
+  35   1      x PROCEDURE (a WORD) LOCAL a BYTE ENTRY END x
+                                         ^
+***error(S)    99

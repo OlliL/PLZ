@@ -1,0 +1,3 @@
+  33   1        IF f0 CASE 1 THEN FI
+                    ^
+***error(S)   130

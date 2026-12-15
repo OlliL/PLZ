@@ -1,0 +1,3 @@
+  27          x ARRAY [40000 BYTE] y ARRAY [40000 BYTE]
+                                                      ^
+***error(S)   237

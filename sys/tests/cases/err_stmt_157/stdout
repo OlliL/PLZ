@@ -1,0 +1,3 @@
+  33   1        w := SIZEOF nix
+                              ^
+***error(S)    50

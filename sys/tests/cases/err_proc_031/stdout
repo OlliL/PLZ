@@ -1,0 +1,3 @@
+  35   1      x PROCEDURE ENTRY LOCAL a WORD END x
+                                    ^
+***error(S)    90

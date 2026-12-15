@@ -1,0 +1,3 @@
+  27          x ARRAY [* WORD] := 'a'
+                                    ^
+***error(S)   140

@@ -1,0 +1,3 @@
+  35          TYPE X RECORD [a X]
+                                ^
+***error(S)    67

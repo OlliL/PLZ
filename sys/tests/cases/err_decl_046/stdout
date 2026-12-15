@@ -1,0 +1,3 @@
+  27          x ARRAY [* BYTE] := ''
+                                    ^
+***error(S)    14

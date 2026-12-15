@@ -1,0 +1,6 @@
+  33   1        IF w CASE 1 THEN v := 1 CASE
+                                           ^
+***error(S)    32
+  34   3      END main
+                ^
+***error(S)   113

@@ -1,0 +1,6 @@
+  28          main PROCEDURE (pv WORD) RETURNS (rv WORD)
+                 ^
+***error(S)    70
+  34   1      END main
+                ^
+***warning(S)     4

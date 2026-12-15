@@ -1,0 +1,6 @@
+  57   1        DO OD
+                    ^
+***warning(S)     8
+ 140            r := 3
+                ^
+***warning(S)     8

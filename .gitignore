@@ -1,3 +1,6 @@
 *.o
 /z8000/plzasm/plzasmz8000
 /ld/plzld
+/sys/plzsys
+/z8000/plzcg/plzcgz8000
+!/z8000/plzcg/tests/cases/**

@@ -1,0 +1,3 @@
+  27          x ARRAY [5 WORD
+                            ^
+***error(S)    42

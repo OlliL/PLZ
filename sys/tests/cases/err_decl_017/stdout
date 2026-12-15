@@ -1,0 +1,3 @@
+  27          x WORD := NIL
+                          ^
+***error(S)   141

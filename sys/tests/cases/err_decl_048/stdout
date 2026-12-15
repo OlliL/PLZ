@@ -1,0 +1,3 @@
+  27          x y ARRAY [* BYTE] := 'a'
+                         ^
+***error(S)    63

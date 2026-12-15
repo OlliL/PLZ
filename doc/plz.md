@@ -20,7 +20,7 @@ Every member shares one *kernel*: the way a program is written down (its lexical
 declaration classes, constants, data types, variables with their initial values, procedures, and the structured
 statements IF, CASE, DO, EXIT and REPEAT. What a member adds is the kind of *action* that fills this frame:
 
-- **PLZ/SYS** (doc/plzsys.md, to come) is a high-level systems language: expressions over variables, assignments,
+- **PLZ/SYS** (doc/plzsys.md) is a high-level systems language: expressions over variables, assignments,
   pointers, procedures with parameters and results; its conditions are boolean expressions.
 - **PLZ/ASM** (doc/plzasm.md) is a structured assembler: the actions are machine instructions of the processor, the
   conditions of IF are the flags, the selector of CASE is a register.

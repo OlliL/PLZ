@@ -1,0 +1,3 @@
+  35          TYPE X ARRAY [2 X]
+                               ^
+***error(S)    66

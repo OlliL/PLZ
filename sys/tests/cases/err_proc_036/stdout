@@ -1,0 +1,3 @@
+  35   1      w PROCEDURE ENTRY END w
+              ^                   ^
+***error(S)  ***warning(S)    99   4

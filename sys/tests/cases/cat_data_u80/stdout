@@ -1,0 +1,9 @@
+  12          gl LONG := 7
+                       ^
+***error(S)    60
+  28   4        a := b
+                     ^
+***error(S)   100
+  29   5        a := gt
+                      ^
+***error(S)    50

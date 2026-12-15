@@ -1,0 +1,6 @@
+  33            f2(1, p)
+                       ^
+***error(S)   159
+  34   1      END main
+                ^
+***error(S)    44

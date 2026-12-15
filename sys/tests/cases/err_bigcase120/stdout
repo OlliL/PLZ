@@ -1,0 +1,6 @@
+ 100  68        CASE 66 THEN v := 66
+                                   ^
+***error(S)   232
+ 140 108        CASE 106 THEN v := 106
+                                     ^
+***error(S)   232

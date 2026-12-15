@@ -1,0 +1,3 @@
+  27          x RECORD [a b WORD] := [1 2 3]
+                                           ^
+***error(S)    82

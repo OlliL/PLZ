@@ -1,0 +1,3 @@
+  33   1        IF s CASE 128 THEN v := 1 FI
+                            ^
+***error(S)   120

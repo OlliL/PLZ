@@ -1,0 +1,3 @@
+  35   1      main PROCEDURE ENTRY END main
+                 ^                   ^
+***error(S)  ***warning(S)    99   4

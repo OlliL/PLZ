@@ -1,0 +1,3 @@
+  33   1        w := SIZEOF w.a
+                             ^
+***error(S)   104

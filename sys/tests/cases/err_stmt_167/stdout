@@ -1,0 +1,3 @@
+  33   1        IF w = 1 THEN v := 1
+                                   ^
+***error(S)    31

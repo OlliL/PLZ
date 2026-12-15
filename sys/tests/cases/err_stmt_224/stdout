@@ -1,0 +1,3 @@
+  33            x: DO x: DO EXIT FROM x OD OD
+                      ^   ^
+***error(S)   100  44

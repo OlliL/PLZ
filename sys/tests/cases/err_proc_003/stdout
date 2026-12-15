@@ -1,0 +1,3 @@
+  35   1      x PROCEDURE ENTRY END y
+                                  ^
+***warning(S)     4

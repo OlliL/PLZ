@@ -1,0 +1,3 @@
+  33   1        DO OD w := 1
+                      ^
+***warning(S)     8

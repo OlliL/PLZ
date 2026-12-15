@@ -1,0 +1,3 @@
+m MODULE
+GLOBAL m WORD
+END m

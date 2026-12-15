@@ -1,0 +1,3 @@
+  33   1        CASE 1 THEN v := 1 FI
+                   ^      ^         ^
+***error(S)    90  90  30

@@ -1,0 +1,3 @@
+  27          x WORD := 'abc'
+                            ^
+***error(S)   121

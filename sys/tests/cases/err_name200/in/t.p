@@ -1,0 +1,38 @@
+m MODULE
+CONSTANT
+  K := 5
+TYPE
+  PR ^R
+  R RECORD [a BYTE b WORD n PR]
+  PB ^BYTE
+  A ARRAY [5 WORD]
+  A2 ARRAY [3 4 BYTE]
+EXTERNAL
+  f0 PROCEDURE
+  f1 PROCEDURE (WORD)
+  f2 PROCEDURE (BYTE PB) RETURNS (WORD)
+  f3 PROCEDURE RETURNS (WORD BYTE)
+GLOBAL
+  b c BYTE
+  w v WORD
+  i INTEGER
+  s SHORT_INTEGER
+  l LONG
+  j LONG_INTEGER
+  p PB
+  q PR
+  r R
+  a A
+  t A2
+  nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn WORD
+  main PROCEDURE (pv WORD) RETURNS (rv WORD)
+  LOCAL
+    lv WORD
+
+  ENTRY
+    nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn := 1
+    nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnx := 2
+    nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnxy := 3
+  END main
+
+END m

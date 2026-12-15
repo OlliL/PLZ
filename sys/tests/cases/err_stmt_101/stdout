@@ -1,0 +1,6 @@
+  33            p := ##b
+                      ^
+***error(S)   101
+  34   1      END main
+                ^
+***error(S)    44

@@ -1,0 +1,543 @@
+m MODULE
+GLOBAL
+  v0 WORD := 0
+  v1 WORD := 1
+  v2 WORD := 2
+  v3 WORD := 3
+  v4 WORD := 4
+  v5 WORD := 5
+  v6 WORD := 6
+  v7 WORD := 7
+  v8 WORD := 8
+  v9 WORD := 9
+  v10 WORD := 10
+  v11 WORD := 11
+  v12 WORD := 12
+  v13 WORD := 13
+  v14 WORD := 14
+  v15 WORD := 15
+  v16 WORD := 16
+  v17 WORD := 17
+  v18 WORD := 18
+  v19 WORD := 19
+  v20 WORD := 20
+  v21 WORD := 21
+  v22 WORD := 22
+  v23 WORD := 23
+  v24 WORD := 24
+  v25 WORD := 25
+  v26 WORD := 26
+  v27 WORD := 27
+  v28 WORD := 28
+  v29 WORD := 29
+  v30 WORD := 30
+  v31 WORD := 31
+  v32 WORD := 32
+  v33 WORD := 33
+  v34 WORD := 34
+  v35 WORD := 35
+  v36 WORD := 36
+  v37 WORD := 37
+  v38 WORD := 38
+  v39 WORD := 39
+  v40 WORD := 40
+  v41 WORD := 41
+  v42 WORD := 42
+  v43 WORD := 43
+  v44 WORD := 44
+  v45 WORD := 45
+  v46 WORD := 46
+  v47 WORD := 47
+  v48 WORD := 48
+  v49 WORD := 49
+  v50 WORD := 50
+  v51 WORD := 51
+  v52 WORD := 52
+  v53 WORD := 53
+  v54 WORD := 54
+  v55 WORD := 55
+  v56 WORD := 56
+  v57 WORD := 57
+  v58 WORD := 58
+  v59 WORD := 59
+  v60 WORD := 60
+  v61 WORD := 61
+  v62 WORD := 62
+  v63 WORD := 63
+  v64 WORD := 64
+  v65 WORD := 65
+  v66 WORD := 66
+  v67 WORD := 67
+  v68 WORD := 68
+  v69 WORD := 69
+  v70 WORD := 70
+  v71 WORD := 71
+  v72 WORD := 72
+  v73 WORD := 73
+  v74 WORD := 74
+  v75 WORD := 75
+  v76 WORD := 76
+  v77 WORD := 77
+  v78 WORD := 78
+  v79 WORD := 79
+  v80 WORD := 80
+  v81 WORD := 81
+  v82 WORD := 82
+  v83 WORD := 83
+  v84 WORD := 84
+  v85 WORD := 85
+  v86 WORD := 86
+  v87 WORD := 87
+  v88 WORD := 88
+  v89 WORD := 89
+  v90 WORD := 90
+  v91 WORD := 91
+  v92 WORD := 92
+  v93 WORD := 93
+  v94 WORD := 94
+  v95 WORD := 95
+  v96 WORD := 96
+  v97 WORD := 97
+  v98 WORD := 98
+  v99 WORD := 99
+  v100 WORD := 100
+  v101 WORD := 101
+  v102 WORD := 102
+  v103 WORD := 103
+  v104 WORD := 104
+  v105 WORD := 105
+  v106 WORD := 106
+  v107 WORD := 107
+  v108 WORD := 108
+  v109 WORD := 109
+  v110 WORD := 110
+  v111 WORD := 111
+  v112 WORD := 112
+  v113 WORD := 113
+  v114 WORD := 114
+  v115 WORD := 115
+  v116 WORD := 116
+  v117 WORD := 117
+  v118 WORD := 118
+  v119 WORD := 119
+  v120 WORD := 120
+  v121 WORD := 121
+  v122 WORD := 122
+  v123 WORD := 123
+  v124 WORD := 124
+  v125 WORD := 125
+  v126 WORD := 126
+  v127 WORD := 127
+  v128 WORD := 128
+  v129 WORD := 129
+  v130 WORD := 130
+  v131 WORD := 131
+  v132 WORD := 132
+  v133 WORD := 133
+  v134 WORD := 134
+  v135 WORD := 135
+  v136 WORD := 136
+  v137 WORD := 137
+  v138 WORD := 138
+  v139 WORD := 139
+  v140 WORD := 140
+  v141 WORD := 141
+  v142 WORD := 142
+  v143 WORD := 143
+  v144 WORD := 144
+  v145 WORD := 145
+  v146 WORD := 146
+  v147 WORD := 147
+  v148 WORD := 148
+  v149 WORD := 149
+  v150 WORD := 150
+  v151 WORD := 151
+  v152 WORD := 152
+  v153 WORD := 153
+  v154 WORD := 154
+  v155 WORD := 155
+  v156 WORD := 156
+  v157 WORD := 157
+  v158 WORD := 158
+  v159 WORD := 159
+  v160 WORD := 160
+  v161 WORD := 161
+  v162 WORD := 162
+  v163 WORD := 163
+  v164 WORD := 164
+  v165 WORD := 165
+  v166 WORD := 166
+  v167 WORD := 167
+  v168 WORD := 168
+  v169 WORD := 169
+  v170 WORD := 170
+  v171 WORD := 171
+  v172 WORD := 172
+  v173 WORD := 173
+  v174 WORD := 174
+  v175 WORD := 175
+  v176 WORD := 176
+  v177 WORD := 177
+  v178 WORD := 178
+  v179 WORD := 179
+  v180 WORD := 180
+  v181 WORD := 181
+  v182 WORD := 182
+  v183 WORD := 183
+  v184 WORD := 184
+  v185 WORD := 185
+  v186 WORD := 186
+  v187 WORD := 187
+  v188 WORD := 188
+  v189 WORD := 189
+  v190 WORD := 190
+  v191 WORD := 191
+  v192 WORD := 192
+  v193 WORD := 193
+  v194 WORD := 194
+  v195 WORD := 195
+  v196 WORD := 196
+  v197 WORD := 197
+  v198 WORD := 198
+  v199 WORD := 199
+  v200 WORD := 200
+  v201 WORD := 201
+  v202 WORD := 202
+  v203 WORD := 203
+  v204 WORD := 204
+  v205 WORD := 205
+  v206 WORD := 206
+  v207 WORD := 207
+  v208 WORD := 208
+  v209 WORD := 209
+  v210 WORD := 210
+  v211 WORD := 211
+  v212 WORD := 212
+  v213 WORD := 213
+  v214 WORD := 214
+  v215 WORD := 215
+  v216 WORD := 216
+  v217 WORD := 217
+  v218 WORD := 218
+  v219 WORD := 219
+  v220 WORD := 220
+  v221 WORD := 221
+  v222 WORD := 222
+  v223 WORD := 223
+  v224 WORD := 224
+  v225 WORD := 225
+  v226 WORD := 226
+  v227 WORD := 227
+  v228 WORD := 228
+  v229 WORD := 229
+  v230 WORD := 230
+  v231 WORD := 231
+  v232 WORD := 232
+  v233 WORD := 233
+  v234 WORD := 234
+  v235 WORD := 235
+  v236 WORD := 236
+  v237 WORD := 237
+  v238 WORD := 238
+  v239 WORD := 239
+  v240 WORD := 240
+  v241 WORD := 241
+  v242 WORD := 242
+  v243 WORD := 243
+  v244 WORD := 244
+  v245 WORD := 245
+  v246 WORD := 246
+  v247 WORD := 247
+  v248 WORD := 248
+  v249 WORD := 249
+  v250 WORD := 250
+  v251 WORD := 251
+  v252 WORD := 252
+  v253 WORD := 253
+  v254 WORD := 254
+  v255 WORD := 255
+  v256 WORD := 256
+  v257 WORD := 257
+  v258 WORD := 258
+  v259 WORD := 259
+  v260 WORD := 260
+  v261 WORD := 261
+  v262 WORD := 262
+  v263 WORD := 263
+  v264 WORD := 264
+  v265 WORD := 265
+  v266 WORD := 266
+  v267 WORD := 267
+  v268 WORD := 268
+  v269 WORD := 269
+  v270 WORD := 270
+  v271 WORD := 271
+  v272 WORD := 272
+  v273 WORD := 273
+  v274 WORD := 274
+  v275 WORD := 275
+  v276 WORD := 276
+  v277 WORD := 277
+  v278 WORD := 278
+  v279 WORD := 279
+  v280 WORD := 280
+  v281 WORD := 281
+  v282 WORD := 282
+  v283 WORD := 283
+  v284 WORD := 284
+  v285 WORD := 285
+  v286 WORD := 286
+  v287 WORD := 287
+  v288 WORD := 288
+  v289 WORD := 289
+  v290 WORD := 290
+  v291 WORD := 291
+  v292 WORD := 292
+  v293 WORD := 293
+  v294 WORD := 294
+  v295 WORD := 295
+  v296 WORD := 296
+  v297 WORD := 297
+  v298 WORD := 298
+  v299 WORD := 299
+  p0 PROCEDURE
+  ENTRY
+    v0 := v1
+  END p0
+  p1 PROCEDURE
+  ENTRY
+    v1 := v2
+  END p1
+  p2 PROCEDURE
+  ENTRY
+    v2 := v3
+  END p2
+  p3 PROCEDURE
+  ENTRY
+    v3 := v4
+  END p3
+  p4 PROCEDURE
+  ENTRY
+    v4 := v5
+  END p4
+  p5 PROCEDURE
+  ENTRY
+    v5 := v6
+  END p5
+  p6 PROCEDURE
+  ENTRY
+    v6 := v7
+  END p6
+  p7 PROCEDURE
+  ENTRY
+    v7 := v8
+  END p7
+  p8 PROCEDURE
+  ENTRY
+    v8 := v9
+  END p8
+  p9 PROCEDURE
+  ENTRY
+    v9 := v10
+  END p9
+  p10 PROCEDURE
+  ENTRY
+    v10 := v11
+  END p10
+  p11 PROCEDURE
+  ENTRY
+    v11 := v12
+  END p11
+  p12 PROCEDURE
+  ENTRY
+    v12 := v13
+  END p12
+  p13 PROCEDURE
+  ENTRY
+    v13 := v14
+  END p13
+  p14 PROCEDURE
+  ENTRY
+    v14 := v15
+  END p14
+  p15 PROCEDURE
+  ENTRY
+    v15 := v16
+  END p15
+  p16 PROCEDURE
+  ENTRY
+    v16 := v17
+  END p16
+  p17 PROCEDURE
+  ENTRY
+    v17 := v18
+  END p17
+  p18 PROCEDURE
+  ENTRY
+    v18 := v19
+  END p18
+  p19 PROCEDURE
+  ENTRY
+    v19 := v20
+  END p19
+  p20 PROCEDURE
+  ENTRY
+    v20 := v21
+  END p20
+  p21 PROCEDURE
+  ENTRY
+    v21 := v22
+  END p21
+  p22 PROCEDURE
+  ENTRY
+    v22 := v23
+  END p22
+  p23 PROCEDURE
+  ENTRY
+    v23 := v24
+  END p23
+  p24 PROCEDURE
+  ENTRY
+    v24 := v25
+  END p24
+  p25 PROCEDURE
+  ENTRY
+    v25 := v26
+  END p25
+  p26 PROCEDURE
+  ENTRY
+    v26 := v27
+  END p26
+  p27 PROCEDURE
+  ENTRY
+    v27 := v28
+  END p27
+  p28 PROCEDURE
+  ENTRY
+    v28 := v29
+  END p28
+  p29 PROCEDURE
+  ENTRY
+    v29 := v30
+  END p29
+  p30 PROCEDURE
+  ENTRY
+    v30 := v31
+  END p30
+  p31 PROCEDURE
+  ENTRY
+    v31 := v32
+  END p31
+  p32 PROCEDURE
+  ENTRY
+    v32 := v33
+  END p32
+  p33 PROCEDURE
+  ENTRY
+    v33 := v34
+  END p33
+  p34 PROCEDURE
+  ENTRY
+    v34 := v35
+  END p34
+  p35 PROCEDURE
+  ENTRY
+    v35 := v36
+  END p35
+  p36 PROCEDURE
+  ENTRY
+    v36 := v37
+  END p36
+  p37 PROCEDURE
+  ENTRY
+    v37 := v38
+  END p37
+  p38 PROCEDURE
+  ENTRY
+    v38 := v39
+  END p38
+  p39 PROCEDURE
+  ENTRY
+    v39 := v40
+  END p39
+  p40 PROCEDURE
+  ENTRY
+    v40 := v41
+  END p40
+  p41 PROCEDURE
+  ENTRY
+    v41 := v42
+  END p41
+  p42 PROCEDURE
+  ENTRY
+    v42 := v43
+  END p42
+  p43 PROCEDURE
+  ENTRY
+    v43 := v44
+  END p43
+  p44 PROCEDURE
+  ENTRY
+    v44 := v45
+  END p44
+  p45 PROCEDURE
+  ENTRY
+    v45 := v46
+  END p45
+  p46 PROCEDURE
+  ENTRY
+    v46 := v47
+  END p46
+  p47 PROCEDURE
+  ENTRY
+    v47 := v48
+  END p47
+  p48 PROCEDURE
+  ENTRY
+    v48 := v49
+  END p48
+  p49 PROCEDURE
+  ENTRY
+    v49 := v50
+  END p49
+  p50 PROCEDURE
+  ENTRY
+    v50 := v51
+  END p50
+  p51 PROCEDURE
+  ENTRY
+    v51 := v52
+  END p51
+  p52 PROCEDURE
+  ENTRY
+    v52 := v53
+  END p52
+  p53 PROCEDURE
+  ENTRY
+    v53 := v54
+  END p53
+  p54 PROCEDURE
+  ENTRY
+    v54 := v55
+  END p54
+  p55 PROCEDURE
+  ENTRY
+    v55 := v56
+  END p55
+  p56 PROCEDURE
+  ENTRY
+    v56 := v57
+  END p56
+  p57 PROCEDURE
+  ENTRY
+    v57 := v58
+  END p57
+  p58 PROCEDURE
+  ENTRY
+    v58 := v59
+  END p58
+  p59 PROCEDURE
+  ENTRY
+    v59 := v60
+  END p59
+END m

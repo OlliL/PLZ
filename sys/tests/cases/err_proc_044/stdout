@@ -1,0 +1,3 @@
+  35          EXTERNAL x PROCEDURE (NIX)
+                                      ^
+***error(S)    74

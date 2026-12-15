@@ -1,0 +1,6 @@
+  33   1        RETURN w
+                       ^
+***warning(S)     8
+  34   2      END main
+                ^
+***error(S)    44

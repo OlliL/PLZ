@@ -1,0 +1,4 @@
+   1        m MODULE ! no end
+            ^
+***error(S)   199
+plzsys: abort
