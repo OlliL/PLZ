@@ -53,7 +53,7 @@ static void usage(void)
 	fprintf(stderr, "usage: %s [-o file] [-e sym|addr] [-u sym] [-t addr] [-d addr] [-b addr] [-i] [-s]\n"
 	        "       [-F aout|bin|ihex] [-W lo:hi] [-P byte] [-Z size[:lanes]] [-D] [-m map]\n"
 	        "       [-L dir] [-l name] [-Ns] file ...\n"
-	        "       segmented: [-M[t|d|b]seg[:t|:b addr] [+ file ... +]] [-Msseg] [-Rseg] [-z]\n", prog);
+	        "       segmented: [-M[t|d|b]seg[:t|:b addr] [+ file ... +]] [-Msseg] [-Rseg] [-z] [-S seg]\n", prog);
 	exit(2);
 }
 
@@ -72,6 +72,8 @@ static unsigned long number(const char *opt, const char *s, unsigned long limit,
 		*rest = e;
 	return v;
 }
+
+#define IMAGE 0x800000UL	/* the image of 128 segments */
 
 static const char *dirs[64];
 static int ndirs;
@@ -96,7 +98,7 @@ static void library(const char *lib)
 	int i;
 	char *p;
 	FILE *f;
-	const char *seg = objs && objs->seg ? "s" : "";	/* libNAME.a, of segmented objects slibNAME.a */
+	const char *seg = SEGMENTED ? "s" : "";	/* libNAME.a, of segmented objects slibNAME.a */
 
 	for (i = 0; i < ndirs; i++) {
 		p = xmalloc(strlen(dirs[i]) + strlen(lib) + 9);
@@ -122,6 +124,7 @@ int main(int argc, char **argv)
 	memset(&o, 0, sizeof o);
 	o.fill = 0xFF;
 	o.zlanes = 1;
+	o.seg = -1;
 	if (argc < 2)
 		usage();
 	for (i = 1; i < argc; i++) {
@@ -141,7 +144,7 @@ int main(int argc, char **argv)
 			i = seg_memory(argc, argv, i);
 			continue;
 		}
-		if (strchr("oeutdbFWPZmLR", c) || (c == 'l' && argv[i][2] == 0)) {
+		if (strchr("oeutdbFWPZmLRS", c) || (c == 'l' && argv[i][2] == 0)) {
 			if (argv[i][2])
 				arg = argv[i] + 2;
 			else if (++i < argc)
@@ -158,7 +161,9 @@ int main(int argc, char **argv)
 		switch (c) {
 		case 'o': out = arg; break;
 		case 'e':
-			if (*arg >= '0' && *arg <= '9')
+			if (*arg >= '0' && *arg <= '9' && strchr(arg, ':'))
+				entryaddr = seg_entry(arg);
+			else if (*arg >= '0' && *arg <= '9')
 				entryaddr = (long)number("e", arg, 0x10000, 0);
 			else
 				entrysym = lookup(arg, 1);
@@ -171,6 +176,7 @@ int main(int argc, char **argv)
 		case 's': o.nosyms = 1; break;
 		case 'R': seg_reserve(arg); break;
 		case 'z': seg_stack127(); break;
+		case 'S': o.seg = seg_number("-S", arg, 0); break;
 		case 'F':
 			if (!strcmp(arg, "aout"))
 				o.fmt = 0;
@@ -182,19 +188,19 @@ int main(int argc, char **argv)
 				fatal("-F: unknown format %s (aout, bin, ihex)", arg);
 			break;
 		case 'W':
-			o.lo = number("W", arg, 0x10000, &rest);
+			o.lo = number("W", arg, IMAGE, &rest);
 			if (*rest != ':')
 				fatal("-W: lo:hi expected, not %s", arg);
-			o.hi = number("W", rest + 1, 0x10000, 0);
+			o.hi = number("W", rest + 1, IMAGE, 0);
 			if (o.hi < o.lo)
 				fatal("-W: %s: the end before the start", arg);
 			o.win = 1;
 			break;
 		case 'P': o.fill = (int)number("P", arg, 0x100, 0); break;
 		case 'Z':
-			o.zsize = number("Z", arg, 0x10001, &rest);
+			o.zsize = number("Z", arg, IMAGE + 1, &rest);
 			if (*rest == ':')
-				o.zlanes = number("Z", rest + 1, 0x10001, 0);
+				o.zlanes = number("Z", rest + 1, IMAGE + 1, 0);
 			else if (*rest)
 				fatal("-Z: size[:lanes] expected, not %s", arg);
 			if (o.zsize == 0 || o.zlanes == 0)
@@ -213,6 +219,17 @@ int main(int argc, char **argv)
 	}
 	if (nfiles == 0)
 		usage();
+	if (SEGMENTED) {
+		if (o.dspace)
+			fatal("-D: only for non-segmented objects (-S gives the image of one segment)");
+	} else if (o.seg >= 0)
+		fatal("-S: only for segmented objects");
+	if (!SEGMENTED || o.seg >= 0) {	/* an image of 64 KiB */
+		if (o.hi >= 0x10000)
+			fatal("-W: the window goes beyond 64 KiB");
+		if (o.zsize > 0x10000 || o.zlanes > 0x10000)
+			fatal("-Z: more than 64 KiB");
+	}
 	link_program();
 	if (!out)
 		out = o.fmt == 1 ? "a.bin" : o.fmt == 2 ? "a.hex" : "a.out";

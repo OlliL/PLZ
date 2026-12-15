@@ -64,7 +64,8 @@ static const char *const areaname[] = { "all", "code", "data", "bss" };
 struct mfile { const char *name; int seg[NAREA]; struct mfile *next; };
 static struct mfile *mfiles;
 
-static int segnumber(const char *opt, const char *s, const char **rest)
+/* a segment number of the command line, decimal */
+int seg_number(const char *opt, const char *s, const char **rest)
 {
 	char *e;
 	unsigned long v = NSEG;
@@ -81,13 +82,28 @@ void seg_reserve(const char *arg)
 	usedopt = 'R';
 	if (nres == NSEG)
 		fatal("-R: too many");
-	reserved[nres++] = segnumber("-R", arg, 0);
+	reserved[nres++] = seg_number("-R", arg, 0);
 }
 
 void seg_stack127(void)
 {
 	usedopt = 'z';
 	zflag = 1;
+}
+
+/* -e SEG:ADDR */
+long seg_entry(const char *arg)
+{
+	const char *p;
+	char *e;
+	long k = seg_number("-e", arg, &p);
+	unsigned long v;
+
+	usedopt = 'e';
+	v = strtoul(p + 1, &e, 0);
+	if (*p != ':' || p[1] < '0' || p[1] > '9' || *e || v > 0xFFFF)
+		fatal("-e: bad address %s", arg);
+	return k << 24 | (long)v;
 }
 
 static const char *leaf(const char *s)
@@ -112,7 +128,7 @@ int seg_memory(int argc, char **argv, int i)
 		kind = 4;
 	if (kind)
 		p++;
-	v = segnumber(opt, p, &rest);
+	v = seg_number(opt, p, &rest);
 	p = rest;
 	nmopt += kind ? 2 : 1;
 	if (v > maxseg)
@@ -836,4 +852,78 @@ int write_segments(FILE *f, unsigned long nsym)
 	for (i = 0; i < nsegs; i++)
 		fwrite(segs[i]->image, 1, segs[i]->size[TEXT] + segs[i]->size[DATA], f);
 	return ferror(f);
+}
+
+/* the code and data of segment k at their offsets, of all segments (k -1) at segment * 0x10000 + offset; 1 when two
+   bytes meet (an overlay) */
+int seg_image(uint8_t *mem, uint8_t *def, int k)
+{
+	const struct oseg *s;
+	const uint8_t *p;
+	unsigned long at, j;
+	int i, a;
+
+	for (i = 0; i < nsegs; i++) {
+		s = segs[i];
+		if (k >= 0 && s->seg != k)
+			continue;
+		p = s->image;
+		for (a = TEXT; a <= DATA; a++) {
+			at = (k < 0 ? (unsigned long)s->seg << 16 : 0) + s->origin[a];
+			for (j = 0; j < s->size[a]; j++) {
+				if (def[at + j])
+					return 1;
+				def[at + j] = 1;
+				mem[at + j] = *p++;
+			}
+		}
+	}
+	return 0;
+}
+
+static unsigned long blksize(const struct blk *b) { return b->size[TEXT] + b->size[DATA] + b->size[BSS]; }
+
+/* the map: the segments with their areas, the entry, and the areas of each object */
+void seg_map(FILE *f)
+{
+	static const char *const an[] = { "code", "data", "bss" };
+	const struct oseg *s;
+	const struct blk *b;
+	unsigned long v;
+	int i, a, n;
+
+	fprintf(f, "SEG  AREA  START  END    SIZE\n");
+	for (i = 0; i < nsegs; i++) {
+		s = segs[i];
+		for (n = 0, a = 0; a < NAREA; a++)
+			if (s->size[a]) {
+				fprintf(f, "%3d  %-4s  %04lX   %04lX   %04lX%s\n", s->seg, an[a], s->origin[a],
+				        s->origin[a] + s->size[a], s->size[a], n++ == 0 && (s->atr & 8) ? "   (stack)" : "");
+			}
+		if (n == 0)
+			fprintf(f, "%3d  %s\n", s->seg, s->atr & 8 ? "stack" : "reserved");
+	}
+	if (zflag)
+		fprintf(f, "%3d  stack\n", STACK);
+	fprintf(f, "entry %d:%04lX\n\n", (int)(entryaddr >> 24), (unsigned long)entryaddr & 0xFFFF);
+	fprintf(f, "OBJECT                          CODE           DATA           BSS\n");
+	for (i = 0; i < nblk; i++) {
+		b = &blks[i];
+		if (!blksize(b) && b->o) {		/* an empty entry: only when the object has no other */
+			for (n = 0; n < b->o->nent && !blksize(&blks[b->o->first + n]); n++)
+				;
+			if (n < b->o->nent || i != b->o->first)
+				continue;
+		}
+		fprintf(f, "%-30s", b->o ? b->o->name : "(commons)");
+		for (a = 0; a < NAREA; a++)
+			if (b->size[a]) {
+				v = address(b, a, b->origin[a]);
+				fprintf(f, "  %3d:%04lX %04lX", (int)(v >> 24), v & 0xFFFF, b->size[a]);
+			} else if (a < BSS)
+				fprintf(f, "    -          ");
+			else
+				fprintf(f, "    -");
+		fputc('\n', f);
+	}
 }

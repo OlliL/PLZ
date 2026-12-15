@@ -234,7 +234,7 @@ void link_program(void)
 	int sp;
 	uint8_t *img;
 
-	if (objs && objs->seg) {
+	if (SEGMENTED) {
 		link_segmented();
 		return;
 	}

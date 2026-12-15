@@ -1,6 +1,6 @@
 /*
  * output.c: the outputs of the program: the load module (s.out of the non-segmented Z8000, E707, with separate code
- * and data E711), the image (bin), Intel-Hex, split into the parts of EPROMs, and the map.
+ * and data E711; of segmented objects seg.c writes it), the image (bin), Intel-Hex, split into the parts of EPROMs, and the map.
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -35,8 +35,8 @@ static uint8_t *symtab(unsigned long *n)
 		e = t + len;
 		memset(e, 0, k);
 		p32(e, s->value);
-		e[4] = (uint8_t)(s->type | S_EXT | (objs->seg ? 0x40 : 0));
-		e[5] = objs->seg ? (uint8_t)(s->value >> 24) : 0;
+		e[4] = (uint8_t)(s->type | S_EXT | (SEGMENTED ? 0x40 : 0));
+		e[5] = SEGMENTED ? (uint8_t)(s->value >> 24) : 0;
 		if (l <= 8)
 			memcpy(e + 6, s->name, l);
 		else {
@@ -66,7 +66,7 @@ static int write_aout(const char *name, const struct outopt *o)
 	FILE *f;
 	int err;
 
-	if (objs->seg) {
+	if (SEGMENTED) {
 		if (!o->nosyms)
 			st = symtab(&nsym);
 		if (nsym > 0xFFFF)
@@ -130,10 +130,11 @@ static int write_aout(const char *name, const struct outopt *o)
 	return err ? fail(name, "write error") : 0;
 }
 
-/* bytes as Intel-Hex: data records of 16 bytes (only the defined bytes when def), the end record */
+/* bytes as Intel-Hex: data records of 16 bytes (only the defined bytes when def), the end record; from 64 KiB on with
+   extended linear address records (04: the upper 16 bits of the addresses that follow) */
 static int put_ihex(FILE *f, const uint8_t *b, const uint8_t *def, unsigned long n, unsigned long addr)
 {
-	unsigned long i, k, m;
+	unsigned long i, k, m, a, up = 0;
 	unsigned sum;
 
 	for (i = 0; i < n; i += m) {
@@ -141,10 +142,15 @@ static int put_ihex(FILE *f, const uint8_t *b, const uint8_t *def, unsigned long
 			m = 1;
 			continue;
 		}
-		for (m = 0; m < 16 && i + m < n && (!def || def[i + m]); m++)
+		a = addr + i;
+		if (a >> 16 != up) {
+			up = a >> 16;
+			fprintf(f, ":02000004%04lX%02lX\n", up, (0UL - (6 + (up >> 8) + (up & 0xFF))) & 0xFF);
+		}
+		for (m = 1; m < 16 && i + m < n && (!def || def[i + m]) && (a + m) >> 16 == up; m++)
 			;
-		sum = (unsigned)(m + ((addr + i) >> 8 & 0xFF) + ((addr + i) & 0xFF));
-		fprintf(f, ":%02lX%04lX00", m, (addr + i) & 0xFFFF);
+		sum = (unsigned)(m + (a >> 8 & 0xFF) + (a & 0xFF));
+		fprintf(f, ":%02lX%04lX00", m, a & 0xFFFF);
 		for (k = 0; k < m; k++) {
 			fprintf(f, "%02X", b[i + k]);
 			sum += b[i + k];
@@ -156,38 +162,48 @@ static int put_ihex(FILE *f, const uint8_t *b, const uint8_t *def, unsigned long
 }
 
 /* the image: the code space (or the data space of -D with -i) in the window (or from its lowest to its highest
-   byte), the fill byte where nothing is; split by -Z into parts of zsize bytes in zlanes lanes */
+   byte), the fill byte where nothing is; of segmented objects one segment (-S) or all, 64 KiB each; split by -Z into parts of zsize bytes in zlanes lanes */
 static int write_image(const char *name, const struct outopt *o)
 {
 	int sp = separate && o->dspace ? 1 : 0;
-	uint8_t *mem = xmalloc(SPACE), *def = xmalloc(SPACE), *part, *pdef;
+	unsigned long room = SEGMENTED && o->seg < 0 ? 128 * SPACE : SPACE;
+	uint8_t *mem = xmalloc(room), *def = xmalloc(room), *part, *pdef;
 	unsigned long lo, hi, len, i, n, p, l, k, out, parts, lanes, psize;
 	char *nm;
 	FILE *f;
 	int err = 0;
 
-	for (i = 0; i < SPACE; i++) {
-		mem[i] = defined[sp][i] ? space[sp][i] : (uint8_t)o->fill;
-		def[i] = defined[sp][i];
-	}
+	if (SEGMENTED) {
+		memset(mem, o->fill, room);
+		memset(def, 0, room);
+		if (seg_image(mem, def, o->seg)) {
+			free(mem);
+			free(def);
+			return fail(name, "an image cannot hold an overlay (two areas at the same address)");
+		}
+	} else
+		for (i = 0; i < room; i++) {
+			mem[i] = defined[sp][i] ? space[sp][i] : (uint8_t)o->fill;
+			def[i] = defined[sp][i];
+		}
 	if (o->win) {
 		lo = o->lo;
 		hi = o->hi;
-		for (n = 0, i = 0; i < SPACE; i++)
+		for (n = 0, i = 0; i < room; i++)
 			if (def[i] && (i < lo || i > hi))
 				n++;
 		if (n)
 			warn("warning, %lu bytes outside the window", n);
 		memset(def + lo, 1, hi - lo + 1);
 	} else {
-		for (lo = 0; lo < SPACE && !def[lo]; lo++)
+		for (lo = 0; lo < room && !def[lo]; lo++)
 			;
-		if (lo == SPACE) {
+		if (lo == room) {
 			free(mem);
 			free(def);
 			return fail(name, "the image is empty");
 		}
-		for (hi = SPACE - 1; !def[hi]; hi--)
+		for (hi = room - 1; !def[hi]; hi--)
 			;
 		if (o->zsize || o->fmt == 1)
 			memset(def + lo, 1, hi - lo + 1);
@@ -243,8 +259,6 @@ int write_output(const char *name, const struct outopt *o)
 {
 	struct obj *ob;
 
-	if (objs->seg && o->fmt != 0)
-		return fail(name, "-F bin and -F ihex: not yet of segmented objects");
 	if (o->fmt == 0)
 		for (ob = objs; ob; ob = ob->next)
 			if (ob->abs)
@@ -264,22 +278,11 @@ static int byname(const void *a, const void *b)
 	return strcmp((*(struct sym *const *)a)->name, (*(struct sym *const *)b)->name);
 }
 
-/* the map: the areas, each object with the addresses of its areas, the global symbols by address and by name */
-int write_map(const char *name)
+/* the areas of a non-segmented program and of its objects */
+static void map_areas(FILE *f)
 {
-	static const char *const tn[] = { "undef", "abs", "code", "data", "bss" };
-	FILE *f = fopen(name, "w");
 	struct obj *o;
-	struct sym *s, **v;
-	size_t n = 0, i;
-	int pass;
 
-	if (f == 0)
-		return fail(name, "cannot create");
-	if (objs->seg) {
-		fclose(f);
-		return fail(name, "no map yet of segmented objects");
-	}
 	fprintf(f, "AREA  START  END    SIZE\n");
 	fprintf(f, "code  %04lX   %04lX   %04lX\n", start[TEXT], end[TEXT], end[TEXT] - start[TEXT]);
 	fprintf(f, "data  %04lX   %04lX   %04lX%s\n", start[DATA], end[DATA], end[DATA] - start[DATA],
@@ -296,6 +299,23 @@ int write_map(const char *name)
 			fprintf(f, "  absolute %04lX %04lX%s\n", k->addr, k->n,
 			        k->area == DATA && separate ? "   (data space)" : "");
 	}
+}
+
+/* the map: the areas, each object with the addresses of its areas, the global symbols by address and by name */
+int write_map(const char *name)
+{
+	static const char *const tn[] = { "undef", "abs", "code", "data", "bss" };
+	FILE *f = fopen(name, "w");
+	struct sym *s, **v;
+	size_t n = 0, i;
+	int pass;
+
+	if (f == 0)
+		return fail(name, "cannot create");
+	if (SEGMENTED)
+		seg_map(f);
+	else
+		map_areas(f);
 	for (s = syms; s; s = s->next)
 		n++;
 	v = xmalloc(sizeof *v * (n + 1));
@@ -304,9 +324,16 @@ int write_map(const char *name)
 	for (pass = 0; pass < 2; pass++) {
 		qsort(v, n, sizeof *v, pass ? byname : byaddr);
 		fprintf(f, "\nSYMBOLS BY %s\n", pass ? "NAME" : "ADDRESS");
-		for (i = 0; i < n; i++)
-			fprintf(f, "%04lX  %-5s  %-32s %s%s\n", v[i]->value, tn[v[i]->type & 7], v[i]->name,
+		for (i = 0; i < n; i++) {
+			if (!SEGMENTED)
+				fprintf(f, "%04lX", v[i]->value);
+			else if (v[i]->type == S_ABS)
+				fprintf(f, "%08lX", v[i]->value);
+			else
+				fprintf(f, "%3d:%04lX", (int)(v[i]->value >> 24), v[i]->value & 0xFFFF);
+			fprintf(f, "  %-5s  %-32s %s%s\n", tn[v[i]->type & 7], v[i]->name,
 			        v[i]->def ? v[i]->def->name : "", v[i]->common ? "(common)" : "");
+		}
 	}
 	free(v);
 	if (fclose(f))

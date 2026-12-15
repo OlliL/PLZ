@@ -101,6 +101,7 @@ struct obj *read_zobj(const char *name, const uint8_t *data, unsigned long size)
 /* link.c */
 extern int nerr;			/* the errors so far that forbid an output */
 extern struct obj *objs;
+#define SEGMENTED (objs && objs->seg)	/* a program of segmented objects */
 extern struct sym *syms;
 struct sym *lookup(const char *name, int enter);
 extern const char *infile;		/* the file that is loaded */
@@ -119,11 +120,15 @@ extern uint8_t *defined[2];		/* per byte: written by the program */
 /* seg.c */
 void seg_reserve(const char *arg);
 void seg_stack127(void);
+long seg_entry(const char *arg);
 int seg_memory(int argc, char **argv, int i);
 void seg_choose(struct obj *o, const char *file);
 void seg_unused(void);
 void link_segmented(void);
 int write_segments(FILE *f, unsigned long nsym);
+int seg_number(const char *opt, const char *s, const char **rest);
+int seg_image(uint8_t *mem, uint8_t *def, int seg);
+void seg_map(FILE *f);
 
 /* output.c */
 struct outopt {
@@ -134,7 +139,8 @@ struct outopt {
 	int fill;			/* -P */
 	unsigned long zsize, zlanes;	/* -Z */
 	int dspace;			/* -D */
-	const char *map;		/* -M */
+	int seg;			/* -S, or -1: all segments */
+	const char *map;		/* -m */
 };
 int write_output(const char *name, const struct outopt *o);
 int write_map(const char *name);
