@@ -11,10 +11,12 @@ Z8000 objects in both formats, mixed as they come, and archives of them:
   relocated like the rest; it must not meet the program or another absolute part. Only the image formats (`-F bin`,
   `-F ihex`) can hold it.
 
-    plzld -o prog crt0.o prog.o -L lib -l c              # a load module
-    plzld -i -e start -o prog crt0.o a.t.out b.t.out     # PLZ/SYS modules as plzcgz8000 writes them
-    plzld -F bin -o MON16 p.init.o p.term.o ...          # the image, from the lowest address the program writes
-    plzld -F bin -W 0:0x3fff -Z 4096:2 -o MON16 ...      # 4 EPROMs of 4 KiB: MON16.0.0 MON16.0.1 MON16.1.0 MON16.1.1
+```
+plzld -o prog crt0.o prog.o -L lib -l c              # a load module
+plzld -i -e start -o prog crt0.o a.t.out b.t.out     # PLZ/SYS modules as plzcgz8000 writes them
+plzld -F bin -o MON16 p.init.o p.term.o ...          # the image, from the lowest address the program writes
+plzld -F bin -W 0:0x3fff -Z 4096:2 -o MON16 ...      # 4 EPROMs of 4 KiB: MON16.0.0 MON16.0.1 MON16.1.0 MON16.1.1
+```
 
 ## Command line
 
