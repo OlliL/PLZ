@@ -35,7 +35,8 @@ static uint8_t *symtab(unsigned long *n)
 		e = t + len;
 		memset(e, 0, k);
 		p32(e, s->value);
-		e[4] = (uint8_t)(s->type | S_EXT);
+		e[4] = (uint8_t)(s->type | S_EXT | (objs->seg ? 0x40 : 0));
+		e[5] = objs->seg ? (uint8_t)(s->value >> 24) : 0;
 		if (l <= 8)
 			memcpy(e + 6, s->name, l);
 		else {
@@ -65,6 +66,21 @@ static int write_aout(const char *name, const struct outopt *o)
 	FILE *f;
 	int err;
 
+	if (objs->seg) {
+		if (!o->nosyms)
+			st = symtab(&nsym);
+		if (nsym > 0xFFFF)
+			return fail(name, "too many symbols for a load module");
+		if ((f = fopen(name, "wb")) == 0)
+			return fail(name, "cannot create");
+		err = write_segments(f, nsym);
+		if (nsym)
+			fwrite(st, 1, nsym, f);
+		err |= ferror(f);
+		err |= fclose(f);
+		free(st);
+		return err ? fail(name, "write error") : 0;
+	}
 	if ((separate ? tsize > 0xFFFF || dsize > 0xFFFF : tsize + dsize > 0xFFFF) || bsize > 0xFFFF)
 		return fail(name, "too large for a load module");
 	if (start[TEXT] != 0) {
@@ -227,6 +243,8 @@ int write_output(const char *name, const struct outopt *o)
 {
 	struct obj *ob;
 
+	if (objs->seg && o->fmt != 0)
+		return fail(name, "-F bin and -F ihex: not yet of segmented objects");
 	if (o->fmt == 0)
 		for (ob = objs; ob; ob = ob->next)
 			if (ob->abs)
@@ -258,6 +276,10 @@ int write_map(const char *name)
 
 	if (f == 0)
 		return fail(name, "cannot create");
+	if (objs->seg) {
+		fclose(f);
+		return fail(name, "no map yet of segmented objects");
+	}
 	fprintf(f, "AREA  START  END    SIZE\n");
 	fprintf(f, "code  %04lX   %04lX   %04lX\n", start[TEXT], end[TEXT], end[TEXT] - start[TEXT]);
 	fprintf(f, "data  %04lX   %04lX   %04lX%s\n", start[DATA], end[DATA], end[DATA] - start[DATA],

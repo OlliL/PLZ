@@ -6,6 +6,7 @@
 
 #include <stddef.h>
 #include <stdint.h>
+#include <stdio.h>
 
 /* the areas of a program, in the order of the address space */
 enum { TEXT, DATA, BSS, NAREA };
@@ -48,6 +49,8 @@ struct obj {
 	int seg;			/* a segmented object (Z8001): nent, ent; not size, origin, base */
 	int nent;
 	struct ent *ent;
+	int allseg, want[NAREA];	/* the segments of -M for it, or -1 (seg.c) */
+	int first;			/* the block of its entry 0 (seg.c) */
 	unsigned long imsize;		/* the bytes of image */
 	int nslot;			/* the entries of its symbol table (a long name takes several) */
 	struct sym **slot;		/* per entry: its global symbol, or 0 (link.c) */
@@ -71,6 +74,7 @@ struct sym {
 	char *name;
 	int type;			/* S_UNDF, S_ABS, S_CODE, S_DATA, S_BSS */
 	unsigned long value;		/* the address in the program (after layout), or the size of a common */
+	int ent;			/* segmented: the entry of the segment table in def */
 	int common;			/* undefined with a size in every object so far */
 	struct obj *def;		/* the object that defines it */
 	struct obj *ref;		/* the first object that refers to it */
@@ -95,19 +99,31 @@ uint8_t *read_file(const char *name, unsigned long *size);
 int is_zobj(const uint8_t *data, unsigned long size);
 struct obj *read_zobj(const char *name, const uint8_t *data, unsigned long size);
 /* link.c */
+extern int nerr;			/* the errors so far that forbid an output */
 extern struct obj *objs;
 extern struct sym *syms;
 struct sym *lookup(const char *name, int enter);
+extern const char *infile;		/* the file that is loaded */
 void add_obj(struct obj *o);
 int wants(const struct obj *o);
 void link_program(void);
 extern unsigned long start[NAREA];	/* where the areas start; -1 when not given */
 extern unsigned long end[NAREA];	/* the end of each area (after layout) */
 extern int separate;			/* -i */
+extern int shortnames;			/* -Ns: 8 characters of a name count */
 extern struct sym *entrysym;		/* -e NAME */
 extern long entryaddr;			/* -e ADDRESS, or -1 */
 extern uint8_t *space[2];		/* the bytes of the code space and of the data space (-i), 64 KiB each */
 extern uint8_t *defined[2];		/* per byte: written by the program */
+
+/* seg.c */
+void seg_reserve(const char *arg);
+void seg_stack127(void);
+int seg_memory(int argc, char **argv, int i);
+void seg_choose(struct obj *o, const char *file);
+void seg_unused(void);
+void link_segmented(void);
+int write_segments(FILE *f, unsigned long nsym);
 
 /* output.c */
 struct outopt {

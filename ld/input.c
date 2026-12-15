@@ -60,8 +60,8 @@ static void read_syms(struct obj *o, const uint8_t *p, unsigned long n)
 		const uint8_t *e = p + 14L * k;
 		struct osym *s = &o->osyms[o->nosym++];
 
-		s->value = o->seg ? w16(e + 2) : w32(e);
 		s->type = o->seg ? e[4] & ~0x40 : e[4];	/* 0x40: the sign of the segmented assembler, no meaning here */
+		s->value = o->seg && (s->type & S_TYPE) != S_ABS ? w16(e + 2) : w32(e);
 		s->ent = o->seg ? e[5] : 0;
 		s->slot = k;
 		if (e[6] & 0x80) {

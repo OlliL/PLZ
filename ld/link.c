@@ -23,6 +23,7 @@ static struct sym *hash[1024];
 unsigned long start[NAREA] = { (unsigned long)-1, (unsigned long)-1, (unsigned long)-1 };
 unsigned long end[NAREA];
 int separate;
+int shortnames;
 struct sym *entrysym;
 long entryaddr = -1;
 uint8_t *space[2];
@@ -33,8 +34,9 @@ uint8_t *defined[2];
 static unsigned hashof(const char *s)
 {
 	unsigned h = 0;
+	const char *e = shortnames && strlen(s) > 8 ? s + 8 : s + strlen(s);
 
-	while (*s)
+	while (s < e)
 		h = h * 31 + (unsigned char)*s++;
 	return h % 1024;
 }
@@ -45,7 +47,7 @@ struct sym *lookup(const char *name, int enter)
 	unsigned h = hashof(name);
 
 	for (s = hash[h]; s; s = s->hnext)
-		if (!strcmp(s->name, name))
+		if (shortnames ? !strncmp(s->name, name, 8) : !strcmp(s->name, name))
 			return s;
 	if (!enter)
 		return 0;
@@ -72,7 +74,8 @@ int wants(const struct obj *o)
 	return 0;
 }
 
-static int nerr;
+int nerr;
+const char *infile;
 
 /* o is part of the program: its global symbols into the table */
 void add_obj(struct obj *o)
@@ -84,6 +87,7 @@ void add_obj(struct obj *o)
 	if (objs && objs->seg != o->seg)
 		fatal("%s: a %ssegmented object, but %s is %ssegmented", o->name, o->seg ? "" : "non-", objs->name,
 		    objs->seg ? "" : "non-");
+	seg_choose(o, infile);
 	*objtail = o;
 	objtail = &o->next;
 	o->slot = xmalloc(sizeof *o->slot * (o->nslot + 1));
@@ -108,6 +112,7 @@ void add_obj(struct obj *o)
 			}
 			s->type = t;
 			s->value = os->value;
+			s->ent = os->ent;
 			s->def = o;
 		}
 	}
@@ -229,8 +234,11 @@ void link_program(void)
 	int sp;
 	uint8_t *img;
 
-	if (objs && objs->seg)
-		fatal("%s: a segmented object: they are read, but not yet bound", objs->name);
+	if (objs && objs->seg) {
+		link_segmented();
+		return;
+	}
+	seg_unused();
 	/* the layout */
 	a = start[TEXT] != (unsigned long)-1 ? start[TEXT] : 0;
 	for (o = objs; o; o = o->next) {

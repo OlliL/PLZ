@@ -52,7 +52,8 @@ static void usage(void)
 {
 	fprintf(stderr, "usage: %s [-o file] [-e sym|addr] [-u sym] [-t addr] [-d addr] [-b addr] [-i] [-s]\n"
 	        "       [-F aout|bin|ihex] [-W lo:hi] [-P byte] [-Z size[:lanes]] [-D] [-m map]\n"
-	        "       [-L dir] [-l name] file ...\n", prog);
+	        "       [-L dir] [-l name] [-Ns] file ...\n"
+	        "       segmented: [-M[t|d|b]seg[:t|:b addr] [+ file ... +]] [-Msseg] [-Rseg] [-z]\n", prog);
 	exit(2);
 }
 
@@ -82,6 +83,7 @@ static void load(const char *name)
 
 	if (d == 0)
 		fatal("%s: cannot open", name);
+	infile = name;
 	if (is_archive(d, size))
 		load_archive(name, d, size);
 	else
@@ -94,10 +96,11 @@ static void library(const char *lib)
 	int i;
 	char *p;
 	FILE *f;
+	const char *seg = objs && objs->seg ? "s" : "";	/* libNAME.a, of segmented objects slibNAME.a */
 
 	for (i = 0; i < ndirs; i++) {
-		p = xmalloc(strlen(dirs[i]) + strlen(lib) + 8);
-		sprintf(p, "%s/lib%s.a", dirs[i], lib);
+		p = xmalloc(strlen(dirs[i]) + strlen(lib) + 9);
+		sprintf(p, "%s/%slib%s.a", dirs[i], seg, lib);
 		if ((f = fopen(p, "rb")) != 0) {
 			fclose(f);
 			load(p);
@@ -106,7 +109,7 @@ static void library(const char *lib)
 		}
 		free(p);
 	}
-	fatal("-l%s: lib%s.a not found (-L)", lib, lib);
+	fatal("-l%s: %slib%s.a not found (-L)", lib, seg, lib);
 }
 
 int main(int argc, char **argv)
@@ -128,7 +131,17 @@ int main(int argc, char **argv)
 			continue;
 		}
 		c = argv[i][1];
-		if (strchr("oeutdbFWPZmL", c) || (c == 'l' && argv[i][2] == 0)) {
+		if (!strcmp(argv[i], "-Ns")) {
+			if (syms)
+				fatal("-Ns: give it before the files and the names");
+			shortnames = 1;
+			continue;
+		}
+		if (c == 'M') {
+			i = seg_memory(argc, argv, i);
+			continue;
+		}
+		if (strchr("oeutdbFWPZmLR", c) || (c == 'l' && argv[i][2] == 0)) {
 			if (argv[i][2])
 				arg = argv[i] + 2;
 			else if (++i < argc)
@@ -156,6 +169,8 @@ int main(int argc, char **argv)
 		case 'b': start[BSS] = number("b", arg, 0x10000, 0); break;
 		case 'i': separate = 1; break;
 		case 's': o.nosyms = 1; break;
+		case 'R': seg_reserve(arg); break;
+		case 'z': seg_stack127(); break;
 		case 'F':
 			if (!strcmp(arg, "aout"))
 				o.fmt = 0;
