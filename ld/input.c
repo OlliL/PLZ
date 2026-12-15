@@ -67,7 +67,7 @@ static void read_syms(struct obj *o, const uint8_t *p, unsigned long n)
 		if (e[6] & 0x80) {
 			len = (e[6] & 0x7F) - 1;
 			cnt = 1 + (len > 7 ? (len - 7 + 13) / 14 : 0);
-			if (k + cnt > o->nslot)
+			if (len < 0 || k + cnt > o->nslot)
 				fatal("%s: bad symbol table", o->name);
 			nm = xmalloc(len + 1);
 			for (i = 0; i < len; i++)
