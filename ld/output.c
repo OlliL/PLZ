@@ -65,7 +65,7 @@ static int write_aout(const char *name, const struct outopt *o)
 	FILE *f;
 	int err;
 
-	if (tsize + dsize > 0xFFFF || bsize > 0xFFFF)
+	if ((separate ? tsize > 0xFFFF || dsize > 0xFFFF : tsize + dsize > 0xFFFF) || bsize > 0xFFFF)
 		return fail(name, "too large for a load module");
 	if (start[TEXT] != 0) {
 		if (start[TEXT] & 0xFF)

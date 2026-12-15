@@ -24,8 +24,8 @@ The head of the listing has the date; when SOURCE_DATE_EPOCH is in the environme
 An error ends the program with `plzcg: error abort N`, a short explanation and the exit status 1; the object file is empty
 then. Most numbers mean that a table is full: the statement or the procedure is too large and has to be divided.
 
-The object has the format of Zilog's tools (`zobj`), as that of `plzasmz8000 -z`. `plzld` does not yet read all of its
-records; on WEGA `uimage` makes an object for `ld` of it.
+The object has the format of Zilog's tools (`zobj`), as that of `plzasmz8000 -z`. `plzld` (ld) binds it; on WEGA `uimage`
+makes an object for `ld` of it.
 
 ## The code
 

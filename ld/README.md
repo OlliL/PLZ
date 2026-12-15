@@ -1,17 +1,18 @@
 # ld: plzld, the loader
 
-`plzld` binds the objects of `plzasmz8000` (and of other tools writing the same formats) into a program: a load
-module (s.out), the plain memory image, Intel-Hex, or the parts of EPROMs. It reads the non-segmented Z8000 objects
-in both formats of `plzasmz8000`, mixed as they come, and archives of them:
+`plzld` binds the objects of `plzasmz8000` and `plzcgz8000` (and of other tools writing the same formats) into a
+program: a load module (s.out), the plain memory image, Intel-Hex, or the parts of EPROMs. It reads the non-segmented
+Z8000 objects in both formats, mixed as they come, and archives of them:
 
 - s.out (magic E707, with separate code and data E711);
-- the Zilog format (`plzasmz8000 -z`): its sections go by the end of their names (`_p` code, `_b` bss, any other
+- the Zilog format (`plzasmz8000 -z`, `plzcgz8000`): its sections go by the end of their names (`_p` code, `_b` bss, any other
   data) into the areas of the program, in the order of the sections; zobj.c describes the records. What `$ABS`
   puts at absolute addresses stays there (in the code space, or for a data section with `-i` in the data space),
   relocated like the rest; it must not meet the program or another absolute part. Only the image formats (`-F bin`,
   `-F ihex`) can hold it.
 
     plzld -o prog crt0.o prog.o -L lib -l c              # a load module
+    plzld -i -e start -o prog crt0.o a.t.out b.t.out     # PLZ/SYS modules as plzcgz8000 writes them
     plzld -F bin -o MON16 p.init.o p.term.o ...          # the image, from the lowest address the program writes
     plzld -F bin -W 0:0x3fff -Z 4096:2 -o MON16 ...      # 4 EPROMs of 4 KiB: MON16.0.0 MON16.0.1 MON16.1.0 MON16.1.1
 
@@ -70,8 +71,7 @@ other options may stand anywhere.
 ## Not supported yet
 
 - segmented objects (Z8001) and 8-bit objects (Z8, Z80);
-- in the Zilog format: the parts of an address (the high or low byte of a relocatable value) and the records of
-  segmented objects;
+- in the Zilog format: the high or low byte of an address and the records of segmented objects;
 - a relocatable output (an object made from objects).
 
 ## Tests

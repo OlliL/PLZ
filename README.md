@@ -20,9 +20,9 @@ EPROM parts.
 | `plzasmz8000` | `z8000/plzasm` | the PLZ/ASM assembler for the Z8000 (Z8001, Z8002): s.out objects, segmented or not, or Zilog objects with `-z` |
 | `plzsys` | `sys` | the PLZ/SYS compiler: a source into Z code for the Z8002, the Z8001 or the Z80 |
 | `plzcgz8000` | `z8000/plzcg` | the code generator of PLZ/SYS for the Z8000: Z code into Zilog objects |
-| `plzld` | `ld` | the loader: binds the objects of the non-segmented Z8000 (s.out or the Zilog format) into a load module, a memory image, Intel-Hex or EPROM parts |
+| `plzld` | `ld` | the loader: binds the objects of the non-segmented Z8000 (s.out or the Zilog format, also those of `plzcgz8000`) into a load module, a memory image, Intel-Hex or EPROM parts |
 
-`plzld` cannot yet bind the objects of `plzcgz8000`: it does not know some of their records. This is the next step, then
+`plzld` does not know segmented objects (Z8001) yet. That is the next step, then
 the tools for other Zilog processors (Z8, Z80). A program for one processor
 carries its name, so the tools for several processors can be installed side by side; a tool for every processor
 (the loader, the PLZ/SYS compiler) has none.

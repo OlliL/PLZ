@@ -20,13 +20,23 @@
  *            'A' n ' '|'!'|'"' values         n of them
  *            '@' n                            the next value n times
  *            'B' s                            the next word (of a long: its second word) is an offset in section s
- *            'E' w, '#' x                     the word w (0 without 'E') plus the address of external x
+ *            'C', 'D'                         the next word is an offset in the data, in the code section
+ *            '%' s w                          a word: the address of offset w in section s
+ *            'E' w                            w is added to the next word, also to one of 'B', 'C', 'D', '%'
+ *            '#' x                            a word: the address of external x
+ *            'F', 'G' '!' w                   a byte: the low, the high byte of the word w
+ *            5, 7                             symbols, as above: plzcg writes them where the Z code has them
+ *            0x0A, 0x0B len text(len)         a name, a line or a type for a debugger: skipped
+ *            0x0D s, 0x0E s                   skipped
  *            3                                the end
+ *
+ * The records of plzcg ('%', 'C', 'D', 5, 7, 0x0A to 0x0E in the body) mean what uimage of WEGA makes of them, the
+ * program that turns the objects of plzcg into s.out objects there.
  *
  * Values in a bss section are dropped, as plzasmz8000 does for s.out.
  *
- * The other records of the format (the parts of an address: 'F' 'G' 'H' 'I' 'J', '$' '%' '&'; segmented objects)
- * are not supported yet.
+ * Not supported yet: the low or high byte of an address ('F', 'G' with 'B', 'C', 'D' or '%'), and the records of
+ * segmented objects ('H' 'I' 'J', '$' '&').
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -51,6 +61,14 @@ static unsigned zb(struct zr *z)
 	if (z->pos >= z->size)
 		bad(z, "too short");
 	return z->d[z->pos++];
+}
+
+/* Over a text with its length in front. */
+static void skip(struct zr *z)
+{
+	unsigned n = zb(z);
+
+	z->pos += n;
 }
 
 static unsigned zw(struct zr *z)
@@ -124,15 +142,61 @@ static void abs_put(struct obj *o, int ar, unsigned long a, const uint8_t *b, un
 	k->n += w;
 }
 
+/* A symbol: 5 a global, 6 a global constant, 7 an external; of a global in a bss section the offset in the area */
+static void symbol(struct zr *z, struct obj *o, int t, int nsect, const int *area, const unsigned long *sbase)
+{
+	struct osym *os;
+	unsigned sec, off;
+	int len = (int)zb(z);
+
+	os = &o->osyms[o->nosym++];
+	os->slot = o->nslot++;
+	if (o->nslot > 0x1000)
+		fatal("%s: more than 4096 symbols", z->name);
+	if (t == 7) {
+		zw(z);
+		os->name = zname(z, len - 2);
+		os->type = S_EXT | S_UNDF;
+		os->value = 0;
+		return;
+	}
+	sec = zw(z);
+	off = zw(z);
+	zb(z);
+	zw(z);
+	os->name = zname(z, len - 7);
+	if (t == 6) {
+		os->type = S_EXT | S_ABS;
+		os->value = off;
+		return;
+	}
+	if ((int)sec >= nsect)
+		bad(z, "a global in an unknown section");
+	os->type = S_EXT | (area[sec] == TEXT ? S_CODE : area[sec] == DATA ? S_DATA : S_BSS);
+	os->value = sbase[sec] + off + o->origin[area[sec]];
+}
+
+/* the only section of an area that 'C' and 'D' mean */
+static int section_of(struct zr *z, int ar, int nsect, const int *area)
+{
+	int i;
+
+	for (i = 0; i < nsect; i++)
+		if (area[i] == ar)
+			return i;
+	bad(z, "no such section");
+	return 0;
+}
+
 struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 {
 	struct zr z;
 	struct obj *o;
-	int nsect = 0, area[MAXSECT], cur = -1, k, t, len, nslot = 0, rep, rel, ext;
+	int nsect = 0, area[MAXSECT], cur = -1, k, t, len, rep, rel, ext;
 	unsigned long ssize[MAXSECT], sbase[MAXSECT], pc[MAXSECT], abspc[MAXSECT], at, n, i, v, hi;
 	int absmode[MAXSECT];
-	unsigned sec, off, op, cnt, vop;
-	struct osym *os;
+	unsigned op, cnt, vop;
+	char *sname;
 
 	z.name = name;
 	z.d = d;
@@ -150,62 +214,30 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 	for (;;) {
 		t = (int)zb(&z);
 		if (t == 0x0C) {
-			z.pos += zb(&z);
+			skip(&z);
 			continue;
 		}
 		if (t < 4 || t > 7) {
 			z.pos--;
 			break;
 		}
-		len = (int)zb(&z);
-		switch (t) {
-		case 4:
-			if (nsect == MAXSECT)
-				bad(&z, "too many sections");
-			zb(&z);
-			ssize[nsect] = (zw(&z) + 1UL) & ~1UL;
-			{
-				char *s = zname(&z, len - 3);
-
-				area[nsect] = area_of(s);
-				free(s);
-			}
-			sbase[nsect] = o->size[area[nsect]];
-			o->size[area[nsect]] += ssize[nsect];
-			pc[nsect] = 0;
-			absmode[nsect] = 0;
-			nsect++;
-			break;
-		case 7:
-			zw(&z);
-			os = &o->osyms[o->nosym++];
-			os->name = zname(&z, len - 2);
-			os->type = S_EXT | S_UNDF;
-			os->value = 0;
-			os->slot = nslot++;
-			break;
-		case 5:
-		case 6:
-			sec = zw(&z);
-			off = zw(&z);
-			zb(&z);
-			zw(&z);
-			os = &o->osyms[o->nosym++];
-			os->name = zname(&z, len - 7);
-			os->slot = nslot++;
-			if (t == 6) {
-				os->type = S_EXT | S_ABS;
-				os->value = off;
-			} else {
-				if ((int)sec >= nsect)
-					bad(&z, "a global in an unknown section");
-				os->type = S_EXT | (area[sec] == TEXT ? S_CODE : area[sec] == DATA ? S_DATA : S_BSS);
-				os->value = sbase[sec] + off;
-			}
-			break;
-		default:
-			bad(&z, "a symbol record of the segmented format (not supported yet)");
+		if (t != 4) {
+			symbol(&z, o, t, nsect, area, sbase);
+			continue;
 		}
+		if (nsect == MAXSECT)
+			bad(&z, "too many sections");
+		len = (int)zb(&z);
+		zb(&z);
+		ssize[nsect] = (zw(&z) + 1UL) & ~1UL;
+		sname = zname(&z, len - 3);
+		area[nsect] = area_of(sname);
+		free(sname);
+		sbase[nsect] = o->size[area[nsect]];
+		o->size[area[nsect]] += ssize[nsect];
+		pc[nsect] = 0;
+		absmode[nsect] = 0;
+		nsect++;
 	}
 	o->origin[TEXT] = 0;
 	o->origin[DATA] = 0;
@@ -213,9 +245,6 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 	for (i = 0; i < (unsigned long)o->nosym; i++)
 		if ((o->osyms[i].type & S_TYPE) == S_BSS)
 			o->osyms[i].value += o->origin[BSS];
-	o->nslot = nslot;
-	if (nslot > 0x1000)
-		fatal("%s: more than 4096 symbols", name);
 	n = o->size[TEXT] + o->size[DATA];
 	o->image = xmalloc(n + 1);
 	memset(o->image, 0, n + 1);
@@ -232,7 +261,7 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 			break;
 		switch (op) {
 		case 0x0C:
-			z.pos += zb(&z);
+			skip(&z);
 			continue;
 		case 0x0F:
 			cur = (int)zb(&z);
@@ -259,10 +288,40 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 			if (rel >= nsect)
 				bad(&z, "an unknown section");
 			continue;
+		case 'C':
+		case 'D':
+			rel = section_of(&z, op == 'C' ? DATA : TEXT, nsect, area);
+			continue;
 		case 'E':
 			hi = zw(&z);
 			ext = 1;
 			continue;
+		case 5:
+		case 7:
+			symbol(&z, o, (int)op, nsect, area, sbase);
+			continue;
+		case 0x0A:
+		case 0x0B:
+			skip(&z);
+			continue;
+		case 0x0D:
+		case 0x0E:
+			zb(&z);
+			continue;
+		case '%':
+			rel = (int)zb(&z);
+			if (rel >= nsect)
+				bad(&z, "an unknown section");
+			cnt = 1;
+			vop = '!';
+			break;
+		case 'F':
+		case 'G':
+			if (rel >= 0 || ext || zb(&z) != '!')
+				bad(&z, "a record not supported yet");
+			cnt = 1;
+			vop = op;
+			break;
 		case 'A':
 			cnt = zb(&z);
 			vop = zb(&z);
@@ -272,13 +331,14 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 			vop = op;
 			break;
 		default:
-			bad(&z, (op >= 'F' && op <= 'J') || (op >= '$' && op <= '&') ? "a record not supported yet" :
+			bad(&z, (op >= 'H' && op <= 'J') || op == '$' || op == '&' ? "a record not supported yet" :
 			    "an unknown record");
 			return 0;
 		}
 		if (cur < 0)
 			bad(&z, "no section");
-		if ((ext && vop != '#') || (rel >= 0 && vop != '!' && vop != '"'))
+		if ((ext && (op == 'A' || (vop != '#' && vop != '!'))) ||
+		    (rel >= 0 && vop != '!' && vop != '"'))
 			bad(&z, "a record not supported yet");
 		/* cnt values of kind vop, each of them rep times */
 		{
@@ -289,6 +349,8 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 				switch (vop) {
 				case ' ': vals[j][0] = zb(&z); break;
 				case '!': vals[j][0] = zw(&z); break;
+				case 'F': vals[j][0] = zw(&z) & 0xFF; break;
+				case 'G': vals[j][0] = zw(&z) >> 8; break;
 				case '"': vals[j][0] = zw(&z); vals[j][1] = zw(&z); break;
 				case '#': vals[j][0] = zw(&z); break;
 				default: bad(&z, "an unknown record");
@@ -297,11 +359,11 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 			}
 			for (r = 0; r < rep; r++)
 				for (j = 0; j < nv; j++) {
-					unsigned long w = vop == ' ' ? 1 : vop == '"' ? 4 : 2;
+					unsigned long w = vop == ' ' || vop == 'F' || vop == 'G' ? 1 : vop == '"' ? 4 : 2;
 					uint8_t b[4];
 					unsigned rw = 0;	/* the relocation word of the last word */
 
-					if (vop == ' ')
+					if (w == 1)
 						b[0] = (uint8_t)vals[j][0];
 					else {
 						v = vop == '"' ? vals[j][1] : vals[j][0];
@@ -315,9 +377,10 @@ struct obj *read_zobj(const char *name, const uint8_t *d, unsigned long size)
 							rw = (unsigned)o->osyms[i].slot << 4 | 8;
 							v = ext ? hi : 0;
 						} else if (rel >= 0) {
-							v += sbase[rel] + o->origin[area[rel]];
+							v += hi + sbase[rel] + o->origin[area[rel]];
 							rw = area[rel] == TEXT ? 2 : area[rel] == DATA ? 4 : 6;
-						}
+						} else
+							v += hi;
 						if (vop == '"') {
 							b[0] = (uint8_t)(vals[j][0] >> 8);
 							b[1] = (uint8_t)vals[j][0];
